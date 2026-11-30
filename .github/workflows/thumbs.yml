@@ -1,0 +1,18 @@
+name: Fetch research thumbnails
+on:
+  push:
+    paths: ['research/thumb_urls.txt']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          mkdir -p research/thumbs
+          while read u; do [ -n "$u" ] || continue; id=$(echo "$u" | cut -d/ -f5); curl -sfL -m 20 -o "research/thumbs/$id.jpg" "$u" || echo "fail $u"; done < research/thumb_urls.txt
+          git -c user.name=spider-bot -c user.email=spider-bot@users.noreply.github.com add research/thumbs
+          git -c user.name=spider-bot -c user.email=spider-bot@users.noreply.github.com commit -qm "research thumbs [skip ci]" || exit 0
+          for i in 1 2 3; do git push -q origin HEAD:main && break; git pull -q --rebase origin main; done
