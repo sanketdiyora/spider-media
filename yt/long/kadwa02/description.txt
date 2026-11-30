@@ -1,0 +1,48 @@
+Aankh band karke buy ya sell dabao, 20,000 baar. Market ko ek taraf to jaana hi hai, to aadhe trade jeetne chahiye? Humne simulation chalaya: 1R, 2R, 3R target, sab ka ausat lagbhag zero, aur kharch ke baad ghaata. Phir size ka asar: wahi entry, 1% vs 5% vs 20% risk. Aur Turtle Traders ki kahaani: niyam sikhaaye ja sakte hain, par roz maanna sabse mushkil hai.
+
+Ye SPIDER ki series "Trading Ka Kadwa Sach" ka Episode 2 hai (Hindi + English subtitles).
+
+Is episode me:
+• Simulation (asli market nahi): random price, coin flip entry, stop 1R; target 1R → ~49.6% jeet, 2R → ~33%, 3R → ~25%; ausat har baar ≈ 0
+• Kharch 0.1R/trade jodte hi: har setting ≈ −0.1R per trade
+• 200 trades × 10,000 raaste: 1% risk → median ~−19% · 5% risk → median ~−76% (88% raaste account aadha) · 20% risk → lagbhag khatam
+• Kadwa sach: money management ghaate ko profit nahi banata, par zinda rakhta hai aur asli edge ko bachata hai
+• Jeet = positive expectancy + chhota tay risk + self control
+• Turtle Traders (1983): 23 log, 2 hafte ki training, reportedly ~$175M in 5 saal; Dennis khud 1987–88 me reportedly ~$50M gaye
+• Apna edge kaise check karo: 100+ trades ka journal, kharch ke baad ausat R
+
+Chapters:
+0:00 Intro
+0:23 Series
+0:44 Experiment
+1:08 Nateeja
+1:43 Kharcha
+2:08 Account ka haal
+2:46 Kadwa sach 2
+3:18 Edge wala system
+3:56 Size ka nateeja
+4:56 Haar ki line
+5:43 Kismat ka hissa
+6:18 Teen hisse
+6:58 Turtle traders
+8:00 Self control
+8:28 Edge kaise jaano
+9:01 Size ka formula
+9:43 Recap
+10:06 Agla episode
+
+Sources / method:
+• Simulation SPIDER ne khud chalaya (driftless random walk, coin flip direction, stop 1R, 20,000 trades per setting; account test 200 trades × 10,000 paths). Ye asli market ka backtest nahi hai.
+• Edge wala system (40% jeet, 2R, kharch 0.1R), losing streak aur risk 1%–20% wale numbers bhi SPIDER ke apne simulation se hain (200 trades × 20,000 paths).
+• Richard Dennis / Turtle Traders: public biography (Wikipedia) — https://en.wikipedia.org/wiki/Richard_Dennis ("reportedly" wale numbers wahi se)
+
+Pichhla episode: 93% Traders Kyun Haarte Hain? (Kadwa Sach Ep 1)
+Agla episode: Nick Leeson — ek trader ne 233 saal purana bank dubo diya
+Quant Trading series (edge test karne ka poora tareeka) isi channel pe.
+
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+Instagram: https://instagram.com/spider.trades
+
+⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk. Past results future ki guarantee nahi.
+
+#tradinghindi #tradingpsychology #riskmanagement #forexhindi #spidertrades

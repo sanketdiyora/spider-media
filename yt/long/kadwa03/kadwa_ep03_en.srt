@@ -1,0 +1,352 @@
+1
+00:00:05,000 --> 00:00:11,687
+A bank that had been running for two hundred and thirty-three years. One of Britain's oldest banks.
+
+2
+00:00:12,137 --> 00:00:18,746
+And it was sunk by a twenty-eight-year-old trader. It started with hiding one small mistake.
+
+3
+00:00:19,195 --> 00:00:22,514
+In the end, that bank was sold for just one pound.
+
+4
+00:00:23,514 --> 00:00:29,939
+Hello, this is SPIDER's series, The Bitter Truth of Trading. Episode three.
+
+5
+00:00:30,390 --> 00:00:37,234
+Last time: a coin flip is not an edge, and size decides how long you last.
+
+6
+00:00:37,684 --> 00:00:43,718
+Today, a true story in which every mistake is one an ordinary trader makes every day.
+
+7
+00:00:44,718 --> 00:00:51,850
+First, meet the trader. Nick Leeson was born in 1967 in Watford, England.
+
+8
+00:00:52,300 --> 00:00:59,327
+His father was a plasterer, his mother a nurse. No big degree, no wealthy family.
+
+9
+00:00:59,777 --> 00:01:06,830
+After school he became a clerk at a bank. Then in 1987 he moved to the back office at Morgan Stanley.
+
+10
+00:01:07,280 --> 00:01:13,445
+Around 1989 he joined Barings. Annual salary, twelve thousand pounds.
+
+11
+00:01:13,895 --> 00:01:21,836
+And in 1992 Barings opened a futures office in Singapore. Leeson was made its general manager.
+
+12
+00:01:22,286 --> 00:01:29,470
+So from clerk to head of a whole office in just a few years. This is where the story begins.
+
+13
+00:01:30,470 --> 00:01:38,018
+Barings Bank. Founded in London in 1762. One of Britain's oldest merchant banks.
+
+14
+00:01:38,469 --> 00:01:43,615
+A young trader named Nick Leeson worked in the bank's Singapore office.
+
+15
+00:01:44,065 --> 00:01:48,663
+His job was trading futures on the Singapore and Japanese markets.
+
+16
+00:01:49,113 --> 00:01:56,035
+And here was the first big mistake: he made the trades, and he also kept the books for those trades.
+
+17
+00:01:56,485 --> 00:02:01,318
+In other words, he was marking his own exam. Nobody else was looking.
+
+18
+00:02:02,318 --> 00:02:07,960
+Then one day, a trader's mistake cost about twenty thousand pounds.
+
+19
+00:02:08,410 --> 00:02:18,858
+Leeson did not report it. He hid it in an error account. Its number was five eights. 88888.
+
+20
+00:02:19,309 --> 00:02:23,984
+He thought, I will make it back with trades later. Nobody will even know.
+
+21
+00:02:24,435 --> 00:02:30,626
+This is the moment every trader faces. Accept the loss, or hide it.
+
+22
+00:02:31,626 --> 00:02:39,489
+Now look at the picture from outside. Leeson's trades reportedly showed about ten million pounds of profit at first.
+
+23
+00:02:39,939 --> 00:02:45,999
+That was about ten percent of all of Barings' annual profit. From one trader.
+
+24
+00:02:46,448 --> 00:02:53,267
+He was rewarded too. On a salary of fifty thousand pounds, a bonus of one hundred thirty thousand pounds.
+
+25
+00:02:53,716 --> 00:02:58,654
+In London he was seen as a star. But the picture inside was different.
+
+26
+00:02:59,103 --> 00:03:12,609
+In account 88888, by the end of 1992, a hidden loss of over two million pounds. And by late 1993, twenty-three million pounds.
+
+27
+00:03:13,060 --> 00:03:19,198
+What was the method? Double the bet after every loss. What we call martingale today.
+
+28
+00:03:19,649 --> 00:03:30,933
+And in 1993 it even worked once. A six-million-pound negative balance was recovered. He decided never to touch that account again. But he did.
+
+29
+00:03:31,382 --> 00:03:38,332
+This is the biggest danger of martingale. Survive once, and the bad habit gets rewarded.
+
+30
+00:03:39,332 --> 00:03:44,974
+To cover the loss, bigger trades. When those failed, even bigger ones.
+
+31
+00:03:45,424 --> 00:03:52,817
+From the outside he looked like a star trader. Inside, account 88888 kept growing.
+
+32
+00:03:53,267 --> 00:03:59,537
+By the end of 1994, the hidden loss was about three hundred seventy-four million Singapore dollars.
+
+33
+00:03:59,987 --> 00:04:04,741
+A twenty-thousand mistake, in the chase for recovery, turned into hundreds of millions.
+
+34
+00:04:05,191 --> 00:04:12,427
+Remember episode one: stop for a week after a big loss. Leeson did not stop for a single day.
+
+35
+00:04:13,427 --> 00:04:16,457
+The question is, why did nobody stop him?
+
+36
+00:04:16,906 --> 00:04:25,553
+These trades needed a lot of cash. And the London office, trusting the stories Leeson told, kept sending money.
+
+37
+00:04:26,003 --> 00:04:37,184
+In the summer of 1994 the bank ran its own audit. It said clearly: there is great risk, because trading and the books are both in one man's hands.
+
+38
+00:04:37,634 --> 00:04:45,366
+Even so, Leeson was kept in the same role. The reason? His experience, and the profits he was showing.
+
+39
+00:04:45,816 --> 00:04:52,268
+As long as profit shows, nobody asks questions. Not in a bank, and not in your own account.
+
+40
+00:04:52,718 --> 00:05:00,816
+So check your method even when the account is in profit. Profit does not prove the method is right.
+
+41
+00:05:01,816 --> 00:05:08,164
+Now, to win it all back, one last big bet. January 1995.
+
+42
+00:05:08,614 --> 00:05:16,320
+He sold options, betting that Japan's Nikkei market would stay calm, around nineteen thousand.
+
+43
+00:05:16,770 --> 00:05:24,581
+When you sell options, the income is small and fixed. But if the market moves hard, the loss can be huge.
+
+44
+00:05:25,031 --> 00:05:30,673
+And then, January seventeenth. A terrible earthquake in the Japanese city of Kobe.
+
+45
+00:05:31,123 --> 00:05:36,531
+The Nikkei started falling. The one thing that was not supposed to happen, happened.
+
+46
+00:05:37,531 --> 00:05:45,080
+And here he did what a losing trader does. No stop, no exit. He bought even more.
+
+47
+00:05:45,530 --> 00:05:52,296
+The thinking was: it has fallen so much, now it must bounce. That is the trap of averaging down.
+
+48
+00:05:52,746 --> 00:05:57,343
+The market did not listen. And every day, the loss grew.
+
+49
+00:05:58,343 --> 00:06:05,292
+Now look at the speed. In early January the bet was that the Nikkei would not fall below nineteen thousand.
+
+50
+00:06:05,742 --> 00:06:12,325
+On January twenty-third the Nikkei was at 17,785. And Leeson kept raising his bets.
+
+51
+00:06:12,775 --> 00:06:17,947
+At the end of December the hidden loss was about three hundred seventy-four million Singapore dollars.
+
+52
+00:06:18,397 --> 00:06:26,260
+By February twenty-third, about one point four billion. And when the bank collapsed, two point two billion Singapore dollars.
+
+53
+00:06:26,710 --> 00:06:37,002
+Several times what was lost in three years was lost in just two months. With averaging down, losses do not grow in a straight line. They accelerate.
+
+54
+00:06:38,002 --> 00:06:43,566
+February twenty-third, 1995. Leeson fled Singapore.
+
+55
+00:06:44,016 --> 00:06:50,547
+A few days later Barings collapsed. The bank was found to owe about eight hundred twenty-seven million pounds.
+
+56
+00:06:50,997 --> 00:06:57,684
+A two-hundred-thirty-three-year-old bank. The Dutch bank ING bought it for one pound.
+
+57
+00:06:58,134 --> 00:07:04,247
+And Leeson? Sentenced to six and a half years in Singapore. Released in 1999.
+
+58
+00:07:05,247 --> 00:07:11,647
+Before fleeing, Leeson left a note. It had just two words: I'm sorry.
+
+59
+00:07:12,097 --> 00:07:18,680
+He travelled through Malaysia and Thailand to Germany. On March second he was detained at Frankfurt airport.
+
+60
+00:07:19,130 --> 00:07:24,223
+Meanwhile the Bank of England tried to rescue Barings, but it did not work out.
+
+61
+00:07:24,673 --> 00:07:31,256
+On March sixth ING took over the bank, and put in about five hundred forty million pounds to pay creditors.
+
+62
+00:07:31,706 --> 00:07:35,311
+In prison Leeson was diagnosed with cancer. He survived.
+
+63
+00:07:35,761 --> 00:07:43,337
+In 1996 he published his book, Rogue Trader. In 1999 a film of the same name was made.
+
+64
+00:07:43,787 --> 00:07:51,650
+Later he became CEO of an Irish football club, Galway United. And today he gives talks on risk.
+
+65
+00:07:52,100 --> 00:08:00,563
+Think about it. The man who broke every rule now tells the world what rules are worth. Because he paid that price.
+
+66
+00:08:01,563 --> 00:08:08,251
+Do not think this is only a story about bankers. Every small trader makes these five mistakes too.
+
+67
+00:08:08,701 --> 00:08:15,937
+One: hiding losses. Not writing them in a journal, not telling family, lying even to yourself.
+
+68
+00:08:16,387 --> 00:08:21,454
+Two: the recovery trade. Increasing size to cover a loss.
+
+69
+00:08:21,904 --> 00:08:28,330
+Three: averaging down. Putting more money into a losing trade because surely it will turn now.
+
+70
+00:08:28,780 --> 00:08:34,501
+Four: everything on one bet. The one trade that will fix it all.
+
+71
+00:08:34,951 --> 00:08:41,952
+Five: nobody watching. No rules, no limit, nobody to answer to.
+
+72
+00:08:42,952 --> 00:08:49,535
+Now think honestly. Which is your own account 88888?
+
+73
+00:08:49,985 --> 00:08:53,720
+That second account whose losses you never count.
+
+74
+00:08:54,170 --> 00:08:58,193
+That screenshot, taken only on profit days.
+
+75
+00:08:58,643 --> 00:09:03,737
+That losing trade you left open, saying it is long term now.
+
+76
+00:09:04,187 --> 00:09:08,837
+And that statement you have not dared to open for months.
+
+77
+00:09:09,287 --> 00:09:20,415
+A simple test. Can you state your total profit or loss for the last three months, right now, without looking? If not, you have an 88888 too.
+
+78
+00:09:21,415 --> 00:09:25,124
+So what is the defense? One simple rule for each mistake.
+
+79
+00:09:25,574 --> 00:09:32,105
+Every trade goes in the journal, loss or profit. And share the monthly numbers with someone you trust.
+
+80
+00:09:32,555 --> 00:09:38,119
+Decide the stop before entry, and never move it further away during the trade.
+
+81
+00:09:38,569 --> 00:09:43,977
+No adding to a losing trade. Size always fixed, even after a loss.
+
+82
+00:09:44,427 --> 00:09:51,976
+And a daily loss limit. Say three losses or two percent in a day, and the screen goes off. Tomorrow is a new day.
+
+83
+00:09:52,976 --> 00:10:01,727
+Today's story: a hidden twenty-thousand-pound mistake, the chase for recovery, one big bet, and averaging down.
+
+84
+00:10:02,177 --> 00:10:07,010
+The result: a two-hundred-thirty-three-year-old bank, for one pound.
+
+85
+00:10:07,460 --> 00:10:13,180
+Accept a loss while it is small. A hidden loss never stays small.
+
+86
+00:10:14,180 --> 00:10:20,136
+If this helped, subscribe, and send it to the friend who averages down on losses.
+
+87
+00:10:20,586 --> 00:10:24,870
+Tell us in the comments: which of these five mistakes have you made?
+
+88
+00:10:25,320 --> 00:10:31,511
+Next episode: the one-week test. When should trading become full-time? See you there.
+

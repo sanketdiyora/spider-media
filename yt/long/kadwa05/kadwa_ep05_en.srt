@@ -1,0 +1,348 @@
+1
+00:00:05,000 --> 00:00:12,236
+The smartest people in the world. Two Nobel prize winners. Wall Street's top traders.
+
+2
+00:00:12,686 --> 00:00:21,594
+Four brilliant years. Then, in less than four months, four point six billion dollars gone.
+
+3
+00:00:22,043 --> 00:00:27,293
+The problem was not brains. It was one word: leverage.
+
+4
+00:00:28,293 --> 00:00:34,720
+Hello, this is SPIDER's series, The Bitter Truth of Trading. Episode five.
+
+5
+00:00:35,170 --> 00:00:39,141
+Last time: the one-week test before going full time.
+
+6
+00:00:39,591 --> 00:00:46,017
+Today, the story of a fund so smart it believed it could not be wrong.
+
+7
+00:00:47,017 --> 00:00:55,925
+1994. A hedge fund launched in America: Long-Term Capital Management, or LTCM.
+
+8
+00:00:56,375 --> 00:01:01,782
+It was founded by John Meriwether, a famous bond trader from Salomon Brothers.
+
+9
+00:01:02,232 --> 00:01:09,625
+On its board were Myron Scholes and Robert Merton. In 1997 they shared the Nobel prize in economics.
+
+10
+00:01:10,074 --> 00:01:13,314
+There may never have been a bigger dream team.
+
+11
+00:01:14,314 --> 00:01:18,179
+With names this big, raising money was not hard.
+
+12
+00:01:18,630 --> 00:01:26,753
+February twenty-fourth, 1994, the first day of trading. By then the fund had raised over one billion dollars.
+
+13
+00:01:27,204 --> 00:01:33,630
+The investors included big financial firms, wealthy business owners, and university funds.
+
+14
+00:01:34,080 --> 00:01:36,848
+Even the central bank of Italy.
+
+15
+00:01:37,298 --> 00:01:43,411
+Remember this. Big names and big investors are not a guarantee of safety.
+
+16
+00:01:44,411 --> 00:01:51,961
+And the start was brilliant. About twenty percent in the first year. Then forty-three. Then forty-one.
+
+17
+00:01:52,411 --> 00:02:01,580
+The strategy sounded safe: find a small price gap between two similar things, and bet that the gap will close.
+
+18
+00:02:02,030 --> 00:02:07,594
+The profit on each trade was tiny. So how do you make it big? With borrowed money.
+
+19
+00:02:08,594 --> 00:02:15,987
+Understand their trade with an example. The US government regularly issues a new thirty-year bond.
+
+20
+00:02:16,436 --> 00:02:25,267
+Everyone wants the new bond, so it sells at a small premium. A bond a few months older is almost the same thing, but slightly cheaper.
+
+21
+00:02:25,716 --> 00:02:30,156
+LTCM bought the cheaper one and shorted the more expensive one.
+
+22
+00:02:30,607 --> 00:02:36,563
+The bet was that over time the two prices would converge. And they usually did.
+
+23
+00:02:37,013 --> 00:02:42,341
+But this gap was tiny. A small fraction of one percent.
+
+24
+00:02:42,792 --> 00:02:48,748
+Trades like this have been compared to picking up coins in front of a bulldozer.
+
+25
+00:02:49,198 --> 00:02:54,997
+You collect coins every day. But the day the bulldozer does not stop, it is all over.
+
+26
+00:02:55,997 --> 00:03:01,483
+Then at the end of 1997 came a decision that later proved costly.
+
+27
+00:03:01,933 --> 00:03:07,340
+LTCM returned about two point seven billion dollars to its investors.
+
+28
+00:03:07,790 --> 00:03:13,745
+So the fund's own money shrank. But the load of borrowing stayed just as heavy.
+
+29
+00:03:14,196 --> 00:03:17,671
+The result? Leverage went even higher.
+
+30
+00:03:18,120 --> 00:03:24,886
+Think of your own account. You withdrew money but kept the same lot size. Your risk went up by itself.
+
+31
+00:03:25,886 --> 00:03:32,809
+At the start of 1998, LTCM had about four point seven billion dollars of its own capital.
+
+32
+00:03:33,259 --> 00:03:39,789
+And borrowed money? About one hundred twenty-four point five billion dollars. Roughly twenty-six times its own money.
+
+33
+00:03:40,239 --> 00:03:46,274
+At the end of 1997, there was about thirty dollars of debt for every dollar of capital.
+
+34
+00:03:46,724 --> 00:03:54,769
+Now do the math. At thirty times leverage, if the market moves only about three percent against you, all the capital is gone.
+
+35
+00:03:55,219 --> 00:04:02,926
+Think of forex brokers offering a hundred or five hundred times leverage. It is the same game, on a smaller scale.
+
+36
+00:04:03,926 --> 00:04:06,851
+The warning had come even before Russia.
+
+37
+00:04:07,301 --> 00:04:11,585
+May 1998: the fund was down about six percent.
+
+38
+00:04:12,035 --> 00:04:17,442
+June: down about ten percent. Its worst month up to that point.
+
+39
+00:04:17,893 --> 00:04:21,680
+In two months, capital fell by about four hundred sixty million dollars.
+
+40
+00:04:22,130 --> 00:04:31,378
+Two bad months are a warning. The question is whether you listen, or say the model is right and the market is wrong.
+
+41
+00:04:32,378 --> 00:04:39,379
+Then came August 1998. Russia devalued its currency and stopped paying its debts.
+
+42
+00:04:39,829 --> 00:04:45,158
+Fear spread around the world. The gaps that were supposed to close started widening.
+
+43
+00:04:45,608 --> 00:04:51,328
+In that one month alone, LTCM lost forty-four percent of its value.
+
+44
+00:04:51,778 --> 00:04:57,734
+The model said this was almost impossible. But the market does not read models.
+
+45
+00:04:58,734 --> 00:05:05,160
+By the end of August, the fund had lost about one point eight five billion dollars of capital.
+
+46
+00:05:05,610 --> 00:05:11,331
+At the start of September its own money stood at about two point three billion.
+
+47
+00:05:11,781 --> 00:05:15,491
+By September twenty-fifth, just four hundred million dollars.
+
+48
+00:05:15,941 --> 00:05:22,628
+But its debts were still over one hundred billion dollars. That is leverage of more than two hundred fifty times.
+
+49
+00:05:23,078 --> 00:05:32,482
+This is the bitterest truth about leverage. In a loss, leverage rises by itself. The account shrinks while the position stays the same.
+
+50
+00:05:32,932 --> 00:05:38,810
+It started at thirty times. Without adding a single new bet, it became two hundred fifty times.
+
+51
+00:05:39,810 --> 00:05:48,247
+On September twenty-third an offer arrived. From Goldman Sachs, AIG, and Warren Buffett's company Berkshire Hathaway.
+
+52
+00:05:48,697 --> 00:05:56,247
+The offer: two hundred fifty million dollars to the partners, and three point seven five billion dollars put into the fund.
+
+53
+00:05:56,697 --> 00:06:04,089
+At the start of the year this fund had been worth four point seven billion. The partners found the price very low.
+
+54
+00:06:04,539 --> 00:06:10,652
+And they had less than an hour to answer. Time ran out, and there was no deal.
+
+55
+00:06:11,102 --> 00:06:18,416
+When you are forced to sell, you do not set the price. Every trader who has had a margin call knows this.
+
+56
+00:06:19,416 --> 00:06:24,980
+In under four months, total losses reached about four point six billion dollars.
+
+57
+00:06:25,430 --> 00:06:32,588
+The fear was that if LTCM fell, big banks would shake with it. Its web was that large.
+
+58
+00:06:33,038 --> 00:06:39,568
+September twenty-third, 1998. The New York Fed brought fourteen banks into one room.
+
+59
+00:06:40,018 --> 00:06:46,549
+Those banks put in about three point six billion dollars and took ninety percent of the fund.
+
+60
+00:06:46,999 --> 00:06:55,437
+The partners' own roughly one point nine billion dollars was essentially wiped out. And in early 2000, the fund was closed.
+
+61
+00:06:56,437 --> 00:07:04,639
+In the bailout, eleven big banks put in three hundred million dollars each. Among them Goldman Sachs, Merrill Lynch and J.P. Morgan.
+
+62
+00:07:05,089 --> 00:07:12,403
+One bank, Bear Stearns, declined to contribute. And the Fed put in not one dollar of its own.
+
+63
+00:07:12,853 --> 00:07:18,496
+Now look at where the losses came from. About one point six billion in swaps.
+
+64
+00:07:18,946 --> 00:07:23,308
+One point three billion in equity volatility trades.
+
+65
+00:07:23,758 --> 00:07:28,669
+And in Russia and other emerging markets? Only four hundred thirty million dollars.
+
+66
+00:07:29,119 --> 00:07:38,680
+So Russia was only the spark. The real damage came from trades that looked unrelated, but all moved against the fund together when fear hit.
+
+67
+00:07:39,130 --> 00:07:48,299
+For you: five trades in five different pairs are not necessarily five separate risks. On a bad day they can all fall together.
+
+68
+00:07:49,299 --> 00:07:53,505
+So what went wrong for the Nobel winners? Three bitter lessons.
+
+69
+00:07:53,955 --> 00:08:02,862
+One: a small edge with huge leverage. Little profit per trade, but so much debt that one shock ends everything.
+
+70
+00:08:03,312 --> 00:08:10,392
+Two: blind faith in the model. Assuming that what never happened will never happen.
+
+71
+00:08:10,842 --> 00:08:18,156
+Three: the arrogance of intelligence. After four good years, they felt they could not be wrong.
+
+72
+00:08:18,606 --> 00:08:25,763
+Like Livermore in episode one, there was no shortage of skill. What was missing was respect for risk.
+
+73
+00:08:26,763 --> 00:08:34,966
+And the story does not end here. After LTCM, Meriwether started a new fund, JWM Partners.
+
+74
+00:08:35,415 --> 00:08:41,947
+By the end of 1999 it had raised two hundred fifty million dollars. This time with less leverage.
+
+75
+00:08:42,397 --> 00:08:52,271
+Then came the 2008 crisis. One of its funds fell forty-four percent between September 2007 and February 2009.
+
+76
+00:08:52,721 --> 00:08:55,960
+In July 2009 that fund was shut down too.
+
+77
+00:08:56,410 --> 00:09:03,019
+The market tests the same lesson again. What did not happen for ten years can happen in the eleventh.
+
+78
+00:09:04,019 --> 00:09:06,605
+What does this mean for your account?
+
+79
+00:09:07,055 --> 00:09:13,403
+Leverage does not increase your edge. It only makes the outcome faster. Good or bad.
+
+80
+00:09:13,853 --> 00:09:21,167
+Even if the broker offers five hundred times, keep your risk per trade around one percent, based on your stop.
+
+81
+00:09:21,617 --> 00:09:28,853
+And always ask: if the worst day ever comes, one that never came before, will my account survive?
+
+82
+00:09:29,853 --> 00:09:36,776
+Today's story: Nobel winners, four brilliant years, and about thirty times leverage.
+
+83
+00:09:37,226 --> 00:09:45,271
+One shock from Russia, four point six billion gone in under four months, and a bailout by fourteen banks.
+
+84
+00:09:45,721 --> 00:09:51,912
+The lesson: however sharp the mind, leverage and arrogance can defeat it.
+
+85
+00:09:52,912 --> 00:09:59,260
+If this helped, subscribe, and send it to the friend who trades at a hundred times leverage.
+
+86
+00:09:59,710 --> 00:10:05,823
+Tell us in the comments: what leverage do you use, and what is your real risk per trade?
+
+87
+00:10:06,273 --> 00:10:09,904
+Another bitter truth in the next episode. See you there.
+

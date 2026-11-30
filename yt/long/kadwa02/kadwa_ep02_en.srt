@@ -1,0 +1,332 @@
+1
+00:00:05,000 --> 00:00:11,609
+Close your eyes. Decide buy or sell with a coin toss. And do it twenty thousand times.
+
+2
+00:00:12,059 --> 00:00:17,466
+The market has to go one way. So half the trades should win, right?
+
+3
+00:00:17,916 --> 00:00:22,906
+We tested it. Most traders are surprised by the result.
+
+4
+00:00:23,906 --> 00:00:30,174
+Hello, this is SPIDER's series, The Bitter Truth of Trading. Episode two.
+
+5
+00:00:30,625 --> 00:00:37,548
+Last time: in SEBI's data ninety-three percent of traders lost, and the story of Livermore.
+
+6
+00:00:37,998 --> 00:00:43,144
+Today, the question in every trader's mind: where does a real edge come from?
+
+7
+00:00:44,144 --> 00:00:52,268
+To be clear first: this is not the real market, it is a simulation. A randomly moving price with no pattern.
+
+8
+00:00:52,718 --> 00:00:58,909
+In every trade a coin decides buy or sell. The stop is always one R away.
+
+9
+00:00:59,359 --> 00:01:07,248
+And three kinds of target: one R, two R, and three R. Twenty thousand trades of each.
+
+10
+00:01:08,248 --> 00:01:15,092
+With a one R target: about fifty percent wins. The average, about zero.
+
+11
+00:01:15,541 --> 00:01:22,777
+With a two R target: only thirty-three percent wins. The average, again about zero.
+
+12
+00:01:23,228 --> 00:01:28,869
+With a three R target: twenty-five percent wins. The average? Zero again.
+
+13
+00:01:29,320 --> 00:01:36,163
+Changing risk-reward only changed the win rate. Not the edge. Not a single setting turned positive.
+
+14
+00:01:36,613 --> 00:01:42,178
+That is the first bitter truth. A good risk-reward alone is not an edge.
+
+15
+00:01:43,178 --> 00:01:51,458
+Now add the real world. Spread, commission, slippage. Say just zero point one R per trade.
+
+16
+00:01:51,908 --> 00:02:00,033
+Now every setting loses about zero point one R per trade. Slowly, but surely.
+
+17
+00:02:00,482 --> 00:02:07,327
+So the coin-flip trader does not break even. He keeps paying the broker a little on every trade.
+
+18
+00:02:08,327 --> 00:02:15,484
+Now look at it in money. Two hundred coin-flip trades, ten thousand different paths, three levels of risk.
+
+19
+00:02:15,935 --> 00:02:24,451
+One percent risk per trade: the median account ends about nineteen percent down. Painful, but alive.
+
+20
+00:02:24,900 --> 00:02:33,730
+Five percent risk: the median account ends about seventy-six percent down. And eighty-eight times in a hundred, it fell to half.
+
+21
+00:02:34,180 --> 00:02:38,778
+Twenty percent risk: almost every path, the account is wiped out.
+
+22
+00:02:39,227 --> 00:02:45,757
+Same entry, same coin. Only the size changed, and the speed of ruin changed.
+
+23
+00:02:46,757 --> 00:02:52,948
+So, the second bitter truth. Money management cannot turn a losing entry into profit.
+
+24
+00:02:53,399 --> 00:03:00,948
+But it decides how long you survive. And if you do have a real edge, it protects it.
+
+25
+00:03:01,399 --> 00:03:10,567
+Remember last episode's system. Fifty-five percent wins, a real edge. Still alive after ten losses at one percent risk.
+
+26
+00:03:11,018 --> 00:03:17,940
+The same system at fifty percent risk, finished in four losses. It had an edge and still lost.
+
+27
+00:03:18,940 --> 00:03:25,053
+Let us go deeper. Not a coin flip now, but a system with a real edge.
+
+28
+00:03:25,503 --> 00:03:34,254
+Forty wins out of a hundred. Two R on a win, one R on a loss, and a cost of 0.1R per trade.
+
+29
+00:03:34,704 --> 00:03:41,940
+On average that is plus 0.1R per trade. Small, but a real edge.
+
+30
+00:03:42,390 --> 00:03:49,704
+This is also a simulation, not the real market. Two hundred trades, twenty thousand different paths.
+
+31
+00:03:50,154 --> 00:03:55,797
+The question is simple: the edge is real, so a bigger size should make more money, right?
+
+32
+00:03:56,797 --> 00:04:01,551
+Five levels of risk. Each time, look at the median account.
+
+33
+00:04:02,001 --> 00:04:11,405
+One percent risk per trade: the median account is up twenty percent. The biggest drawdown along the way, about fifteen percent.
+
+34
+00:04:11,855 --> 00:04:23,244
+Three percent risk: the account is up fifty percent. But the drawdown is forty-one percent, and in twenty-six of a hundred paths the account fell by more than half along the way.
+
+35
+00:04:23,694 --> 00:04:35,240
+Five percent risk: up sixty percent. But the median drawdown is sixty-one percent. Seventy-seven times in a hundred the account fell by more than half. Would you have stayed in?
+
+36
+00:04:35,690 --> 00:04:42,691
+Ten percent risk: the median account is down seven percent. A loss, despite having an edge.
+
+37
+00:04:43,141 --> 00:04:48,131
+Twenty percent risk: the median account is almost wiped out.
+
+38
+00:04:48,581 --> 00:04:55,581
+Same edge, same trades. Once size went too far, even a winning system started losing.
+
+39
+00:04:56,581 --> 00:05:01,832
+Now the thing that breaks most traders. Losing streaks.
+
+40
+00:05:02,282 --> 00:05:10,720
+How long is the longest losing streak in two hundred trades? For a fifty percent win system, the median answer is seven.
+
+41
+00:05:11,170 --> 00:05:16,812
+For a forty percent system, nine. And for a thirty-three percent system, eleven.
+
+42
+00:05:17,262 --> 00:05:23,375
+In our edge system, ninety times out of a hundred, there was a streak of at least seven losses.
+
+43
+00:05:23,825 --> 00:05:30,251
+So seven or eight losses in a row is not proof that the system is broken. It is normal.
+
+44
+00:05:30,701 --> 00:05:42,090
+Now do the math. Nine losses in a row at one percent risk: the account is down about ten percent. At five percent risk: down about forty percent.
+
+45
+00:05:43,090 --> 00:05:48,001
+One more bitter fact. Even a good system can show a loss at the start.
+
+46
+00:05:48,451 --> 00:05:56,262
+The same edge system at one percent risk. After thirty trades, forty-three traders out of a hundred were at a loss.
+
+47
+00:05:56,712 --> 00:06:03,242
+After a hundred trades, thirty out of a hundred. And even after three hundred trades, sixteen out of a hundred.
+
+48
+00:06:03,692 --> 00:06:11,738
+So do not call a system good or bad after twenty or thirty trades. Over so few, luck plays a very large part.
+
+49
+00:06:12,188 --> 00:06:17,334
+And the reverse is also true. A coin flipper can look like a hero for a few weeks.
+
+50
+00:06:18,334 --> 00:06:24,212
+So to win you need three things together. Miss even one, and the story ends.
+
+51
+00:06:24,662 --> 00:06:31,741
+One: positive expectancy. After costs, over many trades, an average that is positive.
+
+52
+00:06:32,191 --> 00:06:40,315
+Two: risk and size. A small, fixed risk per trade, so a bad stretch cannot finish you.
+
+53
+00:06:40,765 --> 00:06:47,531
+Three: self-control. Follow the rules even when your mind says, just once more.
+
+54
+00:06:47,981 --> 00:06:57,228
+Edge without money management? Livermore. Money management without edge? A slow loss. All three together, and only then, a win.
+
+55
+00:06:58,228 --> 00:07:03,714
+A famous experiment showed this too. Chicago, 1983.
+
+56
+00:07:04,164 --> 00:07:13,725
+A trader named Richard Dennis had started with sixteen hundred dollars borrowed from family. He reportedly went on to make hundreds of millions.
+
+57
+00:07:14,175 --> 00:07:20,862
+He argued with his friend William Eckhardt: can trading be taught, or is it an inborn talent?
+
+58
+00:07:21,312 --> 00:07:28,391
+Dennis picked twenty-three people and taught them his rules in just two weeks. They were called the Turtles.
+
+59
+00:07:28,841 --> 00:07:36,730
+The rules were simple: enter on breakouts, a small fixed risk per trade, and size by volatility.
+
+60
+00:07:37,180 --> 00:07:44,181
+Over five years, the Turtles reportedly made about one hundred seventy-five million dollars in total.
+
+61
+00:07:44,631 --> 00:07:53,878
+But the bitter part: Dennis himself reportedly lost about fifty million dollars in 1987 and 1988.
+
+62
+00:07:54,328 --> 00:07:59,814
+Rules can be taught. Following them every day is the hardest part.
+
+63
+00:08:00,814 --> 00:08:08,285
+And notice, the third thing is the hardest. An edge can be tested, risk comes from a formula.
+
+64
+00:08:08,735 --> 00:08:15,161
+But after five losses in a row, taking the sixth trade at the same size? That is only in your hands.
+
+65
+00:08:15,611 --> 00:08:22,037
+That is where most people go wrong. Some double the size, some abandon the system.
+
+66
+00:08:22,487 --> 00:08:27,555
+That is why they say the real fight is not with the market, it is with your own mind.
+
+67
+00:08:28,555 --> 00:08:32,838
+So how do you find out whether you have an edge, or just a coin flip?
+
+68
+00:08:33,289 --> 00:08:41,100
+Write down every trade: entry, stop, result in R, and costs. At least a hundred trades.
+
+69
+00:08:41,550 --> 00:08:48,472
+Then calculate the average R after costs. Is it around zero? Then it is not an edge, it is a coin flip.
+
+70
+00:08:48,922 --> 00:08:54,486
+And keep the size small until then. No big money before a hundred trades.
+
+71
+00:08:54,936 --> 00:09:00,736
+Our Quant Trading series covers this whole method step by step. Link in the description.
+
+72
+00:09:01,736 --> 00:09:05,210
+And how do you work out size? A simple formula.
+
+73
+00:09:05,660 --> 00:09:14,332
+First decide how much money one trade may lose. Account one lakh, risk one percent, so one thousand rupees.
+
+74
+00:09:14,782 --> 00:09:21,313
+Then see how far the stop is. Say the loss on one unit when the stop is hit is five hundred rupees.
+
+75
+00:09:21,763 --> 00:09:26,596
+So size is one thousand divided by five hundred. That is two units.
+
+76
+00:09:27,046 --> 00:09:36,136
+A far stop means a smaller size. A near stop means a bigger size. But a loss always costs the same one thousand.
+
+77
+00:09:36,586 --> 00:09:42,229
+This was the Turtles' rule. Risk first, then size. Not the other way round.
+
+78
+00:09:43,229 --> 00:09:52,319
+Today's points. Coin-flip entry, any risk-reward: average about zero. After costs, a loss.
+
+79
+00:09:52,769 --> 00:09:58,569
+Size only decides how fast you sink, or how long you last.
+
+80
+00:09:59,019 --> 00:10:05,628
+To win, all three together: positive expectancy, small risk, and self-control.
+
+81
+00:10:06,628 --> 00:10:14,334
+If this helped, subscribe, and send it to the friend who says, just keep a good RR.
+
+82
+00:10:14,784 --> 00:10:20,504
+Tell us in the comments: what is the average R of your last hundred trades? Do you know?
+
+83
+00:10:20,954 --> 00:10:28,922
+Next episode: a trader who sank a bank over two hundred years old with hidden losses. See you there.
+

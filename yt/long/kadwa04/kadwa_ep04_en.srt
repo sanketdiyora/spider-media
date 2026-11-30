@@ -1,0 +1,332 @@
+1
+00:00:05,000 --> 00:00:09,518
+Are you thinking, should I quit my job and trade full time?
+
+2
+00:00:09,969 --> 00:00:16,500
+Then first take one test. Just one week long. Most people fail it on the very first day.
+
+3
+00:00:16,950 --> 00:00:21,469
+Today, that test, and the math no guru shows you.
+
+4
+00:00:22,469 --> 00:00:28,817
+Hello, this is SPIDER's series, The Bitter Truth of Trading. Episode four.
+
+5
+00:00:29,267 --> 00:00:36,111
+Last time: Nick Leeson, who sank a two-hundred-thirty-three-year-old bank with hidden losses.
+
+6
+00:00:36,561 --> 00:00:41,890
+Today it is about you. What you need before trading becomes your primary income.
+
+7
+00:00:42,890 --> 00:00:48,297
+First, simple math. Say your household expense is fifty thousand a month.
+
+8
+00:00:48,747 --> 00:00:56,871
+The account is five lakh. Then you must make ten percent every month. Every month, with no bad month at all.
+
+9
+00:00:57,321 --> 00:01:05,524
+For many professional investors, even ten to fifteen percent a year is considered good. And you need ten every month.
+
+10
+00:01:05,974 --> 00:01:13,288
+Now the same expense, but a fifty-lakh account. Then just one percent a month. That is possible.
+
+11
+00:01:13,738 --> 00:01:23,690
+That is the bitter truth. Running a home from a small account means the pressure of need every day. And episode one showed what need makes you do.
+
+12
+00:01:24,690 --> 00:01:31,116
+Now suppose you really do have a good system. What does a year look like? We ran a simulation.
+
+13
+00:01:31,567 --> 00:01:45,359
+Forty wins in a hundred, two R on a win, one R on a loss, positive after costs. Twenty trades a month, one percent risk per trade. Twenty thousand such years.
+
+14
+00:01:45,809 --> 00:01:51,452
+The median year: up about twenty-four percent. Sounds great.
+
+15
+00:01:51,902 --> 00:01:56,186
+But five of the twelve months in that same year were losing months.
+
+16
+00:01:56,636 --> 00:02:01,155
+In forty years out of a hundred, there were three losing months in a row.
+
+17
+00:02:01,604 --> 00:02:07,091
+And in sixteen years out of a hundred, the whole year ended in a loss. With a good system.
+
+18
+00:02:07,541 --> 00:02:16,631
+Now think. A salary arrives every month. Rent goes out every month. But trading income does not come every month.
+
+19
+00:02:17,081 --> 00:02:24,709
+Three losing months in a row, and the household bills coming from that same account. Will you trade your plan then, or trade in panic?
+
+20
+00:02:25,709 --> 00:02:32,057
+Now the same system, but withdraw the household expenses from the account every month. Fifty thousand rupees.
+
+21
+00:02:32,507 --> 00:02:41,023
+A five lakh account at one percent risk. Ninety-three times in a hundred, the account fell below one lakh within twelve months.
+
+22
+00:02:41,472 --> 00:02:52,000
+So raise the risk? Even at five percent risk, the same thing happened fifty-five times in a hundred within twelve months. And within two years, seventy-five times in a hundred.
+
+23
+00:02:52,450 --> 00:02:59,138
+Now a fifty lakh account. Same system, same fifty thousand a month, one percent risk.
+
+24
+00:02:59,588 --> 00:03:08,757
+In not one of twenty thousand paths did the account fall below ten lakh. And the median account ended the year around fifty-five lakh.
+
+25
+00:03:09,207 --> 00:03:19,733
+Yes, in one year out of three the account ended a little lower. But it survived. Same system, same trader. The difference is not skill, it is capital.
+
+26
+00:03:20,184 --> 00:03:26,297
+Paying your bills from a small account is like eating the seeds. The harvest never comes.
+
+27
+00:03:27,297 --> 00:03:34,531
+Now the test. After the day of a big loss, one full week, not a single trade.
+
+28
+00:03:34,982 --> 00:03:41,905
+No small recovery trade, no single lot just to see. You can open the chart, not the button.
+
+29
+00:03:42,355 --> 00:03:49,983
+Why? Because the trade taken after a big loss is almost always an angry trade, not a planned one.
+
+30
+00:03:50,433 --> 00:03:59,105
+And a full-time trader will face such losses often. If you cannot stop for a week, every bad day will create the next bad day.
+
+31
+00:03:59,555 --> 00:04:04,153
+Pass this test. Only then think about making trading your primary income.
+
+32
+00:04:05,153 --> 00:04:11,918
+Second point. Trading is mental work, and the mind can only be in one place at a time.
+
+33
+00:04:12,369 --> 00:04:18,403
+On a day when there is important work at home, or trouble in your business, do not trade.
+
+34
+00:04:18,853 --> 00:04:25,854
+If you leave important work to trade, your mind will stay on that work, and the trading will happen without your brain.
+
+35
+00:04:26,304 --> 00:04:31,058
+The market will open tomorrow too. Your important work may not wait.
+
+36
+00:04:32,058 --> 00:04:38,745
+Third point, saying no. A full-time trader sees dozens of setups all day.
+
+37
+00:04:39,195 --> 00:04:47,006
+No office, no boss, nobody to stop you. This is where too many trades and too many losses begin.
+
+38
+00:04:47,456 --> 00:04:54,457
+Write rules for yourself. The maximum trades per day, and which setups. No to everything else.
+
+39
+00:04:54,907 --> 00:04:58,773
+If you cannot say no, trading is not for you.
+
+40
+00:04:59,773 --> 00:05:06,042
+Fourth point. Become stone-hearted. Do not break on a loss, do not fly on a profit.
+
+41
+00:05:06,492 --> 00:05:14,120
+After three big profits, people often double their size. Then one loss eats all three profits.
+
+42
+00:05:14,570 --> 00:05:24,523
+The market will say every day, here, take profit. You must be strong enough to take money when the market gives, not when you need it.
+
+43
+00:05:25,523 --> 00:05:33,333
+Take an example. Two traders, Aman and Ravi. Both are fictional, but you will have seen this story.
+
+44
+00:05:33,783 --> 00:05:39,739
+Same system, same setup, and today both took the same trade.
+
+45
+00:05:40,189 --> 00:05:46,537
+Aman's rent this month has to come from this trade. Ravi's salary arrived yesterday.
+
+46
+00:05:46,987 --> 00:05:56,783
+The trade went a little against them. Aman removed his stop, because he cannot afford this loss. Ravi's stop was hit, a small loss, done.
+
+47
+00:05:57,233 --> 00:06:05,984
+The next trade went into profit. Aman closed it for a small gain, because he needed the money. Ravi held to his target.
+
+48
+00:06:06,434 --> 00:06:15,185
+Their skill was equal. The only difference was need. That is why they say, the one who does not need the money is the one who makes it.
+
+49
+00:06:16,185 --> 00:06:19,659
+So before going full time, an honest checklist.
+
+50
+00:06:20,109 --> 00:06:28,782
+One: at least six months of household expenses set aside, outside the trading account. At fifty thousand a month, that is three lakh.
+
+51
+00:06:29,232 --> 00:06:37,356
+Two: at least one year of real trading on the side. Every trade recorded, positive after costs.
+
+52
+00:06:37,806 --> 00:06:43,448
+Three: the one-week test after a big loss, passed at least twice.
+
+53
+00:06:43,898 --> 00:06:49,776
+Four: risk around one percent per trade, and a daily loss limit.
+
+54
+00:06:50,226 --> 00:06:55,947
+Five: your family knows the full truth. The profits, and the losses.
+
+55
+00:06:56,947 --> 00:07:03,373
+One thing nobody counts when leaving a job. What else goes away with the salary.
+
+56
+00:07:03,823 --> 00:07:08,264
+A fixed amount every month, on which the whole household plan rests.
+
+57
+00:07:08,714 --> 00:07:13,311
+The health insurance and retirement savings that come with many jobs.
+
+58
+00:07:13,761 --> 00:07:21,650
+And loans. Banks often lend against a salary slip. With irregular trading income this can be harder.
+
+59
+00:07:22,100 --> 00:07:28,526
+Add all this up, and you get the real math. Just matching your salary is not enough.
+
+60
+00:07:29,526 --> 00:07:38,121
+And the most common wrong path: quit the job, put all savings in the account, and run the home from trading from month one.
+
+61
+00:07:38,571 --> 00:07:43,090
+That is not trading. It is gambling, with your home on the line.
+
+62
+00:07:43,540 --> 00:07:52,134
+The right path is slow. Keep the job or business, trade at small risk, and improve the record every year.
+
+63
+00:07:52,584 --> 00:08:00,212
+The day trading income consistently exceeds your expenses, and you do not even need it, that is the day to go full time.
+
+64
+00:08:01,212 --> 00:08:04,373
+So what is the middle path? Five stages.
+
+65
+00:08:04,823 --> 00:08:10,857
+First: alongside a job or business, at least one year of record on a small account.
+
+66
+00:08:11,307 --> 00:08:17,994
+Second: do not withdraw trading profits. Leave them in the account so capital grows.
+
+67
+00:08:18,444 --> 00:08:27,195
+Third: set a simple yardstick. For example, twelve-month average trading income at double your household expenses.
+
+68
+00:08:27,645 --> 00:08:34,254
+Fourth: do not quit all at once. First cut your work hours, or take a trial of a few months.
+
+69
+00:08:34,703 --> 00:08:42,593
+Fifth: write your return rule in advance. For example, if the six-month buffer is half gone, go back to work.
+
+70
+00:08:43,043 --> 00:08:48,607
+Going back to work is not defeat. Holding on without a plan is.
+
+71
+00:08:49,607 --> 00:08:54,753
+Finally, five questions for yourself. Only you know the answers.
+
+72
+00:08:55,203 --> 00:08:57,972
+On the night of a big loss, can you sleep?
+
+73
+00:08:58,422 --> 00:09:01,740
+Does your family know the real state of your account?
+
+74
+00:09:02,190 --> 00:09:06,056
+On a day with no trade, do you feel restless?
+
+75
+00:09:06,506 --> 00:09:10,059
+If you earn nothing for six months, will the household still run?
+
+76
+00:09:10,509 --> 00:09:17,118
+And do you want to trade because you are good at it, or because you want to escape your job?
+
+77
+00:09:17,568 --> 00:09:20,729
+Move ahead only when all five answers are clear.
+
+78
+00:09:21,729 --> 00:09:28,416
+Today's points. Running a home from a small account means a near-impossible return every month.
+
+79
+00:09:28,866 --> 00:09:36,102
+A week without trades after a big loss. No trading on days of important work. Learn to say no.
+
+80
+00:09:36,552 --> 00:09:40,183
+And go full time only when you no longer need trading.
+
+81
+00:09:41,183 --> 00:09:47,374
+If this helped, subscribe, and send it to the friend thinking of quitting their job.
+
+82
+00:09:47,824 --> 00:09:52,108
+Tell us in the comments: could you pass the one-week test?
+
+83
+00:09:52,558 --> 00:09:59,794
+Next episode: even Nobel prize winners went under. The story of LTCM. See you there.
+
