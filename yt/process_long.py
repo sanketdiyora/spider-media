@@ -6,7 +6,7 @@ for q in sorted(glob.glob(os.path.join(D,'long','*.json'))):
     name=os.path.basename(q); done=os.path.join(D,'done','long_'+name)
     if os.path.exists(done): print('already done',name); continue
     j=json.load(open(q)); p=lambda k: os.path.join(R,j[k])
-    r=subprocess.run([sys.executable,os.path.join(D,'yt.py'),'uploadlong',p('video'),j['title'],p('desc'),p('thumb')],capture_output=True,text=True)
+    r=subprocess.run([sys.executable,os.path.join(D,'yt.py'),'uploadlong',p('video'),j['title'],p('desc'),p('thumb'),j.get('publish_at',''),json.dumps(j['tags'],ensure_ascii=False) if j.get('tags') else ''],capture_output=True,text=True)
     print(r.stdout.strip(), r.stderr.strip()[-500:])
     if r.returncode!=0 or 'YT_UPLOADED' not in r.stdout: print('UPLOAD FAILED',name); continue
     a=r.stdout.split('YT_UPLOADED')[1].split(); extra=[]
