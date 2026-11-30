@@ -129,6 +129,24 @@ elif cmd == 'stats':      # stats -> STATS <json>: channel totals + every PUBLIC
             vids.append({'id':i['id'],'title':i['snippet']['title'],'at':i['snippet']['publishedAt'],'dur':i['contentDetails'].get('duration',''),'views':int(st.get('viewCount',0)),'likes':int(st.get('likeCount',0)),'comments':int(st.get('commentCount',0))})
     cs = c.get('statistics',{})
     print('STATS', json.dumps({'subs':cs.get('subscriberCount'),'views':cs.get('viewCount'),'videos':vids}, ensure_ascii=False, separators=(',',':')))
+elif cmd == 'research':   # research QUERIES_JSON -> RESEARCH <json>: top public videos by views per query (read-only search)
+    qs = json.loads(sys.argv[2]); seen = {}; P = urllib.parse.quote
+    for q in qs:
+        for dur in ('medium', 'long'):
+            j = api('GET','https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=25&order=viewCount&relevanceLanguage=hi&regionCode=IN&videoDuration=' + dur + '&publishedAfter=2025-06-01T00:00:00Z&q=' + P(q))
+            for i in j.get('items',[]): seen.setdefault(i['id']['videoId'], q)
+    ids = list(seen); vids = []; chs = set()
+    for k in range(0, len(ids), 50):
+        j = api('GET','https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails&id=' + ','.join(ids[k:k+50]))
+        for i in j.get('items',[]):
+            sn = i['snippet']; st = i.get('statistics',{}); chs.add(sn['channelId'])
+            vids.append({'id':i['id'],'q':seen[i['id']],'title':sn['title'],'ch':sn['channelTitle'],'cid':sn['channelId'],'at':sn['publishedAt'][:10],'dur':i['contentDetails'].get('duration',''),'views':int(st.get('viewCount',0)),'likes':int(st.get('likeCount',0)),'comments':int(st.get('commentCount',0)),'thumb':(sn.get('thumbnails',{}).get('high') or {}).get('url','')})
+    subs = {}; chs = list(chs)
+    for k in range(0, len(chs), 50):
+        j = api('GET','https://www.googleapis.com/youtube/v3/channels?part=statistics&id=' + ','.join(chs[k:k+50]))
+        for i in j.get('items',[]): subs[i['id']] = int(i.get('statistics',{}).get('subscriberCount',0) or 0)
+    for v in vids: v['subs'] = subs.get(v['cid'], 0)
+    print('RESEARCH', json.dumps(vids, ensure_ascii=False, separators=(',',':')))
 elif cmd == 'vstatus':    # vstatus VIDEO
     at = access(); req = urllib.request.Request('https://www.googleapis.com/youtube/v3/videos?part=status,snippet,statistics&id=' + sys.argv[2], headers={'Authorization':'Bearer '+at})
     j = json.loads(urllib.request.urlopen(req, timeout=60).read()); i = j['items'][0]
