@@ -1,0 +1,316 @@
+1
+00:00:05,000 --> 00:00:11,766
+More than ten million people. Three years. And ninety-three percent of them lost money.
+
+2
+00:00:12,216 --> 00:00:16,813
+This is not some YouTuber's claim. This is SEBI's own data.
+
+3
+00:00:17,262 --> 00:00:22,671
+And the few who won have one thing in common. It is not a strategy.
+
+4
+00:00:23,121 --> 00:00:29,729
+Today, that bitter truth. Only the one who does not need the money makes money in trading. Why?
+
+5
+00:00:30,729 --> 00:00:37,495
+Hello, this is SPIDER's new series, The Bitter Truth of Trading. Episode one.
+
+6
+00:00:37,945 --> 00:00:42,778
+In this series we will not sell an indicator or a magic strategy.
+
+7
+00:00:43,228 --> 00:00:48,792
+Only real stories, real numbers, and the things nobody tells you.
+
+8
+00:00:49,792 --> 00:00:56,793
+In September 2024, SEBI published a study. Three years of data on F&O trading.
+
+9
+00:00:57,243 --> 00:01:03,356
+More than ten million individual traders. Ninety-three percent lost money.
+
+10
+00:01:03,806 --> 00:01:09,213
+Average loss, including costs, about two lakh rupees per trader.
+
+11
+00:01:09,663 --> 00:01:15,931
+The worst three and a half percent lost about twenty-eight lakh on average.
+
+12
+00:01:16,381 --> 00:01:21,214
+And those who made more than one lakh after costs? Only one percent.
+
+13
+00:01:21,664 --> 00:01:26,994
+Total losses over three years: more than one point eight lakh crore rupees.
+
+14
+00:01:27,443 --> 00:01:34,836
+Think about it. A hundred people start trading. Ninety-three lose. Only one makes decent money.
+
+15
+00:01:35,836 --> 00:01:43,229
+So the question is, where did that one point eight lakh crore go? Money does not vanish in the market.
+
+16
+00:01:43,678 --> 00:01:51,229
+According to the same study, in that one year, proprietary traders made about thirty-three thousand crore.
+
+17
+00:01:51,678 --> 00:01:57,713
+And foreign investors about twenty-eight thousand crore. Mostly through algorithmic trading.
+
+18
+00:01:58,163 --> 00:02:05,711
+Understand who sits on the other side. They are not tired, not afraid, and they do not have rent due today.
+
+19
+00:02:06,711 --> 00:02:12,120
+Now a story. A hundred years old, but just as true today.
+
+20
+00:02:12,570 --> 00:02:18,525
+America, 1892. A fifteen-year-old boy named Jesse Livermore.
+
+21
+00:02:18,976 --> 00:02:24,226
+His first trade: five shares. Profit: three dollars and twelve cents.
+
+22
+00:02:24,676 --> 00:02:31,677
+In 1907 the market crashed. His short trades made about a million dollars in a single day.
+
+23
+00:02:32,126 --> 00:02:37,534
+In the 1929 crash, about one hundred million dollars. In the money of that time.
+
+24
+00:02:37,983 --> 00:02:43,548
+The world called him the greatest trader. But the story does not end there.
+
+25
+00:02:43,998 --> 00:02:49,876
+He went bankrupt three times, including in 1915 and again in 1934.
+
+26
+00:02:50,326 --> 00:02:56,857
+In 1934 he had eighty-four thousand dollars in assets, and two point five million in debt.
+
+27
+00:02:57,307 --> 00:03:02,218
+And in 1940, his life came to a tragic end.
+
+28
+00:03:02,668 --> 00:03:07,734
+Skill was never the problem. He could read the market. So what was missing?
+
+29
+00:03:08,185 --> 00:03:15,186
+Every time, everything on the line. Big size, big borrowing, and no rule for when to stop.
+
+30
+00:03:15,636 --> 00:03:22,323
+In other words, money management and self-control. The same thing SEBI's ninety-three percent lacked.
+
+31
+00:03:23,323 --> 00:03:30,323
+Look at Livermore's mistake in numbers. Suppose your system is good, it wins fifty-five times out of a hundred.
+
+32
+00:03:30,774 --> 00:03:40,492
+One percent risk per trade. Ten losses in a row, and the account is down about ten percent. It hurts, but you are alive.
+
+33
+00:03:40,942 --> 00:03:48,909
+Now fifty percent per trade. Just four losses in a row, and about ninety-four percent of the account is gone.
+
+34
+00:03:49,358 --> 00:03:55,079
+Same system. Same edge. Only the size changed, and the story changed.
+
+35
+00:03:56,079 --> 00:04:03,316
+Now the real point. Picture two traders. Both have one lakh, both use the same strategy.
+
+36
+00:04:03,766 --> 00:04:10,192
+Raj has a job. This money is extra. If he earns nothing this month, his home still runs.
+
+37
+00:04:10,642 --> 00:04:15,553
+Aman has quit his job. Next week, thirty thousand in rent is due.
+
+38
+00:04:16,003 --> 00:04:23,317
+On Monday the market is unclear. Raj says, nothing today, and goes for tea.
+
+39
+00:04:23,767 --> 00:04:30,455
+Aman does not have that option. He has to earn today. He takes a half-formed setup.
+
+40
+00:04:30,905 --> 00:04:37,592
+The stop hits. Now the rent feels further away. So the next trade goes at double size.
+
+41
+00:04:38,042 --> 00:04:45,278
+That is the weight of need. Same strategy, but the decisions come from fear, not from the mind.
+
+42
+00:04:45,728 --> 00:04:51,370
+That is why we say: only the one who does not need the money makes a profit in trading.
+
+43
+00:04:52,370 --> 00:04:57,517
+Every day, the market will show you something. Here, a breakout. Here, a profit.
+
+44
+00:04:57,967 --> 00:05:03,687
+But the market does not move to your needs. It does not care about your rent.
+
+45
+00:05:04,137 --> 00:05:11,295
+You must become strong enough to take money when the market gives it. Not when you need it.
+
+46
+00:05:11,745 --> 00:05:17,701
+The day you tell the market, I need this much today, the losses begin.
+
+47
+00:05:18,701 --> 00:05:23,533
+Another bitter truth. In trading, only stone-hearted people make money.
+
+48
+00:05:23,983 --> 00:05:31,141
+Stone-hearted does not mean cruel. It means: no anger after a loss, no jumping after a profit.
+
+49
+00:05:31,591 --> 00:05:37,077
+Stop hit? Fine, it was part of the plan. No revenge trade.
+
+50
+00:05:37,527 --> 00:05:42,438
+Three wins in a row? Great. But the same size, the same rules.
+
+51
+00:05:43,438 --> 00:05:49,002
+And a mistake everyone makes: dropping important work to sit and trade.
+
+52
+00:05:49,452 --> 00:05:55,173
+An office call is pending, someone at home is waiting, and you are sitting with a chart open.
+
+53
+00:05:55,623 --> 00:06:02,153
+Then your mind is on that work. The trading happens without your brain. The result? Loss.
+
+54
+00:06:02,603 --> 00:06:07,436
+Trade when your mind is free. Otherwise, close the screen.
+
+55
+00:06:08,436 --> 00:06:11,910
+Now the most important skill: saying no.
+
+56
+00:06:12,360 --> 00:06:18,891
+A Telegram signal, a friend's tip, a YouTube setup. Trades are calling from every side.
+
+57
+00:06:19,341 --> 00:06:27,778
+The trader who can say no ten times a day survives. If you cannot say no, trading is not for you.
+
+58
+00:06:28,228 --> 00:06:33,061
+Most good days are the days you did not take a bad trade.
+
+59
+00:06:34,061 --> 00:06:37,849
+So when should trading become your full-time income? One simple test.
+
+60
+00:06:38,299 --> 00:06:43,941
+After the day of a big loss, one week. Not a single trade.
+
+61
+00:06:44,391 --> 00:06:50,269
+No recovery trade, no small try. Just one week, hands tied.
+
+62
+00:06:50,719 --> 00:06:58,190
+If you can do this, you have self-control. If not, do not make trading your primary income.
+
+63
+00:06:58,640 --> 00:07:04,361
+Until then, keep the job or business running, and keep trading on the side, at small risk.
+
+64
+00:07:05,361 --> 00:07:09,645
+Ask yourself these five questions. Answer each honestly.
+
+65
+00:07:10,095 --> 00:07:17,566
+One, if this money is lost, will it affect your home? Two, is the stop for every trade decided in advance?
+
+66
+00:07:18,016 --> 00:07:25,826
+Three, is the risk per trade around one percent? Four, can you say no during the day?
+
+67
+00:07:26,276 --> 00:07:31,109
+Five, can you stay a week without trading after a big loss?
+
+68
+00:07:31,559 --> 00:07:37,123
+If even one answer is no, then trading is not your income yet. It is your education.
+
+69
+00:07:38,123 --> 00:07:42,172
+And finally, a question that is the topic of the next episode.
+
+70
+00:07:42,622 --> 00:07:48,735
+Close your eyes and press buy or sell. The market has to go one way or the other.
+
+71
+00:07:49,185 --> 00:07:54,749
+So where is the edge? In the entry, or in what you do after it?
+
+72
+00:07:55,199 --> 00:08:02,278
+Our answer: money management, risk management, and self-control. That is the real edge.
+
+73
+00:08:02,728 --> 00:08:09,259
+In the next episode we will prove it with data. Coin-flip entries, and different levels of risk.
+
+74
+00:08:10,259 --> 00:08:16,606
+So, today's points. SEBI: of more than ten million traders, ninety-three percent lost.
+
+75
+00:08:17,056 --> 00:08:23,665
+Livermore: plenty of skill, but everything on the line every time. Bankrupt three times.
+
+76
+00:08:24,115 --> 00:08:32,945
+Do not trade out of need. Take when the market gives. Learn to say no. And first pass the one-week test.
+
+77
+00:08:33,945 --> 00:08:40,867
+If this helped, subscribe and send it to a friend who is putting money into trading.
+
+78
+00:08:41,317 --> 00:08:46,150
+Tell us in the comments: have you ever traded out of need? What happened?
+
+79
+00:08:46,600 --> 00:08:52,869
+Next episode: press the button with your eyes closed, so what is the real edge? See you there.
+
