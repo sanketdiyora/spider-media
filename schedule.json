@@ -3320,7 +3320,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-04/1500.mp4"
   ],
-  "caption": "Tumhare system ne 100 me se 55 trades haare, phir bhi +35R. Kaise? 📊\n\nProfit factor = kul kamaai ÷ kul nuksaan. 45 jeet × 2R = 90R, 55 haar × 1R = 55R. 90 ÷ 55 = PF 1.64, kul +35R.\n\nQuant Trading Series, Episode 8 (System ka Report Card) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #profitfactor #backtesting #tradinghindi #spidertrades",
+  "caption": "Tum apna pehla system sirf Excel me bana sakte ho. Kaunse columns chahiye, kahan galti hoti hai? 📑\n\nDate, open, high, low, close. Phir pichhle 20 din ka sabse ooncha close (MAX, aaj ki row nahi), 10 din ka sabse neecha (MIN) aur ATR ka column.\n\nQuant Trading Series, Episode 10 (Apna pehla system) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #excel #backtesting #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3330,7 +3330,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-04/1700.mp4"
   ],
-  "caption": "Tumhara stop loss kisi bade player ka khaana hai. 1,500 contract, ek saath. Kaise? 🍽️\n\nStop trigger hote hi market order ban jaata hai. 2640 toota to 1,500 contract ek saath bikne aate hain. 1,300 khareedne wale bade buyer ko itne sellers ek jagah stops me hi milte hain.\n\nOrder Flow Series, Episode 17 (Liquidity pools aur Stop hunts) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #stophunt #liquidity #tradinghindi #spidertrades",
+  "caption": "Tumhari candle me buyers 265 lot aage the. Ye delta kaise nikalta hai, aur kab haar ka signal? 🧮\n\nDelta = ask pe hua volume ghata bid pe hua volume. Ask ka jod 655, bid ka 390, to delta +265. Matlab jaldi wale buyers aage the.\n\nOrder Flow Series, Episode 13 (Delta aur CVD) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #delta #footprint #tradinghindi #spidertrades",
   "series": "orderflow_clip"
  },
  {
@@ -3391,7 +3391,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-05/1030.mp4"
   ],
-  "caption": "Tumne usi data pe test kiya jis pe system banaya? Result jhootha, loss asli. Sach kaise jaano? 🔒\n\nIn-sample: jahan niyam chune aur settings badli jaati hain. Out-of-sample: taale me band data, sirf ek baar, aakhir me kholo.\n\nQuant Trading Series, Episode 12 (Out-of-sample aur Walk-forward) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #outofsample #backtesting #tradinghindi #spidertrades",
+  "caption": "Tumne aaj ke close pe signal dekha aur usi close pe buy kiya? Ye bhavishya dekhna hai, galti. Entry kab? ⏭️\n\nAaj ka close 20 din wale column se bada ho to BUY likho, par entry agli row ke open pe. Aaj ka close din khatam hone pe hi pata chalta hai.\n\nQuant Trading Series, Episode 10 (Apna pehla system) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #backtesting #lookahead #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3401,7 +3401,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-05/1500.mp4"
   ],
-  "caption": "Tumne 1000 settings chalaayi aur best chuni? Sabse badi galti yahin. Kyun? 🎯\n\nMA ki 20 length × stop ke 10 size × 5 session = 1000 combinations. Jitne zyada combinations, utna zyada chance ki \"sabse achha\" sirf kismat ho.\n\nQuant Trading Series, Episode 9 (Overfitting) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #overfitting #optimization #tradinghindi #spidertrades",
+  "caption": "Tumhari best in-sample setting aage bhi best hogi? 60 combinations me rishta sirf 0.1. Kyun? 🔗\n\nSaathon combinations me in-sample aur out-of-sample result ka correlation sirf 0.1, lagbhag koi rishta nahi. In-sample me best chunna yahan bas shor chunna tha.\n\nQuant Trading Series, Episode 12 (Out-of-sample aur Walk-forward) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #outofsample #optimization #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3411,7 +3411,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-05/1700.mp4"
   ],
-  "caption": "Tum galat jagah phanse to tumhara loss hi agli chaal ka fuel banta hai. Kaise? ⛽\n\nPhansa hua buyer bahar niklega to bechega. Yahi bikwaali price ko aur neeche dhakelti hai. Jitne zyada log phanse, utna zyada fuel, aur unke stops ek jagah jama hote hain.\n\nOrder Flow Series, Episode 19 (Trapped traders) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #trappedtraders #liquidity #tradinghindi #spidertrades",
+  "caption": "Tumhari screen pe 10 indicator? Order flow ke liye zaroori sirf 4. Baaki shor hai, galti badhata. Kaunse 4? 🧰\n\nVolume profile, VWAP, footprint aur delta. Profile aur VWAP se level, footprint aur delta se confirmation. Screen jitni bhari, faisla utna dheema.\n\nOrder Flow Series, Episode 21 (Gold aur Forex pe Order Flow: practical setup) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #volumeprofile #vwap #tradinghindi #spidertrades",
   "series": "orderflow_clip"
  },
  {
@@ -3472,7 +3472,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-06/1030.mp4"
   ],
-  "caption": "Tum live me future nahi dekh sakte. Phir backtest me kyun? Ye galti paisa kaise khaati hai? ⏩\n\nWalk-forward: pichhle hisse pe best settings chuno, agle hisse pe bina badle trade karo, phir window aage khiskao aur dohraao. Bilkul waisa jaise live me hota hai.\n\nQuant Trading Series, Episode 12 (Out-of-sample aur Walk-forward) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #walkforward #backtesting #tradinghindi #spidertrades",
+  "caption": "Tumhara gold roz EURUSD se ~2.5 guna zyada chalta hai. Same lot = alag risk. Ye kaise naapte hain? 📏\n\nATR = ek din me market aam taur pe kitna chalta hai. Price ke % me: EURUSD 0.59, gold 1.52, Nasdaq 1.58, Bitcoin 4.12, Solana 6.62.\n\nQuant Trading Series, Episode 15 (Portfolio position sizing) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #atr #volatility #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3523,7 +3523,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-07/0700.mp4"
   ],
-  "caption": "Tumhari candle me buyers 265 lot aage the. Ye delta kaise nikalta hai, aur kab haar ka signal? 🧮\n\nDelta = ask pe hua volume ghata bid pe hua volume. Ask ka jod 655, bid ka 390, to delta +265. Matlab jaldi wale buyers aage the.\n\nOrder Flow Series, Episode 13 (Delta aur CVD) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #delta #footprint #tradinghindi #spidertrades",
+  "caption": "Tumhara delta +265, −190 ya 0? Teeno ka matlab alag, aur 1 bar akela galti karwa sakta hai. Kyun? 📶\n\nPlus = aggressive buyers bhaari, minus = sellers bhaari, zero ke paas = barabar ki ladaai. Har candle ka delta neeche ek bar banta hai. Par akela bar bas ek candle ki kahani hai.\n\nOrder Flow Series, Episode 13 (Delta aur CVD) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #delta #footprint #tradinghindi #spidertrades",
   "series": "orderflow_clip"
  },
  {
@@ -3543,7 +3543,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-07/0900.mp4"
   ],
-  "caption": "Tumhara level 2 din toota. Ek din wapas aaya, doosre din nahi. Fark kaise pehchaanoge? 🔍\n\nDin 1: low 2636, close 2643, lambi wick, delta sirf −190, phir 2655. Din 2: close 2634, phir 2628, 2625; delta −420, −380, koi buyer nahi. Level wapas nahi mila.\n\nOrder Flow Series, Episode 17 (Liquidity pools aur Stop hunts) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #stophunt #breakout #tradinghindi #spidertrades",
+  "caption": "Tumhe 300% imbalance dikha, par sirf 3 vs 1 contract? Ye galti mehngi padegi. Kab gino, kab nahi? 🔢\n\n3 contract banaam 1 contract bhi 300% hai, par uska koi matlab nahi. Isliye kam se kam volume ki shart rakho, jaise badi taraf kam se kam 50 contract hon, tabhi gino.\n\nOrder Flow Series, Episode 15 (Stacked Imbalance) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #imbalance #footprint #tradinghindi #spidertrades",
   "series": "orderflow_clip"
  },
  {
@@ -3563,7 +3563,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-07/1500.mp4"
   ],
-  "caption": "Tumhari equity line seedhi, 0 bura mahina? Ye khatre ka nishaan hai. Kyun? 🚩\n\nTeesra nishaan: nateeja bahut sundar. Lagbhag seedhi line, PF 3 se upar, koi bura mahina nahi. Asli edge aksar chhota hota hai aur raasta uchhal-kood wala.\n\nQuant Trading Series, Episode 9 (Overfitting) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #overfitting #equitycurve #tradinghindi #spidertrades",
+  "caption": "Tum gold aur EURUSD pe wahi 1 lot lagaate ho? Yahi galti account ko loss deti hai. Size kaise tay karo? ⚙️\n\nSize dollar se nahi, risk se tay karo. Size = risk dollar ÷ stop ki doori ki keemat. Tez market me stop door to size chhota, dheeme me stop paas to size bada. Har trade pe ek jaisa risk.\n\nQuant Trading Series, Episode 15 (Portfolio position sizing) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #positionsizing #riskmanagement #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3634,7 +3634,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-08/1030.mp4"
   ],
-  "caption": "Tumne ADX 30 lagaaya aur +8R mil gaya? Ruko. Ye galti kyun ho sakti hai? ✋\n\nThreshold badla: ADX 30 se upar 81 trades, +8.0R, PF 1.23. Par bahut settings aazmaao to ek achhi dikhegi hi. Ye wahi overfitting hai.\n\nQuant Trading Series, Episode 13 (Market regime: trend ya range) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #marketregime #overfitting #tradinghindi #spidertrades",
+  "caption": "Tumhe 10 saal, 10 market aur har rule ke 10 version test karne hain? Excel me haath se? Kaise? 🐍\n\nPython wahi kaam ek second me aur har baar same karta hai. Data: Dukascopy gold, March 2024 se November 2026, hourly ko daily me badla, 692 trading din.\n\nQuant Trading Series, Episode 11 (Wahi system Python me) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #python #backtesting #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3664,7 +3664,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-08/1900.mp4"
   ],
-  "caption": "Tumne 19 markets chune aur backtest +85.7R. Shaandaar? Ya galti? Sach kya hai? 🍒\n\nSirf wo 19 markets liye jo bina kharch ke faayde me the: 325 trades, +85.7R. Par nateeja dekhkar chunna overfitting hai.\n\nQuant Trading Series, Episode 16 (Costs: spread, slippage, commission) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #backtesting #overfitting #tradinghindi #spidertrades",
+  "caption": "Tumhara 100 din average wala filter kaam karta hai? Upar −20.3R, neeche −9.3R. Kyun? 📉\n\nPrice 100 din ke average se upar: 463 trades, −20.3R. Neeche: 153 trades, −9.3R. PF dono me 1 se neeche. Koi asli fark nahi.\n\nQuant Trading Series, Episode 13 (Market regime: trend ya range) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #movingaverage #backtesting #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3725,7 +3725,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-09/1500.mp4"
   ],
-  "caption": "Tumhara drawdown backtest se 1.5 guna ho gaya. Band karoge ya rukoge? Galti se pehle kaise tay karo? ⏸️\n\nLive se pehle niyam likh lo: drawdown backtest ke sabse bade drawdown ka dedh guna ho jaaye, to ruko aur jaancho. Aur har regime filter out-of-sample pe parkho.\n\nQuant Trading Series, Episode 13 (Market regime: trend ya range) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #riskmanagement #drawdown #tradinghindi #spidertrades",
+  "caption": "Tumhara hisaab 0.009 lot kehta hai, broker ka minimum 0.01. Ab risk badhaoge? Galti kahan hoti hai? 🧩\n\nChhote account me minimum lot hi tay risk tod deta hai. Do raaste: wo market chhod do, ya chhote contract wala instrument dhoondho. Risk badhaakar zabardasti fit mat karo.\n\nQuant Trading Series, Episode 15 (Portfolio position sizing) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #positionsizing #lotsize #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3735,7 +3735,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-09/1700.mp4"
   ],
-  "caption": "Tumne delta −1500 dekh ke sell kiya, phir candle upar band hui. Ab kaun phansa? 🪤\n\nPrice 2640 ke neeche 2636 gaya, delta −1500, phir close wapas 2643. Ab sellers phanse. Wo niklenge to khareedenge, aur price upar ja sakta hai.\n\nOrder Flow Series, Episode 19 (Trapped traders) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #trappedtraders #delta #tradinghindi #spidertrades",
+  "caption": "Tumhare saamne tape 1 second me 20 lines, price bhi bhaaga. Late entry ka risk? Move kab rukta hai? 🚀\n\nHar nayi line pichhle price se aage, saamne ki limit orders khatam hoti ja rahi. Yahan jaldi wale players jeet rahe hain. Aise move aksar kuch door tak chalte hain, hamesha nahi.\n\nOrder Flow Series, Episode 11 (Time & Sales (Tape)) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#orderflow #timeandsales #momentum #tradinghindi #spidertrades",
   "series": "orderflow_clip"
  },
  {
@@ -3796,7 +3796,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-10/1030.mp4"
   ],
-  "caption": "Tumhara backtest +0.03R per trade, live −0.28R. Ruko, badlo ya chalne do? Kaise tay karo? 🤷\n\n143 live trades: backtest ausat +0.03R, live −0.28R. Monte Carlo se 143 trades ke 5000 raaste banao. Aam drawdown 14.5R, 95% baar 27.6R se kam. Isi se tay hota hai bura daur normal hai ya nahi.\n\nQuant Trading Series, Episode 17 (Live vs Backtest aur Kill switch) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #killswitch #backtesting #tradinghindi #spidertrades",
+  "caption": "Tumhara system 16 me se 9 trades haara, phir bhi PF 2.52. Kya ye bharose laayak hai, ya sirf kismat? 🤔\n\n16 trades: 7 jeet, 9 haar, +9.24R, PF 2.52. 0.1R kharcha ghatao: +7.64R, PF 2.09. Par 16 trades bahut kam hain, isliye abhi bharosa nahi.\n\nQuant Trading Series, Episode 11 (Wahi system Python me) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #python #backtesting #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
@@ -3806,7 +3806,7 @@
   "media": [
    "https://raw.githubusercontent.com/sanketdiyora/spider-media/main/media/2026-12-10/1500.mp4"
   ],
-  "caption": "Tumhara live drawdown 39R. Buri kismat ya system khatam? Data kya kehta hai? 🩺\n\n99% wali seema 34.9R, live usse bhi aage. −40R ya bura: 5000 me se sirf 0.06% raaston me. Ye sirf buri kismat nahi, live market backtest jaisa nahi raha.\n\nQuant Trading Series, Episode 17 (Live vs Backtest aur Kill switch) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #killswitch #montecarlo #tradinghindi #spidertrades",
+  "caption": "Tumhare 4 crypto trades khule? Asal me ye 4 nahi, 1 bada daanv hai. Risk kitna, kaise bachoge? 🪣\n\nBitcoin aur Ethereum ka daily correlation 0.84. Saath chalne wale markets ko ek bucket maano aur us bucket ki alag seema rakho.\n\nQuant Trading Series, Episode 15 (Portfolio position sizing) — poora episode SPIDER YouTube channel pe.\nTrade setups ke liye Telegram — link bio me 🕷️\n\n⚠️ For educational purposes only. This is not financial advice. Trading involves risk; try it at your own risk.\n\n#quanttrading #correlation #portfolio #tradinghindi #spidertrades",
   "series": "quant_clip"
  },
  {
