@@ -119,6 +119,13 @@ elif cmd == 'vprivate':   # vprivate VIDEO  (hide a duplicate, reversible)
     at = access(); body = json.dumps({'id': sys.argv[2], 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}).encode()   # no publishAt -> schedule cleared
     req = urllib.request.Request('https://www.googleapis.com/youtube/v3/videos?part=status', data=body, method='PUT', headers={'Authorization':'Bearer '+at, 'Content-Type':'application/json'})
     j = json.loads(urllib.request.urlopen(req, timeout=60).read()); print('VPRIVATE_OK', j['id'], j['status'].get('privacyStatus'), 'publishAt=' + str(j['status'].get('publishAt')))
+elif cmd == 'vunsched':   # vunsched VIDEO  (private AND drop the scheduled publishAt; if YouTube keeps it, park it at 2030 so it never goes live)
+    st = {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'publishAt': None}
+    j = api('PUT','https://www.googleapis.com/youtube/v3/videos?part=status',{'id': sys.argv[2], 'status': st})
+    if j['status'].get('publishAt'):
+        st['publishAt'] = '2030-01-01T00:00:00Z'
+        j = api('PUT','https://www.googleapis.com/youtube/v3/videos?part=status',{'id': sys.argv[2], 'status': st})
+    print('VUNSCHED_OK', j['id'], j['status'].get('privacyStatus'), 'publishAt=' + str(j['status'].get('publishAt')))
 elif cmd == 'vpublic':    # vpublic VIDEO  (publish a private/scheduled video now)
     j = api('PUT','https://www.googleapis.com/youtube/v3/videos?part=status',{'id': sys.argv[2], 'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}})
     print('VPUBLIC_OK', j['id'], j['status'].get('privacyStatus'))

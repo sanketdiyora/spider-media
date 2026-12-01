@@ -20,7 +20,7 @@ for q in sorted(glob.glob(os.path.join(D,'long','*.json'))):
         x=subprocess.run([sys.executable,os.path.join(D,'yt.py')]+op,capture_output=True,text=True); print(op[0],x.stdout.strip() or x.stderr.strip()[-300:]); extra.append([op[0],x.stdout.strip()[:40]])
     rep=j.get('replace') or {}
     if rep.get('old'):
-        for op in [['vprivate',rep['old']]]+([['plremove',pl,rep['old']]] if pl else [])+([['plpos',pl,a[0],str(rep['pos'])]] if pl and 'pos' in rep else []):
+        for op in [['vunsched',rep['old']]]+([['plremove',pl,rep['old']]] if pl else [])+([['plpos',pl,a[0],str(rep['pos'])]] if pl and 'pos' in rep else []):
             x=subprocess.run([sys.executable,os.path.join(D,'yt.py')]+op,capture_output=True,text=True); print(op[0],x.stdout.strip() or x.stderr.strip()[-300:]); extra.append([op[0],x.stdout.strip()[:90] or x.stderr.strip()[-80:]])
     json.dump({**j,'yt':a[0],'privacy':a[1] if len(a)>1 else '','thumb_ok':'THUMB_OK' in r.stdout,'extra':extra,'url':f'https://youtu.be/{a[0]}'},open(done,'w'),ensure_ascii=False); ch=True
 if ch:
