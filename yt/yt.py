@@ -116,9 +116,9 @@ elif cmd == 'thumb':      # thumb VIDEO FILE.jpg
     api('POST','https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=' + sys.argv[2] + '&uploadType=media', ctype='image/jpeg', raw=open(sys.argv[3],'rb').read())
     print('THUMB_OK')
 elif cmd == 'vprivate':   # vprivate VIDEO  (hide a duplicate, reversible)
-    at = access(); body = json.dumps({'id': sys.argv[2], 'status': {'privacyStatus': 'private'}}).encode()
+    at = access(); body = json.dumps({'id': sys.argv[2], 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}).encode()   # no publishAt -> schedule cleared
     req = urllib.request.Request('https://www.googleapis.com/youtube/v3/videos?part=status', data=body, method='PUT', headers={'Authorization':'Bearer '+at, 'Content-Type':'application/json'})
-    j = json.loads(urllib.request.urlopen(req, timeout=60).read()); print('VPRIVATE_OK', j['id'], j['status'].get('privacyStatus'))
+    j = json.loads(urllib.request.urlopen(req, timeout=60).read()); print('VPRIVATE_OK', j['id'], j['status'].get('privacyStatus'), 'publishAt=' + str(j['status'].get('publishAt')))
 elif cmd == 'vpublic':    # vpublic VIDEO  (publish a private/scheduled video now)
     j = api('PUT','https://www.googleapis.com/youtube/v3/videos?part=status',{'id': sys.argv[2], 'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}})
     print('VPUBLIC_OK', j['id'], j['status'].get('privacyStatus'))
