@@ -98,6 +98,12 @@ elif cmd == 'plremove':   # plremove PLAYLIST VIDEO -> remove that video from th
     ids = [i['id'] for i in j.get('items',[]) if i['snippet']['resourceId'].get('videoId') == sys.argv[3]]
     for i in ids: api('DELETE','https://www.googleapis.com/youtube/v3/playlistItems?id=' + i)
     print('PLREMOVE_OK', sys.argv[3], len(ids))
+elif cmd == 'plpos':      # plpos PLAYLIST VIDEO POS -> move that video to position POS (0-based)
+    j = api('GET','https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=' + sys.argv[2])
+    it = [i for i in j.get('items',[]) if i['snippet']['resourceId'].get('videoId') == sys.argv[3]]
+    if not it: sys.exit('PLPOS: video not in playlist')
+    i = it[0]; api('PUT','https://www.googleapis.com/youtube/v3/playlistItems?part=snippet',{'id':i['id'],'snippet':{'playlistId':sys.argv[2],'resourceId':i['snippet']['resourceId'],'position':int(sys.argv[4])}})
+    print('PLPOS_OK', sys.argv[3], sys.argv[4])
 elif cmd == 'pllist':     # pllist PLAYLIST -> video ids in order
     j = api('GET','https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=' + sys.argv[2])
     print('PLLIST', ' '.join(i['snippet']['resourceId'].get('videoId','') for i in j.get('items',[])))
