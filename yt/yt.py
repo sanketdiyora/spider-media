@@ -126,6 +126,9 @@ elif cmd == 'vunsched':   # vunsched VIDEO  (private AND drop the scheduled publ
         st['publishAt'] = '2030-01-01T00:00:00Z'
         j = api('PUT','https://www.googleapis.com/youtube/v3/videos?part=status',{'id': sys.argv[2], 'status': st})
     print('VUNSCHED_OK', j['id'], j['status'].get('privacyStatus'), 'publishAt=' + str(j['status'].get('publishAt')))
+elif cmd == 'vsched':     # vsched VIDEO ISO_TIME  (private + scheduled publish at that time)
+    j = api('PUT','https://www.googleapis.com/youtube/v3/videos?part=status',{'id': sys.argv[2], 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False, 'publishAt': sys.argv[3]}})
+    print('VSCHED_OK', j['id'], j['status'].get('privacyStatus'), 'publishAt=' + str(j['status'].get('publishAt')))
 elif cmd == 'vpublic':    # vpublic VIDEO  (publish a private/scheduled video now)
     j = api('PUT','https://www.googleapis.com/youtube/v3/videos?part=status',{'id': sys.argv[2], 'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}})
     print('VPUBLIC_OK', j['id'], j['status'].get('privacyStatus'))
