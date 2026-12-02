@@ -166,6 +166,16 @@ elif cmd == 'research':   # research QUERIES_JSON -> RESEARCH <json>: top public
         for i in j.get('items',[]): subs[i['id']] = int(i.get('statistics',{}).get('subscriberCount',0) or 0)
     for v in vids: v['subs'] = subs.get(v['cid'], 0)
     print('RESEARCH', json.dumps(vids, ensure_ascii=False, separators=(',',':')))
+elif cmd == 'vdelete':    # vdelete VIDEO  (PERMANENT; refuses unless the video is private)
+    j = api('GET','https://www.googleapis.com/youtube/v3/videos?part=status&id=' + sys.argv[2])
+    if not j.get('items'): print('VDELETE_NOTFOUND', sys.argv[2])
+    elif j['items'][0]['status'].get('privacyStatus') != 'private': print('VDELETE_REFUSED_NOT_PRIVATE', sys.argv[2])
+    else:
+        api('DELETE','https://www.googleapis.com/youtube/v3/videos?id=' + sys.argv[2]); print('VDELETE_OK', sys.argv[2])
+elif cmd == 'watch':      # watch START END -> WATCH <json>: channel watch minutes / views / subs gained (YouTube Analytics, read-only)
+    j = api('GET','https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=' + sys.argv[2] + '&endDate=' + sys.argv[3] + '&metrics=estimatedMinutesWatched,views,subscribersGained,subscribersLost')
+    j2 = api('GET','https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=' + sys.argv[2] + '&endDate=' + sys.argv[3] + '&metrics=estimatedMinutesWatched,views&dimensions=creatorContentType')
+    print('WATCH', json.dumps({'total': j.get('rows'), 'cols': [c['name'] for c in j.get('columnHeaders', [])], 'by_type': j2.get('rows')}, separators=(',',':')))
 elif cmd == 'vstatus':    # vstatus VIDEO
     at = access(); req = urllib.request.Request('https://www.googleapis.com/youtube/v3/videos?part=status,snippet,statistics&id=' + sys.argv[2], headers={'Authorization':'Bearer '+at})
     j = json.loads(urllib.request.urlopen(req, timeout=60).read()); i = j['items'][0]
