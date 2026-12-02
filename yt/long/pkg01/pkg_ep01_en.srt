@@ -1,0 +1,304 @@
+1
+00:00:03,400 --> 00:00:07,449
+26 March 2021. A Friday.
+
+2
+00:00:07,899 --> 00:00:13,150
+Some US stocks suddenly started falling. With no news.
+
+3
+00:00:13,600 --> 00:00:18,850
+In a single day about 35 billion dollars of value was wiped off big stocks.
+
+4
+00:00:19,300 --> 00:00:23,898
+Big global banks lost more than 10 billion dollars.
+
+5
+00:00:24,348 --> 00:00:30,696
+All because of one man, whose name most people did not even know until that week.
+
+6
+00:00:31,146 --> 00:00:35,900
+The question: where did so much money come from, and where did it go?
+
+7
+00:00:37,000 --> 00:00:43,034
+Hello, this is the new SPIDER series, Where Did The Money Go? Episode 1.
+
+8
+00:00:43,484 --> 00:00:49,910
+Each episode: a true story where huge money was made, and then vanished.
+
+9
+00:00:51,010 --> 00:00:56,653
+His name is Bill Hwang. Born 1964, South Korea.
+
+10
+00:00:57,103 --> 00:01:03,059
+At 18 he moved to America with his family. His father died the next year.
+
+11
+00:01:03,509 --> 00:01:10,823
+Economics at UCLA, then an MBA, then a famous Wall Street fund, Tiger Management.
+
+12
+00:01:11,273 --> 00:01:17,882
+Its boss Julian Robertson gave him about 25 million dollars to start his own fund.
+
+13
+00:01:18,332 --> 00:01:25,019
+He named it Tiger Asia, and it grew past 5 billion dollars.
+
+14
+00:01:26,119 --> 00:01:29,045
+But in 2012 came the first stain.
+
+15
+00:01:29,495 --> 00:01:34,824
+Tiger Asia pleaded guilty to insider trading in Chinese bank shares.
+
+16
+00:01:35,274 --> 00:01:42,667
+44 million dollars in penalties to the SEC; total settlements over 60 million.
+
+17
+00:01:43,117 --> 00:01:47,557
+Later Hong Kong banned him from trading for four years.
+
+18
+00:01:48,007 --> 00:01:52,213
+Most people would stop here. Hwang just changed the name.
+
+19
+00:01:52,663 --> 00:01:59,272
+New company: Archegos Capital, a family office that manages only its own money.
+
+20
+00:01:59,722 --> 00:02:05,913
+A family office has to disclose very little. That is the first key to this story.
+
+21
+00:02:07,013 --> 00:02:12,159
+The second key: a tool called a total return swap.
+
+22
+00:02:12,609 --> 00:02:17,207
+In simple words: the bank buys the share, in its own name.
+
+23
+00:02:17,657 --> 00:02:25,938
+Hwang pays a fee and some margin; in return the full gain, or the full loss, is his.
+
+24
+00:02:26,388 --> 00:02:33,467
+On paper the bank owns the share, so Hwang never had to tell the market how much he held.
+
+25
+00:02:33,917 --> 00:02:38,436
+And he played this with many banks at the same time.
+
+26
+00:02:38,886 --> 00:02:43,875
+Each bank saw only its own piece. Nobody saw the full picture.
+
+27
+00:02:44,975 --> 00:02:49,808
+By 2020 Archegos had about 10 billion dollars.
+
+28
+00:02:50,258 --> 00:02:54,464
+At one point it passed 36 billion dollars.
+
+29
+00:02:54,914 --> 00:03:03,038
+But the real bet was far bigger: on borrowed money, about 160 billion dollars of stock exposure.
+
+30
+00:03:03,488 --> 00:03:08,320
+And it was not spread out; it was crammed into a handful of stocks.
+
+31
+00:03:08,770 --> 00:03:14,491
+ViacomCBS, Discovery, Baidu, Tencent Music, Vipshop.
+
+32
+00:03:14,941 --> 00:03:20,087
+When a buyer that big keeps buying quietly, prices only go up.
+
+33
+00:03:20,537 --> 00:03:26,023
+By his own account, his wealth once reached 30 billion dollars.
+
+34
+00:03:27,123 --> 00:03:29,892
+Now the simple maths of leverage.
+
+35
+00:03:30,342 --> 00:03:37,029
+Say on your own 100, with borrowing, you buy 500 worth. Five times.
+
+36
+00:03:37,479 --> 00:03:44,167
+It goes up 10 percent: a profit of 50. Your money grew 50 percent.
+
+37
+00:03:44,617 --> 00:03:50,729
+But if it falls 20 percent, the loss is 100. All your money is gone.
+
+38
+00:03:51,179 --> 00:03:57,606
+On the way up leverage feels like magic. On the way down it becomes a noose.
+
+39
+00:03:58,706 --> 00:04:05,053
+22 March 2021. ViacomCBS closed above 100 dollars.
+
+40
+00:04:05,503 --> 00:04:10,101
+About 800 percent above its 2020 low.
+
+41
+00:04:10,551 --> 00:04:15,383
+The company thought: good price, let us raise money by selling new shares.
+
+42
+00:04:15,833 --> 00:04:21,476
+24 March: a 3 billion dollar offering, shares at 85 dollars.
+
+43
+00:04:21,926 --> 00:04:30,050
+Suddenly lots of new shares in the market. The price fell, about 23 percent during the offering.
+
+44
+00:04:30,500 --> 00:04:37,266
+For the one holding the biggest bet on borrowed money, this fall was deadly.
+
+45
+00:04:38,366 --> 00:04:44,792
+When prices fall, the bank says: deposit more money. That is a margin call.
+
+46
+00:04:45,242 --> 00:04:47,932
+Archegos had no money to give.
+
+47
+00:04:48,382 --> 00:04:58,100
+Before Friday, big banks held a call with Hwang. Credit Suisse wanted everyone to pause and sell slowly. No deal was reached.
+
+48
+00:04:58,550 --> 00:05:01,711
+Now there was only one question: who sells first?
+
+49
+00:05:02,161 --> 00:05:06,131
+On 26 March Archegos defaulted on its margin calls.
+
+50
+00:05:06,581 --> 00:05:15,986
+That Friday Goldman sold about 10.5 billion dollars of stock in big blocks, 6.6 billion before the market even opened.
+
+51
+00:05:16,436 --> 00:05:23,436
+Morgan Stanley sold fast too. Deutsche Bank quickly unwound about 4 billion.
+
+52
+00:05:23,886 --> 00:05:28,092
+ViacomCBS fell 27 percent that one day.
+
+53
+00:05:28,542 --> 00:05:35,700
+Whoever bought at 85 dollars two days earlier held a 48 dollar share a few days later.
+
+54
+00:05:36,800 --> 00:05:39,882
+In this race, the slow ones got trapped.
+
+55
+00:05:40,332 --> 00:05:44,851
+Credit Suisse lost about 5.5 billion dollars.
+
+56
+00:05:45,301 --> 00:05:52,380
+Its exposure to Archegos was about 20 billion, four times its next biggest client.
+
+57
+00:05:52,830 --> 00:05:58,159
+This one client wiped out five years of the bank's investment banking profit.
+
+58
+00:05:58,609 --> 00:06:09,137
+Nomura about 2.85 billion. Morgan Stanley 911 million. UBS 774 million.
+
+59
+00:06:09,587 --> 00:06:20,271
+Credit Suisse's own review found it should have demanded about 3 billion more collateral. It asked for less than half, and Archegos ignored even that.
+
+60
+00:06:20,721 --> 00:06:26,363
+The bank's CEO said he was not even aware Archegos existed.
+
+61
+00:06:26,813 --> 00:06:35,643
+Nine people were fired, 70 million in bonuses clawed back, and a 387 million dollar fine in 2023.
+
+62
+00:06:36,743 --> 00:06:43,587
+27 April 2022: Hwang and his CFO were charged with fraud and racketeering.
+
+63
+00:06:44,037 --> 00:06:50,881
+The charge: he lied to banks about his portfolio to keep the borrowing coming.
+
+64
+00:06:51,331 --> 00:06:56,242
+July 2024: convicted on 10 of 11 counts.
+
+65
+00:06:56,692 --> 00:07:02,804
+November 2024: sentenced to 18 years. The case is on appeal.
+
+66
+00:07:03,254 --> 00:07:13,050
+The man who by his own account was once worth 30 billion said in November 2024 he was worth about 55 million.
+
+67
+00:07:14,150 --> 00:07:15,953
+So where did the money go?
+
+68
+00:07:16,403 --> 00:07:23,482
+The wealth created by rising prices was never real. Borrowed buying had inflated those prices.
+
+69
+00:07:23,932 --> 00:07:28,138
+When the selling came, those prices fell just as fast.
+
+70
+00:07:28,588 --> 00:07:37,678
+The loss was shared: Hwang's own money, the slow banks' money, and ordinary investors who bought high.
+
+71
+00:07:38,778 --> 00:07:45,779
+Three lessons. One: leverage gives you double speed, in both directions.
+
+72
+00:07:46,229 --> 00:07:52,499
+Two: all your money in a few stocks means one mistake ends everything.
+
+73
+00:07:52,949 --> 00:08:01,464
+Three: if you hide your real exposure even from yourself, spread across brokers, you are making the same mistake.
+
+74
+00:08:01,914 --> 00:08:07,061
+Making big money is hard. Keeping it is harder.
+
+75
+00:08:07,511 --> 00:08:15,948
+Next time: another story where money was made and vanished. Subscribe so you do not miss it.
+
+76
+00:08:16,398 --> 00:08:20,526
+This video is for information only, not financial advice.
+
