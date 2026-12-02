@@ -10,6 +10,7 @@ async def one(r):
         elif ch['type'] == 'WordBoundary': words.append({'w': ch['text'], 't0': ch['offset'] / 1e7, 't1': (ch['offset'] + ch['duration']) / 1e7})
     open(f"tts/out/{r['name']}.mp3", 'wb').write(audio); json.dump(words, open(f"tts/out/{r['name']}.words.json", 'w'), ensure_ascii=False)
     print('TTS', r['name'], len(audio), len(words))
+os.makedirs("tts/out", exist_ok=True)
 for f in sorted(glob.glob('tts/req/*.json')):
     r = json.load(open(f))
     if not os.path.exists(f"tts/out/{r['name']}.mp3"): asyncio.run(one(r))
