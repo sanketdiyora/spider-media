@@ -1,0 +1,41 @@
+=== 1  WHITEBOARD x F&O DATA ===
+10 mein se 9 traders F&O mein kyun haarte hain? SEBI ka data
+SEBI ki study: FY26 mein 87.7% individual F&O traders ne loss kiya. 5 saal mein sirf 0.5% har saal profit mein. Problem market nahi, overtrading hai.
+Us dost ko bhejo jo roz options kharidta hai.
+Educational content only. Not financial advice. Source: SEBI study (Aug 2026).
+#FnO #OptionsTrading #SEBI #StockMarketIndia #TradingPsychology
+
+=== 2  CASE FILE x KETAN PAREKH ===
+Ketan Parekh aur K-10 scam: jab chhote shares rocket bane
+Zee Rs 127 se Rs 10,000. Circular trading, bank ka paisa, aur March 2001 ka crash. Sacchi kahani, case file style.
+Us dost ko bhejo jo tip pe penny stock kharidta hai.
+Educational content only. Not financial advice. Facts from public records.
+#KetanParekh #StockMarketScam #PennyStocks #ShareMarket #SacchiKahani
+
+=== 3  COMIC x JESSE LIVERMORE ===
+Jesse Livermore: 1929 crash mein $100 million kamaye, phir sab haar gaya
+Boy Plunger ki kahani: 1906, 1907, 1929 ke bade trades, teen baar bankruptcy. Sabse bada lesson: apne rules pe chalo.
+Us dost ko bhejo jo har loss ke baad double lagata hai.
+Educational content only. Not financial advice. Facts from public records.
+#JesseLivermore #TradingLegends #StockMarket #TradingPsychology #Trader
+
+=== 4  TERMINAL x KNIGHT CAPITAL ===
+Ek software bug, 45 minute, $440 million loss: Knight Capital 2012
+Ek server pe purana code reh gaya aur orders rukte hi nahi the. Algo traders ke liye sabse bada lesson: kill switch aur max-loss limit.
+Apne algo wale dost ko bhejo.
+Educational content only. Not financial advice. Facts from public records.
+#AlgoTrading #KnightCapital #TradingBot #StockMarket #Quant
+
+=== 5  COLLAGE x SATYAM ===
+Ek chitthi jisne market hila diya: Satyam scam 2009
+Rs 7,136 crore ka cash, bank balance aur interest jo tha hi nahi. Bada brand, bada auditor, phir bhi saalon tak kisi ko pata nahi chala.
+Us dost ko bhejo jo sirf brand dekh ke share kharidta hai.
+Educational content only. Not financial advice. Facts from public records.
+#Satyam #CorporateFraud #StockMarketIndia #Investing #SacchiKahani
+
+=== 6  ISOMETRIC x SILICON VALLEY BANK ===
+Bank jo 2 din mein doob gaya: Silicon Valley Bank ki kahani
+Safe bonds, rate hike, $1.8 billion loss aur ek din mein $42 billion nikalne ki koshish. Bank run kaise hota hai, simple mein.
+Us dost ko bhejo jo kehta hai bank mein paisa hamesha safe hai.
+Educational content only. Not financial advice. Facts from Fortune, NPR.
+#SVB #BankRun #InterestRates #Finance #SacchiKahani
