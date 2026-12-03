@@ -1,0 +1,17 @@
+name: Free TTS (Gemini, emotion)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  gemini:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tts, sparse-checkout-cone-mode: true}
+      - run: python3 tts/gemini/run.py
+        env: {GEMINI_KEY: '${{ secrets.GEMINI_KEY }}'}
+      - if: always()
+        run: |
+          git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
+          git add tts/gemini/out 2>/dev/null; git commit -m "gemini tts [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
