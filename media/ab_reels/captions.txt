@@ -39,3 +39,15 @@ Safe bonds, rate hike, $1.8 billion loss aur ek din mein $42 billion nikalne ki 
 Us dost ko bhejo jo kehta hai bank mein paisa hamesha safe hai.
 Educational content only. Not financial advice. Facts from Fortune, NPR.
 #SVB #BankRun #InterestRates #Finance #SacchiKahani
+
+=== 7_orderflow_iceberg.mp4 ===
+Screen pe sirf 20 contract, phir bhi 640 bik gaye aur price 1 tick nahi hila. Kaun chhupa tha? 🧊
+
+Iceberg order: bada player apna size chhupata hai, sirf chhota hissa dikhata hai. 3 nishaan: same price pe baar baar refill, bika volume dikhe size se kai guna, price aage nahi badhta. Ulta khel spoofing: bada order dikhao, bharne se pehle gaayab.
+Iceberg Rule: book iraada hai, tape saboot.
+
+📘 Free Order Flow PDF (24 lessons + 10 setups): Follow karo aur comment karo ORDERFLOW, PDF DM me aayegi.
+
+⚠️ Educational example only. Not financial advice. Trading involves risk of loss.
+
+#orderflow #trading #goldtrading #daytrading #spidertrades
