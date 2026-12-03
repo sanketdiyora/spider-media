@@ -20,12 +20,14 @@ async def one(text, voice, rate, pitch, base):
 for f in sorted(glob.glob('tts/req/*.json')):
     r = json.load(open(f)); d = f"tts/out/{r['name']}"
     if os.path.exists(d + '/done'): continue
-    os.makedirs(d, exist_ok=True); cs = chunks(r['text'])
-    for i, t in enumerate(cs):
-        base = f'{d}/{i:02d}'
+    os.makedirs(d, exist_ok=True)
+    # optional per-line prosody: "segments": [{"text","rate","pitch"}] -> one chunk per segment
+    segs = r.get('segments') or [{'text': t} for t in chunks(r['text'])]; cs = [g['text'] for g in segs]
+    for i, g in enumerate(segs):
+        t = g['text']; base = f'{d}/{i:02d}'
         if os.path.exists(base + '.mp3'): continue
         for k in range(6):
-            try: asyncio.run(one(t, r.get('voice', 'hi-IN-MadhurNeural'), r.get('rate', '+0%'), r.get('pitch', '+0Hz'), base)); break
+            try: asyncio.run(one(t, r.get('voice', 'hi-IN-MadhurNeural'), g.get('rate', r.get('rate', '+0%')), g.get('pitch', r.get('pitch', '+0Hz')), base)); break
             except Exception as e: print('retry', r['name'], i, k, type(e).__name__); time.sleep(5 + 5 * k)
         else: raise SystemExit('TTS failed ' + r['name'])
     json.dump(cs, open(d + '/chunks.json', 'w'), ensure_ascii=False); open(d + '/done', 'w').write('ok'); print('TTS', r['name'], len(cs))
