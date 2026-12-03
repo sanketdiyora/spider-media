@@ -11,7 +11,10 @@ jobs:
         with: {sparse-checkout: tts, sparse-checkout-cone-mode: true}
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+      - run: |
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+          pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          python3 -c "import torch, torchaudio; print(torch.__version__, torchaudio.__version__)"
       - run: python3 tts/parler/run.py
       - if: always()
         run: |
