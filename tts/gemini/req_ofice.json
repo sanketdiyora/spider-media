@@ -1,0 +1,81 @@
+[
+{
+"name": "of_ice",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate this in natural Hindi (Hinglish, written in Roman letters; say English words like contract, order, price, buyers, iceberg, spoofing, support, refill, volume, PDF, DM in English) like an energetic Indian trading-education YouTube creator telling a gripping market story. Emotional and expressive but natural, never robotic. Follow the DIRECTOR'S NOTES for each line's emotion. Short pauses at '...' and '—'. Brisk overall, about 3 words per second. Say prices the trader way in English: 2650 = 'twenty-six fifty', 2651 = 'twenty-six fifty-one', 2642 = 'twenty-six forty-two', 2645 = 'twenty-six forty-five', 2646 = 'twenty-six forty-six', 2638 = 'twenty-six thirty-eight'. Say counts in Hindi: 20 = 'bees', 32 = 'battees', 640 = 'chhe sau chaalees', 900 = 'nau sau', 24 = 'chaubees', 10 = 'das'. US = 'U S', DOM = 'dom', ORDERFLOW = 'order flow' said slowly and clearly. Speak EVERY line of the transcript exactly once — do not skip or repeat any line.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"curious, intriguing hook",
+"Screen pe sirf 20 contract dikh rahe the... phir bhi usi price pe 640 contract bik gaye."
+],
+[
+"shocked",
+"Aur price ek tick bhi upar nahi gaya. Ye jaadu nahi tha... ye ek chhupa hua seller tha."
+],
+[
+"calm, explaining",
+"Isko kehte hain iceberg order. Barf ke pahaad jaisa — upar thoda sa dikhta hai, neeche bahut bada."
+],
+[
+"explaining, building",
+"Example dekho. Gold futures, ask 2650 pe sirf 20 contract. Buyers aaye... 20 bhar gaye."
+],
+[
+"suspense, rhythmic",
+"Aur turant phir se 20 aa gaye. Phir 20. Phir 20."
+],
+[
+"reveal, emphatic",
+"Paanch minute mein 32 baar refill. 32 guna 20 — 640 contract. Aur 2651 ek baar bhi nahi chhua."
+],
+[
+"dark, falling",
+"Buyers thak gaye... aur price seedha 2642 tak gira."
+],
+[
+"curious, conversational",
+"Bada player apna size chhupata kyun hai? Kyunki agar sab dekh lein ki upar 640 ka seller baitha hai... to uske saamne koi khareedega hi nahi."
+],
+[
+"clear, teacher-like, counting",
+"Pehchaan ke teen nishaan. Ek: ek hi price pe baar baar refill. Do: bika hua volume, dikhe hue size se kai guna. Teen: price aage nahi badhta."
+],
+[
+"mysterious, twist",
+"Ab iska ulta khel — spoofing. 2645 pe achaanak 900 contract ka bid dikha. Log bole: mazboot support!"
+],
+[
+"shocked, fast",
+"Price 2646 aaya... aur wo 900 gaayab! Ek bhi contract nahi bhara. Price 2638."
+],
+[
+"serious, firm",
+"Spoofing US futures mein gair-kaanooni hai. Hum sirf pehchaanna seekh rahe hain."
+],
+[
+"warm, memorable rule",
+"To yaad rakho — Iceberg Rule: book iraada hai, tape saboot. Jo dikha, us pe nahi... jo bhara, us pe bharosa karo."
+],
+[
+"serious, advice",
+"Aur andaaze se trade mat karo. Level palte, close wapas aaye, tab socho. Stop hamesha iceberg ke us paar."
+],
+[
+"excited, generous offer",
+"Iceberg, spoofing, aur aise 24 order flow lessons, 10 setups ke saath, maine ek free PDF mein daal diye hain."
+],
+[
+"excited, clear call to action",
+"Follow karo, aur comment karo ORDERFLOW. PDF seedha tumhare DM mein aa jaayegi."
+],
+[
+"warm, friendly",
+"Aur ye video us dost ko bhejo jo DOM dekh ke trade karta hai."
+]
+]
+}
+]
