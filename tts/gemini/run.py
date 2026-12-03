@@ -10,10 +10,16 @@ pref = [n for n in names if 'flash' in n]; model = sorted(pref)[-1] if pref else
 RQ = json.load(open(os.environ.get('REQ', 'tts/gemini/req.json'))); RQ = RQ if isinstance(RQ, list) else [RQ]
 os.makedirs('tts/gemini/out', exist_ok=True)
 for r, v in [(r, v) for r in RQ for v in r['voices']]:
-    script = '\n'.join(f'[{c}] {t}' if c else t for c, t in r['lines'])
-    prompt = r['style'] + '\n\n' + script
+    if r.get('mode') == 'notes':      # emotions only in DIRECTOR'S NOTES, transcript stays clean (inline tags got read aloud)
+        notes = '\n'.join(f'- Line {i + 1}: {c or "natural"}' for i, (c, t) in enumerate(r['lines']))
+        trans = '\n'.join(t for c, t in r['lines'])
+        prompt = (r['style'] + "\n\n### DIRECTOR'S NOTES (performance guidance only - NEVER speak these words)\n" + notes +
+                  "\n\n### TRANSCRIPT (speak ONLY these lines, exactly, in order)\n" + trans)
+    else:
+        script = '\n'.join(f'[{c}] {t}' if c else t for c, t in r['lines'])
+        prompt = r['style'] + '\n\n' + script
     out = f"tts/gemini/out/{r['name']}_{v}.wav"
-    if os.path.exists(out): continue
+    if os.path.exists(out) and not r.get('force'): continue
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"],
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}}}}
     for k in range(3):
