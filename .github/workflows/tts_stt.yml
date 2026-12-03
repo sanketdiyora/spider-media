@@ -1,0 +1,19 @@
+name: TTS self-audit (whisper)
+on:
+  workflow_dispatch:
+    inputs:
+      names: {default: ''}
+permissions:
+  contents: write
+jobs:
+  stt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tts, sparse-checkout-cone-mode: true}
+      - run: pip install -q faster-whisper numpy && python3 tts/gemini/stt.py ${{ inputs.names }}
+      - if: always()
+        run: |
+          git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
+          git add tts/gemini/out; git commit -m "stt [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done

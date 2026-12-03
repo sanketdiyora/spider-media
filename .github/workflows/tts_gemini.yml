@@ -13,7 +13,6 @@ jobs:
         with: {sparse-checkout: tts, sparse-checkout-cone-mode: true}
       - run: python3 tts/gemini/run.py
         env: {GEMINI_KEY: '${{ secrets.GEMINI_KEY }}', REQ: '${{ inputs.req }}'}
-      - run: pip install -q faster-whisper && python3 tts/gemini/stt.py
       - if: always()
         run: |
           git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
