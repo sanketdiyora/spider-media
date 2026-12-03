@@ -1,0 +1,372 @@
+[
+{
+"name": "wb_fno",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate this in natural Hindi (Hinglish, written in Roman letters; say English words in English) like a gripping Indian true-story YouTube narrator. Emotional and dramatic but natural, never robotic. Follow the emotion in [brackets] for each line (never read the brackets aloud). Short pauses at '...' and '—', fast energetic pace on exciting lines, slower on sad lines. Brisk overall, about 3 words per second. Read numbers the Indian way in Hindi (for example 87.7 percent = 'sattasi point saat percent', 1929 = 'nineteen twenty-nine'). 'spider trades' is a brand name, say it in English.",
+"lines": [
+[
+"curious",
+"Das mein se nau. Haan... das mein se nau log F&O mein paisa gawa rahe hain."
+],
+[
+"firm",
+"Ye main nahi keh raha — SEBI ki study keh rahi hai."
+],
+[
+"firm",
+"Financial year 2026 mein, 87.7 percent individual traders ne loss kiya. Ek saal pehle? 91 percent."
+],
+[
+"shocked",
+"Aur sabse khatarnaak baat — loss ek baar ka nahi hota."
+],
+[
+"conversational",
+"Jo traders do saal lagataar loss mein the... unme se 90 percent teesre saal bhi loss mein gaye."
+],
+[
+"shocked",
+"Paanch saal ka data dekho — 65.6 percent ne har saal loss kiya. Aur har saal profit? Sirf 0.5 percent!"
+],
+[
+"curious",
+"Toh ye paisa jaata kahan hai?"
+],
+[
+"serious",
+"FY26 mein bade proprietary trading desks ne kamaye — 44,000 crore rupaye."
+],
+[
+"serious, grave",
+"Aur 30 saal se kam umar ke traders? Apne portfolio se 93 guna zyada derivatives turnover."
+],
+[
+"firm",
+"Matlab problem market nahi hai... problem hai overtrading."
+],
+[
+"warm, friendly",
+"Toh yaad rakho — Survival Rule. Pehle seekho, size chhota rakho, aur har trade pe stop-loss."
+],
+[
+"firm",
+"Aur ye mat maano ki tum wo 0.5 percent ho. Pehle data dekho."
+],
+[
+"warm, friendly",
+"Ye reel us dost ko bhejo jo roz options kharidta hai. Aisi aur sacchi kahaniyan ke liye follow karo — spider trades."
+]
+]
+},
+{
+"name": "cf_kp",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate this in natural Hindi (Hinglish, written in Roman letters; say English words in English) like a gripping Indian true-story YouTube narrator. Emotional and dramatic but natural, never robotic. Follow the emotion in [brackets] for each line (never read the brackets aloud). Short pauses at '...' and '—', fast energetic pace on exciting lines, slower on sad lines. Brisk overall, about 3 words per second. Read numbers the Indian way in Hindi (for example 87.7 percent = 'sattasi point saat percent', 1929 = 'nineteen twenty-nine'). 'spider trades' is a brand name, say it in English.",
+"lines": [
+[
+"whispering, mysterious",
+"Harshad Mehta ki firm mein kaam kar chuka ek CA... jo khud agla Big Bull ban gaya."
+],
+[
+"",
+"Mumbai ka broker. Naam — Ketan Parekh."
+],
+[
+"conversational",
+"Usne chune kuch chhote-chhote shares. Market ne naam diya — K-10."
+],
+[
+"excited",
+"Zee Telefilms — 127 rupaye se 10,000! Sonata Software — 90 se lagbhag 2,937!"
+],
+[
+"curious",
+"Itni tezi kaise? Circular trading. Apne hi logon ke beech shares ghumao... aur price upar."
+],
+[
+"serious",
+"Aur paisa? Banks se. Madhavpura Mercantile Co-operative Bank — jahan wo khud director tha."
+],
+[
+"serious, grave",
+"Phir aaya February 2001. Brokers ka ek bear cartel K-10 shares bechne laga."
+],
+[
+"firm",
+"1 March 2001 — budget ke din Sensex 176 points gira. RBI ne uske pay orders clear karne se mana kar diya."
+],
+[
+"shocked",
+"Phir Calcutta Stock Exchange pe, after-hours... saare shares dump! Agle din market crash."
+],
+[
+"sad",
+"Phanse insurance companies, mutual funds... aur unke peeche aam log."
+],
+[
+"firm",
+"30 March 2001 — giraftaar. SEBI ne 14 saal ka trading ban lagaya."
+],
+[
+"serious, grave",
+"Aur January 2025 mein... SEBI ne front-running ke case mein phir se ban kiya."
+],
+[
+"firm",
+"Lesson: jab koi chhota share bina news ke rocket ban jaaye... samjho koi aur chala raha hai."
+],
+[
+"warm, friendly",
+"Ye case file us dost ko bhejo jo tip pe penny stock kharidta hai. Aisi aur sacchi kahaniyan ke liye follow karo — spider trades."
+]
+]
+},
+{
+"name": "cm_jl",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate this in natural Hindi (Hinglish, written in Roman letters; say English words in English) like a gripping Indian true-story YouTube narrator. Emotional and dramatic but natural, never robotic. Follow the emotion in [brackets] for each line (never read the brackets aloud). Short pauses at '...' and '—', fast energetic pace on exciting lines, slower on sad lines. Brisk overall, about 3 words per second. Read numbers the Indian way in Hindi (for example 87.7 percent = 'sattasi point saat percent', 1929 = 'nineteen twenty-nine'). 'spider trades' is a brand name, say it in English.",
+"lines": [
+[
+"excited",
+"Ek aadmi jisne 1929 ke crash mein kamaye — lagbhag 100 million dollar!"
+],
+[
+"curious",
+"Aur phir... sab kuch haar gaya. Kaise?"
+],
+[
+"",
+"Boston, 1891. 14 saal ka ladka, board pe stock prices likhta tha — 5 dollar hafta."
+],
+[
+"impressed",
+"Bucket shops mein itna jeeta ki log bolne lage — Boy Plunger!"
+],
+[
+"excited",
+"1906 — San Francisco earthquake se ek din pehle Union Pacific short. Profit — 2 lakh 50 hazaar dollar!"
+],
+[
+"excited",
+"1907 ke panic mein — ek hi din mein 10 lakh dollar."
+],
+[
+"shocked",
+"Aur 1929... jab poori duniya doob rahi thi, wo short tha. Lagbhag 100 million dollar!"
+],
+[
+"serious, grave",
+"Lekin... wo apne hi rules todta raha."
+],
+[
+"sad",
+"Teen baar bankrupt. 1934 mein — assets sirf 84,000 dollar... aur karza 25 lakh dollar."
+],
+[
+"sad",
+"1940 mein, 63 saal ki umar mein, unki maut ho gayi."
+],
+[
+"firm",
+"Usi saal unki book aayi — How to Trade in Stocks."
+],
+[
+"warm, friendly",
+"Toh Livermore Rule: market ko samajhna aasaan hai... khud ko control karna mushkil. Apne rules pe chalo."
+],
+[
+"warm, friendly",
+"Ye reel us dost ko bhejo jo har loss ke baad double lagata hai. Aisi aur sacchi kahaniyan ke liye follow karo — spider trades."
+]
+]
+},
+{
+"name": "tm_kc",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate this in natural Hindi (Hinglish, written in Roman letters; say English words in English) like a gripping Indian true-story YouTube narrator. Emotional and dramatic but natural, never robotic. Follow the emotion in [brackets] for each line (never read the brackets aloud). Short pauses at '...' and '—', fast energetic pace on exciting lines, slower on sad lines. Brisk overall, about 3 words per second. Read numbers the Indian way in Hindi (for example 87.7 percent = 'sattasi point saat percent', 1929 = 'nineteen twenty-nine'). 'spider trades' is a brand name, say it in English.",
+"lines": [
+[
+"",
+"1 August 2012. New York. Subah saade nau baje."
+],
+[
+"",
+"Knight Capital — America ki sabse badi stock trading firms mein se ek."
+],
+[
+"curious",
+"Us din naya trading software live hua. Par aath servers mein se ek pe... naya code copy hi nahi hua."
+],
+[
+"serious, grave",
+"Us server pe abhi bhi pada tha ek purana, band function — Power Peg."
+],
+[
+"shocked",
+"Market khulte hi... wo server orders bhejta gaya. Bhejta gaya. Rukta hi nahi tha!"
+],
+[
+"excited",
+"Sirf 45 minute mein — 40 lakh executions. 39 crore se zyada shares."
+],
+[
+"conversational",
+"148 companies ke share prices hil gaye."
+],
+[
+"serious, grave",
+"Jab tak system band hua... loss ho chuka tha — 440 million dollar."
+],
+[
+"sad",
+"Ek hi din mein company ki value ka 75 percent saaf."
+],
+[
+"firm",
+"Bachne ke liye investors se 400 million dollar uthane pade. Aur December 2012 mein Knight bik gayi."
+],
+[
+"firm",
+"Lesson algo traders ke liye: code mein ek chhoti si galti... aur poora account khatam."
+],
+[
+"warm, friendly",
+"Isliye har bot mein kill switch, max-loss limit aur testing — zaroori hai."
+],
+[
+"warm, friendly",
+"Ye reel apne algo wale dost ko bhejo. Aisi aur sacchi kahaniyan ke liye follow karo — spider trades."
+]
+]
+},
+{
+"name": "cl_sy",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate this in natural Hindi (Hinglish, written in Roman letters; say English words in English) like a gripping Indian true-story YouTube narrator. Emotional and dramatic but natural, never robotic. Follow the emotion in [brackets] for each line (never read the brackets aloud). Short pauses at '...' and '—', fast energetic pace on exciting lines, slower on sad lines. Brisk overall, about 3 words per second. Read numbers the Indian way in Hindi (for example 87.7 percent = 'sattasi point saat percent', 1929 = 'nineteen twenty-nine'). 'spider trades' is a brand name, say it in English.",
+"lines": [
+[
+"serious, grave",
+"7 January 2009. Ek chitthi... jisne India ka share market hila diya."
+],
+[
+"",
+"Likhne wala — Satyam Computers ka founder, Ramalinga Raju."
+],
+[
+"impressed",
+"Satyam — kabhi India ki chauthi sabse badi software company. Fortune 500 ki ek-tihai companies uski client."
+],
+[
+"shocked",
+"Chitthi mein kabool kiya: 7,136 crore rupaye ka cash aur bank balance... tha hi nahi!"
+],
+[
+"whispering",
+"Raju ne likha — ye sher ki sawaari jaisa tha... utarna nahi aata tha, bina khaaye jaane ke."
+],
+[
+"curious",
+"Shak kab shuru hua? December 2008. Satyam ne Raju ke parivaar ki Maytas companies mein 1.6 billion dollar lagane ka plan banaya."
+],
+[
+"conversational",
+"Investors bhadke... aur deal usi din cancel."
+],
+[
+"shocked",
+"Aur chitthi wale din? Share 77 percent gira — sirf 30 rupaye."
+],
+[
+"serious, grave",
+"Auditor tha PricewaterhouseCoopers... phir bhi saalon tak kisi ko pata nahi chala."
+],
+[
+"firm",
+"Baad mein bachi hui Satyam Tech Mahindra ko bik gayi. Aur 2015 mein Raju ko 7 saal ki saza."
+],
+[
+"firm",
+"Lesson: badi company, bada auditor — ye guarantee nahi hai. Cash flow khud check karo."
+],
+[
+"warm, friendly",
+"Ye reel us dost ko bhejo jo sirf brand dekh ke share kharidta hai. Aisi aur sacchi kahaniyan ke liye follow karo — spider trades."
+]
+]
+},
+{
+"name": "is_svb",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate this in natural Hindi (Hinglish, written in Roman letters; say English words in English) like a gripping Indian true-story YouTube narrator. Emotional and dramatic but natural, never robotic. Follow the emotion in [brackets] for each line (never read the brackets aloud). Short pauses at '...' and '—', fast energetic pace on exciting lines, slower on sad lines. Brisk overall, about 3 words per second. Read numbers the Indian way in Hindi (for example 87.7 percent = 'sattasi point saat percent', 1929 = 'nineteen twenty-nine'). 'spider trades' is a brand name, say it in English.",
+"lines": [
+[
+"whispering, mysterious",
+"Ek bank... jo sirf do din mein khatam ho gaya."
+],
+[
+"",
+"Silicon Valley Bank. Tech startups ka favourite bank."
+],
+[
+"impressed",
+"Pandemic boom mein deposits pahunche — lagbhag 175 billion dollar."
+],
+[
+"conversational",
+"Bank ne ye paisa lagaya long-term US government bonds mein. Safe... hai na?"
+],
+[
+"serious, grave",
+"Phir 2022 — Fed ne interest rates tezi se badhaye. Aur purane bonds ki value giri."
+],
+[
+"firm",
+"8 March 2023 — bank ne bataya: bonds bechne pe 1.8 billion dollar ka loss."
+],
+[
+"shocked",
+"Startups dar gaye. Agle hi din — 42 billion dollar nikalne ki koshish!"
+],
+[
+"serious, grave",
+"Din khatam hote-hote bank ka cash — minus 958 million dollar."
+],
+[
+"sad",
+"10 March — regulators ne bank band kar diya. 2008 ke baad America ka sabse bada bank failure."
+],
+[
+"curious",
+"Bank toh safe bonds mein tha... phir dooba kyun? Kyunki safe ka matlab — turant paisa nahi hota."
+],
+[
+"conversational",
+"Aur zyaadatar accounts 2.5 lakh dollar ki insurance limit se upar the. Isliye panic itna tez."
+],
+[
+"hopeful",
+"Baad mein sarkaar ne saare depositors ko unka poora paisa dilaya."
+],
+[
+"firm",
+"Lesson: rates badhe toh bonds girte hain. Aur aaj bank run phone ki speed se hota hai."
+],
+[
+"warm, friendly",
+"Ye reel us dost ko bhejo jo kehta hai bank mein paisa hamesha safe hai. Aisi aur sacchi kahaniyan ke liye follow karo — spider trades."
+]
+]
+}
+]

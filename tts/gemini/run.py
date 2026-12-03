@@ -7,10 +7,11 @@ names = [m['name'] for m in get(B + '/models?pageSize=200')['models'] if 'tts' i
 print('tts models:', names)
 model = sorted(names, key=lambda n: ('pro' in n, n))[-1] if names else 'models/gemini-2.5-flash-preview-tts'
 pref = [n for n in names if 'flash' in n]; model = sorted(pref)[-1] if pref else model
-r = json.load(open('tts/gemini/req.json')); os.makedirs('tts/gemini/out', exist_ok=True)
-script = '\n'.join(f'[{c}] {t}' if c else t for c, t in r['lines'])
-prompt = r['style'] + '\n\n' + script
-for v in r['voices']:
+RQ = json.load(open(os.environ.get('REQ', 'tts/gemini/req.json'))); RQ = RQ if isinstance(RQ, list) else [RQ]
+os.makedirs('tts/gemini/out', exist_ok=True)
+for r, v in [(r, v) for r in RQ for v in r['voices']]:
+    script = '\n'.join(f'[{c}] {t}' if c else t for c, t in r['lines'])
+    prompt = r['style'] + '\n\n' + script
     out = f"tts/gemini/out/{r['name']}_{v}.wav"
     if os.path.exists(out): continue
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"],
