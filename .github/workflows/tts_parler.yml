@@ -16,6 +16,7 @@ jobs:
           pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           python3 -c "import torch, torchaudio; print(torch.__version__, torchaudio.__version__)"
       - run: python3 tts/parler/run.py
+        env: {HF_TOKEN: '${{ secrets.HF_TOKEN }}'}
       - if: always()
         run: |
           git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
