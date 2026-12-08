@@ -21,5 +21,5 @@ for m in media:
         if 'data' in r and r['data']: ins[k] = r['data'][0]['values'][0]['value'] if 'values' in r['data'][0] else r['data'][0].get('total_value', {}).get('value')
         else: ins[k] = None
     row['ins'] = ins; out.append(row)
-json.dump({'utc': int(time.time()), 'account': {k: acc.get(k) for k in ('username', 'followers_count', 'media_count')}, 'media': out}, open(f"insights/ig_{time.strftime('%Y-%m-%d_%H%M', time.gmtime())}.json", 'w'), indent=1, ensure_ascii=False)
+json.dump({'utc': int(time.time()), 'account': {k: acc.get(k) for k in ('username', 'followers_count', 'media_count', 'error')}, 'media': out}, open(f"insights/ig_{time.strftime('%Y-%m-%d_%H%M', time.gmtime())}.json", 'w'), indent=1, ensure_ascii=False)
 print('ok', len(out), acc.get('followers_count'))
