@@ -1,0 +1,154 @@
+[
+{
+"name": "of_stkp0",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, sign-offs or extra sentences. Do not repeat any line. Say prices the trader way in English: 2653 = 'twenty-six fifty-three', 2652 = 'twenty-six fifty-two', 2651 = 'twenty-six fifty-one', 2670 = 'twenty-six seventy', 2668 = 'twenty-six sixty-eight', 2644 = 'twenty-six forty-four'. Say counts in Hindi: 150 = 'dedh sau', 30 = 'tees', 108 = 'ek sau aath', 99 = 'ninyaanve', 3 = 'teen', 1 = 'ek', 50 = 'pachaas', 24 = 'chaubees', 10 = 'das'. 3.6 = 'teen point chhe', 3.3 = 'teen point teen'. vs = 'versus'. ORDERFLOW = 'order flow', DM = 'D M'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"curious, intriguing hook",
+"Tum ek candle dekhte ho... par uske andar, teen price pe buyers ne sellers ko teen guna se zyada maara. Aur baad mein wahi jagah support bani."
+],
+[
+"calm, explaining",
+"Isko kehte hain stacked imbalance. Footprint pe sabse saaf nishaan, ki kaun jaldi mein tha."
+],
+[
+"teacher-like, clear",
+"Imbalance matlab: ek price pe ek side ne doosri se kai guna zyada trade kiya. Par compare tirchha hota hai, seedha nahi."
+],
+[
+"explaining, building",
+"Kyunki jab bid 2652 hai, ask 2653 hota hai. 2653 pe khareedne wala, 2652 ke seller se ladta hai. Isliye ask ko, ek tick neeche wale bid se milao."
+],
+[
+"counting, rhythmic, emphatic",
+"Ab numbers. 2653 pe ask 150, neeche bid sirf 30 — paanch guna. 2652 pe 108 vs 30 — 3.6 guna. 2651 pe 99 vs 30 — 3.3 guna."
+],
+[
+"reveal, emphatic",
+"Teen price lagataar, har jagah teen guna se zyada. Yahi hai stacked imbalance: buyers ne price ke upar price dhakela."
+],
+[
+"warning, serious",
+"Ek dhyaan rakho: 3 contract vs 1 bhi teen guna hai, par uska koi matlab nahi. Kam se kam 50 contract ka filter lagao."
+]
+]
+},
+{
+"name": "of_stkp1",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, sign-offs or extra sentences. Do not repeat any line. Say prices the trader way in English: 2653 = 'twenty-six fifty-three', 2652 = 'twenty-six fifty-two', 2651 = 'twenty-six fifty-one', 2670 = 'twenty-six seventy', 2668 = 'twenty-six sixty-eight', 2644 = 'twenty-six forty-four'. Say counts in Hindi: 150 = 'dedh sau', 30 = 'tees', 108 = 'ek sau aath', 99 = 'ninyaanve', 3 = 'teen', 1 = 'ek', 50 = 'pachaas', 24 = 'chaubees', 10 = 'das'. 3.6 = 'teen point chhe', 3.3 = 'teen point teen'. vs = 'versus'. ORDERFLOW = 'order flow', DM = 'D M'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"storyteller, suspense",
+"Ab asli khel. Price 2670 tak gaya, phir wapas zone mein 2652 aaya... aur wahin ruk gaya. Buyers abhi bhi defend kar rahe the. Price wapas 2668."
+],
+[
+"twist, dark",
+"Lekin hamesha nahi. Doosre din price zone mein aaya, aur seedha 2644 tak gir gaya. Buyers jaa chuke the."
+],
+[
+"warm, memorable rule",
+"To yaad rakho — Stacked Rule: zone pe entry socho, par stop hamesha zone ke us paar."
+],
+[
+"honest, calm",
+"Aur ye real volume pe chalta hai, yaani futures. Spot gold pe ye sirf andaaza hai."
+],
+[
+"excited, generous offer",
+"Imbalance, iceberg, aur aise 24 order flow lessons, 10 setups ke saath, maine ek free PDF mein daal diye hain."
+],
+[
+"excited, clear call to action",
+"Follow karo, aur comment karo ORDERFLOW. PDF seedha tumhare DM mein aa jaayegi."
+],
+[
+"warm, friendly",
+"Aur ye video us dost ko bhejo jo sirf candle dekh ke trade karta hai."
+]
+]
+},
+{
+"name": "tm_nlp0",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, sign-offs or extra sentences. Do not repeat any line. Numbers in Hindi words the natural Indian way: 20,000 = 'bees hazaar', 233 = 'do sau taintees', 1762 = 'satrah sau baasath', 28 = 'atthaais', 88888 = 'aath aath aath aath aath' (say each digit), 1994 = 'unnees sau chauraanve', 37 = 'saintees', 17 = 'satrah', 1995 = 'unnees sau pachaanve', 827 = 'aath sau sattaais', 1 pound = 'ek pound'. Nikkei = 'Nikkei', Kobe = 'Kobe', Barings = 'Barings'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"intriguing hook, serious",
+"Tum ek chhota loss chhupaoge? Ek trader ne sirf 20,000 pound ka loss chhupaya... aur 233 saal purana bank doob gaya."
+],
+[
+"storyteller",
+"Barings Bank, London. 1762 se chal raha tha. Britain ke sabse purane banks mein se ek."
+],
+[
+"storyteller, building",
+"Uska Singapore office. Ek 28 saal ka trader, Nick Leeson. Japan ke Nikkei futures trade karta tha."
+],
+[
+"serious, pointing out mistake",
+"Pehli galti: trade bhi wahi karta tha, aur hisaab bhi wahi rakhta tha. Check karne wala koi nahi."
+],
+[
+"suspense, low",
+"Phir 20,000 pound ka ek loss hua. Leeson ne use ek chhupe account mein daal diya. Uska number tha: 88888."
+],
+[
+"tense, faster",
+"Socha, agle trade se bhar dunga. Lekin wo bhara nahi... to usne aur bada trade liya. Phir aur bada."
+],
+[
+"dramatic",
+"Bahar se star trader. Andar, 88888 badhta gaya. 1994 ke end tak chhupa loss: lagbhag 37 crore Singapore dollar."
+]
+]
+},
+{
+"name": "tm_nlp1",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, sign-offs or extra sentences. Do not repeat any line. Numbers in Hindi words the natural Indian way: 20,000 = 'bees hazaar', 233 = 'do sau taintees', 1762 = 'satrah sau baasath', 28 = 'atthaais', 88888 = 'aath aath aath aath aath' (say each digit), 1994 = 'unnees sau chauraanve', 37 = 'saintees', 17 = 'satrah', 1995 = 'unnees sau pachaanve', 827 = 'aath sau sattaais', 1 pound = 'ek pound'. Nikkei = 'Nikkei', Kobe = 'Kobe', Barings = 'Barings'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"ominous",
+"Phir usne ek bada daanv lagaya, ki Japan ka market shaant rahega."
+],
+[
+"shocked, fast",
+"17 January 1995. Japan mein Kobe ka bhukamp. Nikkei gir gaya... aur Leeson ne loss bharne ke liye aur khareeda."
+],
+[
+"heavy, sad",
+"February 1995. Leeson Singapore se bhaag gaya. Barings pe lagbhag 827 million pound ka loss."
+],
+[
+"disbelief, slow",
+"233 saal purana bank... sirf 1 pound mein bik gaya."
+],
+[
+"warm, memorable rule",
+"To yaad rakho — 88888 Rule: loss chhupaoge, to wo chhota nahi rehta. Loss maano, aur chhota rakho."
+],
+[
+"friendly call to action",
+"Ye video us dost ko bhejo jo har loss ke baad size double karta hai. Aur follow karo, trading ka kadwa sach, SPIDER pe."
+]
+]
+}
+]
