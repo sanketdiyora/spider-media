@@ -1,0 +1,61 @@
+[
+{
+"name": "ch_d15",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English words like bot, followers, challenge, profit, balance, account, score, trades, target, match, percent, Telegram, link, bio, follow, video stay English) like an energetic Indian sports commentator calling a close match, mixed with a friendly trading creator. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. Say all numbers in Hindi words the natural Indian way, e.g. 50000 = 'pachaas hazaar', 15646 = in Hindi words, 65646 = in Hindi words. 'Day 15' = 'Day' then the number in English. GoldMint TITAN = 'Gold Mint Titan'. Speak EVERY line exactly once, in order; skip nothing, repeat nothing.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"excited hook, punchy, rising",
+"Tum batao: bot ne 15 din mein 15646 cent kamaye... par followers sirf 111. Kaun pehle 50000 pahunchega? Aaj challenge ka Day 15."
+],
+[
+"storyteller, setting the match",
+"Ye ek match hai. Ek taraf mera trading bot, GoldMint TITAN. Doosri taraf tum — followers."
+],
+[
+"firm",
+"Dono ka target same: 50000."
+],
+[
+"explaining, clear",
+"Bot ka score dekho. Account 50000 se shuru hua tha, aaj balance 65646. Matlab 15646 cent ka closed profit."
+],
+[
+"impressed",
+"Day 9 pe ye sirf 7186 tha. 6 din mein 8460 aur."
+],
+[
+"suspense, twist",
+"Lekin match abhi khatam nahi hua. Gold ke kuch trades abhi khule hain... aur wo 296 cent minus mein chal rahe hain."
+],
+[
+"calm, wise rule",
+"Isliye hum sirf balance ginte hain. Jo band hua, wahi score. Yahi hai Scoreboard Rule: chalta hua profit, score nahi hota."
+],
+[
+"playful, teasing",
+"Aur followers? 111. Bot 31 percent raasta tay kar chuka... followers abhi ek percent bhi nahi."
+],
+[
+"challenging the viewer",
+"To bolo — ye match ek-tarfa hi rahega?"
+],
+[
+"warm, promise",
+"Aur yaad rakho: 5000 followers hone pe, bot jisko chahiye, usko milega."
+],
+[
+"friendly",
+"Aur detail chahiye, to Telegram join karo, link bio mein."
+],
+[
+"energetic call to action",
+"Ye video us dost ko bhejo jo kehta hai bot se kuch nahi hota. Follow karo — kal Day 16 ka score."
+]
+]
+}
+]
