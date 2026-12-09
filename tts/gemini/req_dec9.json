@@ -1,0 +1,154 @@
+[
+{
+"name": "of_trdp0",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, events, dialogue, greetings, sign-offs or extra sentences. Do not continue the story. Do not repeat any line. Prices the trader way in English: 2650 'twenty-six fifty', 2672 'twenty-six seventy-two', 2645 'twenty-six forty-five', 2648 'twenty-six forty-eight', 2634 'twenty-six thirty-four', 2652 'twenty-six fifty-two', 2649 'twenty-six forty-nine', 2647 'twenty-six forty-seven', 2653.5 'twenty-six fifty-three point five', 2642.5 'twenty-six forty-two point five', 2654.5 'twenty-six fifty-four point five'. Counts in Hindi: 1200 'baarah sau', 800 'aath sau', 5.5 'saadhe paanch', 1 'ek', 14 'chaudah', 2 'do', 30 'tees', 10 'das', 24 'chaubees'. 2.5R = 'dhaai R', 1R = 'ek R'. VAL = 'V A L', VWAP = 'V-wap'. ORDERFLOW = 'order flow', DM = 'D M'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"intriguing hook",
+"Ek trade, shuru se end tak: plus 2.5R. Aur agle din wahi setup, minus 1R. Dono mein farak kya tha?"
+],
+[
+"storyteller, clear",
+"Gold futures. Kal ki value 2650 se 2672 thi. Aaj market khula 2645 pe, value ke neeche."
+],
+[
+"explaining",
+"Matlab market balance se neeche nikalne ki koshish kar raha hai. To aaj sirf sell dhoondhne hain."
+],
+[
+"teacher-like, listing",
+"Levels: kal ka VAL 2650, aaj ka VWAP 2648, kal ka low 2634. Plan: price 2650 tak aaye, to dekho sellers defend karte hain ya nahi."
+],
+[
+"suspense",
+"Price aaya. 1200 contract ask pe khareede gaye... par price 2650 se 2652 ke beech atka raha. Sellers absorb kar rahe the."
+],
+[
+"confident",
+"Phir delta minus 800, aur 2649 se 2647 tak stacked bid imbalance. Confirmation mil gaya."
+],
+[
+"precise, calm",
+"Sell 2648. Stop 2653.5, absorption high aur VAL ke upar. 5.5 point ka risk. Size, account ka sirf 1 percent."
+],
+[
+"relieved",
+"1R pe, yaani 2642.5 pe, stop entry pe le aaye. Ab ye trade loss nahi kar sakta."
+]
+]
+},
+{
+"name": "of_trdp1",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, events, dialogue, greetings, sign-offs or extra sentences. Do not continue the story. Do not repeat any line. Prices the trader way in English: 2650 'twenty-six fifty', 2672 'twenty-six seventy-two', 2645 'twenty-six forty-five', 2648 'twenty-six forty-eight', 2634 'twenty-six thirty-four', 2652 'twenty-six fifty-two', 2649 'twenty-six forty-nine', 2647 'twenty-six forty-seven', 2653.5 'twenty-six fifty-three point five', 2642.5 'twenty-six forty-two point five', 2654.5 'twenty-six fifty-four point five'. Counts in Hindi: 1200 'baarah sau', 800 'aath sau', 5.5 'saadhe paanch', 1 'ek', 14 'chaudah', 2 'do', 30 'tees', 10 'das', 24 'chaubees'. 2.5R = 'dhaai R', 1R = 'ek R'. VAL = 'V A L', VWAP = 'V-wap'. ORDERFLOW = 'order flow', DM = 'D M'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"happy, satisfied",
+"Target kal ka low, 2634. Hit. 14 point, yaani lagbhag plus 2.5R."
+],
+[
+"storyteller, neutral",
+"Agle din. Wahi checklist, wahi setup. Sell 2649, stop 2654.5."
+],
+[
+"honest, calm",
+"Is baar price ne 2650 ke upar do 30-minute closes diye. Matlab upar acceptance. Stop out. Minus 1R. Bas."
+],
+[
+"warm, memorable rule",
+"To yaad rakho — Checklist Rule: setup same ho sakta hai, result nahi. Plan ka kaam sirf itna hai, ki loss chhota rahe."
+],
+[
+"excited, generous offer",
+"Ye poora trade, 10 setups aur 24 order flow lessons, maine ek free PDF mein daal diye hain."
+],
+[
+"excited, clear call to action",
+"Follow karo, aur comment karo ORDERFLOW. PDF seedha tumhare DM mein aa jaayegi."
+],
+[
+"warm, friendly",
+"Aur ye video us dost ko bhejo jo har trade jeetna chahta hai."
+]
+]
+},
+{
+"name": "tm_ltp0",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, events, dialogue, greetings, sign-offs or extra sentences. Do not continue the story. Do not repeat any line. Numbers in Hindi words: 4 'chaar', 4.6 'chaar point chhe', 1994 'unnees sau chauraanve', 1997 'unnees sau sattaanve', 1995 'unnees sau pachaanve', 43 'taintaalees', 1996 'unnees sau chhiyaanve', 41 'iktaalees', 1998 'unnees sau atthaanve', 4.7 'chaar point saat', 124 'ek sau chaubees', 26 'chhabbees', 44 'chavaalees', 14 'chaudah', 3.6 'teen point chhe', 1 'ek'. LTCM = 'L T C M', Fed = 'Fed'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"intriguing hook, serious",
+"Do Nobel prize winners. Ek hedge fund. Aur sirf 4 mahine mein 4.6 billion dollar ka loss."
+],
+[
+"storyteller",
+"Naam tha LTCM. 1994 mein bana. Wall Street ke star bond trader, John Meriwether ne banaya."
+],
+[
+"impressed",
+"Board pe Myron Scholes aur Robert Merton. 1997 mein dono ko economics ka Nobel mila."
+],
+[
+"building, confident",
+"Returns dekho: 1995 mein 43 percent, 1996 mein 41 percent. Sab kehte the, ye haar hi nahi sakte."
+],
+[
+"suspense, low",
+"Lekin andar ek raaz tha. 1998 ki shuruaat mein, apna paisa 4.7 billion... aur udhaar, 124 billion dollar."
+],
+[
+"serious, explaining",
+"Matlab har 1 dollar ke peeche lagbhag 26 dollar udhaar. Is leverage pe, assets sirf 4 percent gire... aur poora capital khatam."
+]
+]
+},
+{
+"name": "tm_ltp1",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English trading words stay English) like an energetic Indian YouTube creator telling a gripping story. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, events, dialogue, greetings, sign-offs or extra sentences. Do not continue the story. Do not repeat any line. Numbers in Hindi words: 4 'chaar', 4.6 'chaar point chhe', 1994 'unnees sau chauraanve', 1997 'unnees sau sattaanve', 1995 'unnees sau pachaanve', 43 'taintaalees', 1996 'unnees sau chhiyaanve', 41 'iktaalees', 1998 'unnees sau atthaanve', 4.7 'chaar point saat', 124 'ek sau chaubees', 26 'chhabbees', 44 'chavaalees', 14 'chaudah', 3.6 'teen point chhe', 1 'ek'. LTCM = 'L T C M', Fed = 'Fed'.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"ominous",
+"August 1998. Russia ne apna debt chukane se mana kar diya. Poore market mein panic."
+],
+[
+"shocked, fast",
+"LTCM ek mahine mein 44 percent gira. Aur 4 mahine mein 4.6 billion dollar saaf."
+],
+[
+"dramatic",
+"Fed ne 14 banks ko ek table pe bithaya. Banks ne milke 3.6 billion daala, taaki poora market na gire. Fed ne apna ek dollar nahi lagaya."
+],
+[
+"reflective, slow",
+"Nobel winners ka formula galat nahi tha... bas udhaar bahut zyada tha."
+],
+[
+"warm, memorable rule",
+"To yaad rakho — LTCM Rule: leverage tumhari galti ko chhota nahi rehne deta. Jitna udhaar, galat hone ka utna kam time."
+],
+[
+"friendly call to action",
+"Ye video us dost ko bhejo jo kehta hai, mera system kabhi fail nahi hoga. Aur follow karo, trading ka kadwa sach, SPIDER pe."
+]
+]
+}
+]
