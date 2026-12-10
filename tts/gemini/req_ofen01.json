@@ -1,0 +1,302 @@
+[
+ {
+  "name": "ofen01p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Look at these two candles. Same open. Same high. Same low. Same close. On a chart, they are identical twins."
+   ],
+   [
+    "calm, clear teacher",
+    "But one of them was real strength: buyers pushed, more buyers joined, and price kept going. The other one was a trap: buyers spent everything they had, and a seller quietly took all of it. Twenty minutes later, that second chart was ten dollars lower."
+   ],
+   [
+    "calm, clear teacher",
+    "The candle can't tell you which one is which. Order flow can."
+   ],
+   [
+    "calm, clear teacher",
+    "In this series we are going to learn to read what actually happens inside the market. Not indicators. Not patterns. The real fight between buyers and sellers, and how to use it without fooling yourself."
+   ],
+   [
+    "calm, clear teacher",
+    "And it all starts with one idea that changes how you see every chart. The market is an auction. Every candle you have ever looked at is only four numbers. Where price opened, the highest point, the lowest point, and where it closed. That's it."
+   ],
+   [
+    "calm, clear teacher",
+    "Now think about what's missing. In those five minutes, maybe three thousand contracts changed hands. Some traders bought aggressively. Some sold aggressively. Some just waited with limit orders. Some got stopped out and were forced to trade. The candle throws all of that away and keeps four numbers."
+   ],
+   [
+    "calm, clear teacher",
+    "Let me show you three very different stories hiding behind this one candle. I'll give you the numbers for each, because numbers are what order flow is made of."
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Forget charts for a minute and think about an auction."
+   ],
+   [
+    "calm, clear teacher",
+    "The auctioneer calls a price. If lots of hands go up, he raises it. He keeps raising it until the hands stop going up. If nobody bids, he lowers it until someone does. The auction is a search, and price is the search tool."
+   ],
+   [
+    "calm, clear teacher",
+    "Now picture a fish market near closing time. In the morning the fresh catch sells at a high price, because buyers want it. By evening the seller still has fish left, so he drops the price, again and again, until buyers show up. Nobody \"predicted\" the evening price. The price simply moved until it found the other side."
+   ],
+   [
+    "calm, clear teacher",
+    "The financial market works the same way, every second of every day. Price is not a forecast. Price is an advertisement."
+   ],
+   [
+    "calm, clear teacher",
+    "When price moves up, it is advertising to sellers: \"Is this high enough for you?\" When price moves down, it is advertising to buyers: \"Is this low enough for you?\""
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "In every auction there is a range of prices where most of the business gets done. Both sides agree those prices are fair. Buyers are happy to buy there and sellers are happy to sell. In trading we call that range \"value\"."
+   ],
+   [
+    "calm, clear teacher",
+    "Here is a full session in gold futures. Price spent most of the day between 3992 and 4008. That's value for this session. And the single price where the most trading happened, 4000, is called the point of control, or POC. In Episode 4 we will build this precisely with volume profile, including the classic seventy percent rule. For today you only need the idea, and you can see it even without any tool: just look where price spent the most time."
+   ],
+   [
+    "calm, clear teacher",
+    "Now look at the edges. At 4012 price stayed only a few minutes. At 3986, the same. Those prices were tried and rejected."
+   ],
+   [
+    "calm, clear teacher",
+    "So every price falls into one of two groups."
+   ],
+   [
+    "calm, clear teacher",
+    "Accepted prices: price spends time there, and volume builds."
+   ],
+   [
+    "calm, clear teacher",
+    "Rejected prices: price touches, finds no business, and leaves quickly."
+   ],
+   [
+    "calm, clear teacher",
+    "Here's why this matters for you. A rejected price is usually a good place to look for a reaction the next time price gets there. An accepted price is a place the market is comfortable, where price can sit and chop for hours and eat up your stop loss if you are on the wrong side of the range."
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The market is always in one of two states."
+   ],
+   [
+    "calm, clear teacher",
+    "Balance. Buyers and sellers agree on value. Price rotates inside a range: it goes up, finds sellers, comes down, finds buyers. Like a ball bouncing between two walls. Most of the time, on most days, the market is in balance."
+   ],
+   [
+    "calm, clear teacher",
+    "Imbalance. Something changes: news, a large order, a session open, or simply that one side runs out of patience. Now one side wants to trade far more than the other. Price leaves the range and travels quickly, looking for a new place where the other side will show up."
+   ],
+   [
+    "calm, clear teacher",
+    "And when it finds that place, it starts building a new balance. Balance, imbalance, new balance. The cycle repeats on every timeframe, from a one-minute chart to a monthly chart. A one-hour breakout can be nothing more than a rotation inside a bigger daily balance."
+   ],
+   [
+    "calm, clear teacher",
+    "How do you tell a real breakout from a fake one? Three things to watch."
+   ],
+   [
+    "calm, clear teacher",
+    "First, does price stay outside the range, or snap back inside within a few bars? Second, does volume build outside, or does it dry up?"
+   ],
+   [
+    "calm, clear teacher",
+    "Third, does the old edge now hold from the other side? The old top of the range should act as support if the breakout is real."
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Inside every auction there are two kinds of orders. Aggressive traders use market orders. They want in now, and they accept whatever price is available. When aggressive buyers arrive, they take the sell orders sitting on the book, one level at a time, and price ticks up. Aggressive orders are what move price."
+   ],
+   [
+    "calm, clear teacher",
+    "Passive traders use limit orders. They wait at a price they like. A big passive seller at 4008 can absorb wave after wave of aggressive buying without price going any higher. Passive orders are what stop price."
+   ],
+   [
+    "calm, clear teacher",
+    "Here's a simple example. Say a trader sends a market order to buy 300 contracts. If there are only 50 contracts offered at each price above, that order eats through six price levels and price jumps. But if a passive seller is offering 2,000 contracts at the very next price, the same 300-contract order doesn't move price at all. Same effort. Completely different result. In Episode 2 we'll see this on the order book, level by level."
+   ],
+   [
+    "calm, clear teacher",
+    "Traders also come with two kinds of intent. Initiative traders start moves. They buy above value or sell below value, because they believe value itself is changing. Responsive traders react. They sell when price is above value and buy when it's below, because they expect price to return to fair value."
+   ],
+   [
+    "calm, clear teacher",
+    "In balance, responsive traders usually win. In imbalance, initiative traders usually win. That's the same balance and imbalance idea, seen through the people who trade it."
+   ],
+   [
+    "calm, clear teacher",
+    "And that gives us our first real order-flow tell, one we'll use in every episode: effort versus result. If aggressive buyers put in a lot of volume, and price moves a lot, effort matches result. That's healthy."
+   ],
+   [
+    "calm, clear teacher",
+    "If they put in a lot of volume, and price barely moves, effort and result don't match. Somebody passive is absorbing them. That's a warning, not a buy signal."
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p5",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Let's put everything together on one session."
+   ],
+   [
+    "calm, clear teacher",
+    "Yesterday, value in gold futures was 3992 to 4008, with the POC at 4000. Today, price opens at 4011, just above yesterday's value."
+   ],
+   [
+    "calm, clear teacher",
+    "First question: is the market trying to leave balance upwards? Price is outside value, above it. If initiative buyers are serious, they'll hold it up here."
+   ],
+   [
+    "calm, clear teacher",
+    "Ending A: acceptance. Price pulls back to 4009, right at the top of yesterday's value. Buyers step in and it holds. Over the next hour price trades between 4010 and 4020, and volume builds there, bar after bar. Time plus volume above the old value means the higher prices are accepted. Value is migrating up. In this story, a trader who sells the top of yesterday's range is fighting the market."
+   ],
+   [
+    "calm, clear teacher",
+    "Ending B: rejection. Replay the exact same open. Price pokes up to 4014, but volume is thin. Every push up gets sold, and the buyers' effort produces almost no result. Within twenty minutes price is back inside yesterday's value at 4006. That's a rejection of higher prices: the market searched for buyers up there and didn't find them. Now the natural targets are the middle of value at 4000, and maybe the bottom at 3992."
+   ],
+   [
+    "calm, clear teacher",
+    "Same open. Same first five minutes. Two completely different days. And the difference wasn't an indicator. It was the answer to one question: did price get accepted, or rejected?"
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p6",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick scenarios. Pause the video, answer, then check."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario one. Yesterday's value was 3992 to 4008. Today price opens at 3998, inside value, and swings between 3994 and 4006 all morning. Balance or imbalance?"
+   ],
+   [
+    "calm, clear teacher",
+    "Balance. Price is inside value and rotating. The edges, 3992 and 4008, are where the decisions happen, not the middle."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario two. Price breaks above 4008 and reaches 4016. For the next hour it stays between 4012 and 4018, and volume keeps building there. Accepted or rejected?"
+   ],
+   [
+    "calm, clear teacher",
+    "Accepted. Time and volume above the old value mean a new value is forming higher."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario three. A seller hits the market with 300 contracts at 4004. Then another 300. Then another. Price doesn't drop. It stays at 4004. What does that tell you?"
+   ],
+   [
+    "calm, clear teacher",
+    "Someone passive is buying everything at 4004. Big effort, no result. That's absorption, and we'll study it properly in Episode 7. If you got all three right, you already read the market better than most people staring at indicators."
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p7",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Before we finish, three mistakes I see all the time. Mistake one: reading one candle as the whole story. A big green candle is not proof of strength. Check whether the volume and the follow-through agree."
+   ],
+   [
+    "calm, clear teacher",
+    "Mistake two: buying every breakout. Most breakouts inside a balance fail. Wait to see acceptance outside, not just a touch. Mistake three: believing volume means direction. High volume only tells you there was a lot of business. Whether that business pushed price or got absorbed is what matters."
+   ],
+   [
+    "calm, clear teacher",
+    "So starting today, before every trade, ask three questions. One: where is value? Where did most trading happen yesterday, and where is it happening now? Two: is price being accepted or rejected? Is it spending time and building volume, or touching and leaving?"
+   ],
+   [
+    "calm, clear teacher",
+    "Three: who is aggressive, and is it working? Are buyers or sellers hitting the market, and is price actually moving for them? If you can't answer all three, you don't have a trade yet. You have a guess."
+   ],
+   [
+    "calm, clear teacher",
+    "One honest note. Real order flow needs real volume, and that comes from futures markets like COMEX gold. Spot gold and forex don't trade on one central exchange, so the volume you see there is an estimate, called tick volume. In Episode 3 we'll go deep into what you can trust and what you can't."
+   ],
+   [
+    "calm, clear teacher",
+    "In the next episode we go inside the auction itself: bids and offers, the order book, liquidity, and exactly how one market order moves price, level by level."
+   ],
+   [
+    "calm, clear teacher",
+    "If this changed the way you look at a candle, subscribe, so you don't miss the rest of the series. Everything here is education, not financial advice."
+   ]
+  ]
+ }
+]
