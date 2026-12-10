@@ -1,0 +1,15 @@
+   0.0 Story 1. Real Strength. At $3998 to $4,000, about 400 contracts trade. At $4,001 to $4,003,
+  11.4 $600. At $4,004 to $4,006, $800. Volume grows as price rises. Every time price
+  19.6 reaches a new level, new buyers are willing to pay it. That's what a healthy move looks
+  24.5 like. More participation as price goes higher.
+  28.4 Story 2. A Wall. The bottom of the candle is quiet. 300 contracts. But at $4,006 to $4,009,
+  37.1 suddenly 1,900 contracts trade, and price just sits there. Buyers are hitting the market
+  43.1 as hard as they can, and price won't move. Someone large is selling into every buy order.
+  49.3 Huge effort, tiny result. That's a wall. And we will study exactly how to spot
+  54.2 it in episode 7.
+  56.3 Story 3. A Squeeze. Here, most of the buying comes from traders who were short and are now
+  62.0 panicking out. Their stop orders turn into buy orders. Price jumps, but nobody new actually
+  68.2 wants to own gold at these prices. Once the stops are done, there is nothing left
+  72.8 to push price higher, and it falls back.
+  75.9 Three stories. One candle. If you only trade the candle, you are guessing which
+  80.8 story you are in, and the market charges you for guessing.

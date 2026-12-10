@@ -1,0 +1,11 @@
+   0.0 Here is a failed one.
+   1.6 The range is $39.92 to $4,008.
+   5.2 Price breaks out to $4,013, but volume is thin,
+   9.4 and two bars later, it's back inside at $4,005.
+  13.3 That's not imbalanced.
+  15.0 That's the market testing the edge,
+  17.0 finding no buyers, and returning to value.
+  20.9 Most losing trades come from mixing up these two states.
+  24.1 Buying every breakout while the market is balancing,
+  26.8 or fading a move while the market is in a real imbalance
+  29.6 and getting run over.

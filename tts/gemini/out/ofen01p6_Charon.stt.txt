@@ -1,0 +1,25 @@
+   0.0 Practice round, three quick scenarios.
+   3.3 Pause the video, answer, then check.
+   6.9 Scenario one, yesterday's value was 3992 to 4008.
+  12.9 Today, price opens at 3998, inside value,
+  16.8 and swings between 3994 and 4006 all morning.
+  21.2 Balance or imbalance?
+  23.8 Balance, price is inside value and rotating.
+  27.2 The edges, 3992 and 4008, are where the decisions happen,
+  32.0 not the middle.
+  33.6 Scenario two, price breaks above 4008 and reaches 40016.
+  39.2 For the next hour, it stays between 40012 and 40018,
+  42.8 and volume keeps building there.
+  44.8 Accepted or rejected?
+  47.4 Accepted, time and volume above the old value
+  50.3 mean a new value is forming higher.
+  53.2 Scenario three, a seller hits the market
+  55.8 with 300 contracts at 4004, then another 300, then another.
+  61.2 Price doesn't drop, it stays at 4004.
+  64.9 What does that tell you?
+  66.7 Someone passive is buying everything at 4004.
+  70.2 Big effort, no result, that's absorption,
+  73.4 and we'll study it properly in episode seven.
+  76.3 If you got all three right,
+  77.6 you already read the market better than most people
+  79.2 staring at indicators.

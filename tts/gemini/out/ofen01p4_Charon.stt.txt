@@ -1,0 +1,38 @@
+   0.0 Inside every auction, there are two kinds of orders.
+   4.3 Aggressive traders use market orders.
+   7.1 They want in now, and they accept whatever price is available.
+  11.8 When aggressive buyers arrive, they take the sell orders sitting on the book,
+  16.1 one level at a time, and price ticks up.
+  19.5 Aggressive orders are what move price.
+  23.0 Passive traders use limit orders.
+  26.4 They wait at a price they like.
+  28.5 A big passive seller at $4,008 can absorb wave after wave of aggressive buying
+  33.8 without price going any higher.
+  36.0 Passive orders are what stop price.
+  40.0 Here's a simple example.
+  41.9 Say a trader sends a market order to buy 300 contracts.
+  46.0 If there are only 50 contracts offered at each price above,
+  49.5 that order eats through six price levels and price jumps.
+  53.7 But if a passive seller is offering 2,000 contracts at the very next price,
+  58.5 the same 300 contract order doesn't move price at all.
+  62.1 Same effort, completely different result.
+  65.7 In episode two, we'll see this on the order book, level by level.
+  70.6 Traders also come with two kinds of intent.
+  74.4 Initiative traders start moves.
+  76.5 They buy above value or sell below value because they believe value itself is changing.
+  81.7 Responsive traders react.
+  83.7 They sell when price is above value and buy when it's below
+  87.0 because they expect price to return to fair value.
+  89.8 In balance, responsive traders usually win.
+  92.5 In imbalance, initiative traders usually win.
+  95.6 That's the same balance and imbalance idea,
+  98.2 seen through the people who trade it.
+ 100.3 And that gives us our first real order flow tell.
+ 102.8 One we'll use in every episode, effort versus result.
+ 106.6 If aggressive buyers put in a lot of volume and price moves a lot,
+ 110.0 effort matches result.
+ 111.6 That's healthy.
+ 112.7 If they put in a lot of volume and price barely moves,
+ 115.5 effort and result don't match.
+ 117.4 Somebody passive is absorbing them.
+ 119.4 That's a warning, not a buy signal.

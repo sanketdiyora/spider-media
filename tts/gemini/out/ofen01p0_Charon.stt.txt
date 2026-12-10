@@ -1,0 +1,38 @@
+   0.0 Look at these two candles.
+   1.8 Same open, same high, same low, same close.
+   6.8 On a chart, they are identical twins.
+   9.9 But one of them was real strength.
+  12.7 Buyers pushed, more buyers joined, and price kept going.
+  17.4 The other one was a trap.
+  19.2 Buyers spent everything they had,
+  21.0 and a seller quietly took all of it.
+  23.8 20 minutes later, that second chart was $10 lower.
+  28.0 The candle can't tell you which one is which.
+  30.6 Order flow can.
+  33.0 In this series, we are going to learn to read
+  35.1 what actually happens inside the market,
+  37.9 not indicators, not patterns,
+  40.4 the real fight between buyers and sellers,
+  43.0 and how to use it without fooling yourself.
+  45.8 And it all starts with one idea
+  47.4 that changes how you see every chart.
+  50.0 The market is an auction.
+  52.3 Every candle you have ever looked at is only four numbers.
+  55.8 Where price opened?
+  57.3 The highest point?
+  58.7 The lowest point?
+  60.0 And where it closed?
+  61.6 That's it.
+  62.9 Now think about what's missing.
+  65.0 In those five minutes,
+  66.5 maybe 3,000 contracts changed hands.
+  69.7 Some traders bought aggressively,
+  71.4 some sold aggressively.
+  73.1 Some just waited with limit orders.
+  75.3 Some got stopped out and were forced to trade.
+  78.4 The candle throws all of that away
+  80.4 and keeps four numbers.
+  82.2 Let me show you three very different stories
+  84.3 hiding behind this one candle.
+  86.4 I'll give you the numbers for each
+  87.6 because numbers are what order flow is made of.

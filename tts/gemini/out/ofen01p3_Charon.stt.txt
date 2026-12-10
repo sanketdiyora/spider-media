@@ -1,0 +1,26 @@
+   0.0 The market is always in one of two states.
+   4.2 Balance, buyers and sellers agree on value.
+   7.8 Price rotates inside a range.
+  10.4 It goes up, find sellers, comes down, finds buyers.
+  15.0 Like a ball bouncing between two walls.
+  18.0 Most of the time, on most days, the market is in balance.
+  23.2 In balance, something changes.
+  26.0 News, a large order, a session open,
+  28.8 or simply that one side runs out of patience.
+  31.9 Now one side wants to trade far more than the other.
+  35.8 Price leaves the range and travels quickly,
+  38.8 looking for a new place where the other side will show up.
+  42.2 And when it finds that place, it starts building a new balance.
+  46.5 Balance, imbalance, new balance.
+  50.2 The cycle repeats on every timeframe,
+  52.9 from a one minute chart to a monthly chart.
+  55.8 A one hour breakout can be nothing more than a rotation
+  58.9 inside a bigger daily balance.
+  62.3 How do you tell a real breakout from a fake one?
+  65.1 Three things to watch.
+  67.0 First, does price stay outside the range
+  70.0 or snap back inside within a few bars?
+  73.2 Second, does volume build outside or does it dry up?
+  78.6 Third, does the old edge now hold from the other side?
+  82.4 The old top of the range should act as support
+  85.2 if the breakout is real.

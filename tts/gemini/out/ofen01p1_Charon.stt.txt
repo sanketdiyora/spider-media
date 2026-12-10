@@ -1,0 +1,19 @@
+   0.0 Forget charts for a minute, and think about an auction.
+   4.5 The auctioneer calls a price.
+   6.6 If lots of hands go up, he raises it.
+   9.3 He keeps raising it until the hands stop going up.
+  12.7 If nobody bids, he lowers it until someone does.
+  16.8 The auction is a search, and price is the search tool.
+  22.0 Now picture a fish market near closing time.
+  25.3 In the morning, the fresh catch sells at a high price because buyers want it.
+  29.9 By evening, the seller still has fish left, so he drops the price again and again until
+  35.4 buyers show up.
+  37.5 Nobody predicted the evening price.
+  39.7 The price simply moved until it found the other side.
+  43.9 The financial market works the same way, every second of every day.
+  48.7 Price is not a forecast.
+  50.6 Price is an advertisement.
+  53.1 When price moves up, it is advertising to sellers.
+  57.0 Is this high enough for you?
+  58.8 When price moves down, it is advertising to buyers.
+  62.4 Is this low enough for you?

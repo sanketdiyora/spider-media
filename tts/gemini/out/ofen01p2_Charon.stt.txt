@@ -1,0 +1,32 @@
+   0.0 In every auction, there is a range of prices
+   2.8 where most of the business gets done.
+   5.1 Both sides agree those prices are fair.
+   7.9 Buyers are happy to buy there,
+   9.6 and sellers are happy to sell.
+  11.9 In trading, we call that range value.
+  15.1 Here is a full session in gold futures.
+  17.6 Price spent most of the day between 39.92 and 4008.
+  22.4 That's value for the session.
+  24.4 And the single price where the most trading happened,
+  26.9 4000, is called the point of control, or POC.
+  31.2 In episode four, we will build this precisely with volume profile,
+  34.8 including the classic 70% rule.
+  37.2 For today, you only need the idea,
+  39.1 and you can see it even without any tool.
+  41.3 Just look where price spent the most time.
+  43.8 Now look at the edges.
+  45.2 At 412, price stayed only a few minutes.
+  48.1 At 39.86, the same.
+  50.3 Those prices were tried and rejected.
+  53.3 So every price falls into one of two groups.
+  56.2 Accepted prices.
+  57.4 Price spends time there and volume builds.
+  60.0 Rejected prices.
+  61.2 Price touches, finds no business, and leaves quickly.
+  64.9 Here's why this matters for you.
+  66.9 A rejected price is usually a good place
+  69.2 to look for reaction the next time price gets there.
+  72.4 An accepted price is a place the market is comfortable,
+  75.7 where price can sit and chop for hours
+  78.0 and eat up your stop loss
+  79.3 if you're on the wrong side of the range.
