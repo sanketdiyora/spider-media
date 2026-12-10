@@ -1,0 +1,71 @@
+[
+ {
+  "name": "ofen01p0b",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Story one: real strength. At 3998 to 4000, about 400 contracts trade. At 4001 to 4003, 600. At 4004 to 4006, 800. Volume grows as price rises. Every time price reaches a new level, new buyers are willing to pay it. That's what a healthy move looks like: more participation as price goes higher."
+   ],
+   [
+    "calm, clear teacher",
+    "Story two: a wall. The bottom of the candle is quiet, 300 contracts. But at 4006 to 4009, suddenly 1,900 contracts trade, and price just sits there. Buyers are hitting the market as hard as they can, and price won't move. Someone large is selling into every buy order. Huge effort, tiny result. That's a wall, and we will study exactly how to spot it in Episode 7."
+   ],
+   [
+    "calm, clear teacher",
+    "Story three: a short squeeze. Here, most of the buying comes from traders who were short and are now panicking out. Their stop orders turn into buy orders. Price jumps, but nobody new actually wants to own gold at these prices. Once the stops are done, there is nothing left to push price higher, and it falls back."
+   ],
+   [
+    "calm, clear teacher",
+    "Three stories. One candle. If you only trade the candle, you are guessing which story you are in. And the market charges you for guessing."
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p1b",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Watch this move in gold futures. Price climbs from 3996 to 4012. But look at the volume. Near 4000 it's heavy. By 4010 it's thin, and at 4012 almost nothing trades. Buyers have stopped raising their hands. Price advertised high, and the only response was sellers. So the auction found its upper edge, and price turns back down."
+   ],
+   [
+    "calm, clear teacher",
+    "There's a name for that kind of quick, thin, abandoned top: excess. It means the auction went too far, found no business, and rejected it. Excess at a high is often a sign that the high will hold, at least for a while."
+   ],
+   [
+    "calm, clear teacher",
+    "So here is the habit I want you to start building today. Whenever price moves, ask: what is it looking for? Buyers, or sellers? And did it find them?"
+   ]
+  ]
+ },
+ {
+  "name": "ofen01p3b",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Here's a failed one. The range is 3992 to 4008. Price breaks out to 4013, but volume is thin, and two bars later it's back inside at 4005. That's not imbalance. That's the market testing the edge, finding no buyers, and returning to value."
+   ],
+   [
+    "calm, clear teacher",
+    "Most losing trades come from mixing up these two states: buying every breakout while the market is balancing, or fading a move while the market is in a real imbalance and getting run over."
+   ]
+  ]
+ }
+]
