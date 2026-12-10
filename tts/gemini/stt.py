@@ -7,5 +7,5 @@ for n in names:
     w = f'tts/gemini/out/{n}.wav'
     with wave.open(w) as f: sr = f.getframerate(); x = np.frombuffer(f.readframes(f.getnframes()), np.int16).astype(np.float32) / 32768
     x = np.interp(np.arange(0, len(x), sr / 16000), np.arange(len(x)), x).astype(np.float32)
-    seg, _ = m.transcribe(x, language='hi')
+    seg, _ = m.transcribe(x, language='en' if n.startswith('ofen') else 'hi')
     open(w[:-4] + '.stt.txt', 'w').write('\n'.join(f'{s.start:6.1f} {s.text.strip()}' for s in seg)); print('stt', n, flush=True)
