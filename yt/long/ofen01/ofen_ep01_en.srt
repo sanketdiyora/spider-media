@@ -1,0 +1,1192 @@
+1
+00:00:04,200 --> 00:00:06,000
+Look at these two candles.
+
+2
+00:00:06,000 --> 00:00:07,212
+Same open.
+
+3
+00:00:07,212 --> 00:00:08,451
+Same high.
+
+4
+00:00:08,451 --> 00:00:09,691
+Same low.
+
+5
+00:00:09,691 --> 00:00:11,000
+Same close.
+
+6
+00:00:11,000 --> 00:00:14,100
+On a chart, they are identical twins.
+
+7
+00:00:14,100 --> 00:00:17,769
+But one of them was real strength: buyers
+
+8
+00:00:17,769 --> 00:00:21,599
+pushed, more buyers joined, and price kept going.
+
+9
+00:00:21,599 --> 00:00:24,881
+The other one was a trap: buyers spent everything they
+
+10
+00:00:24,881 --> 00:00:28,000
+had, and a seller quietly took all of it.
+
+11
+00:00:28,000 --> 00:00:32,200
+Twenty minutes later, that second chart was ten dollars lower.
+
+12
+00:00:32,200 --> 00:00:34,800
+The candle can't tell you which one is which.
+
+13
+00:00:34,800 --> 00:00:37,200
+Order flow can.
+
+14
+00:00:37,200 --> 00:00:39,625
+In this series we are going to learn
+
+15
+00:00:39,625 --> 00:00:42,100
+to read what actually happens inside the market.
+
+16
+00:00:42,100 --> 00:00:43,467
+Not indicators.
+
+17
+00:00:44,600 --> 00:00:44,600
+Not patterns.
+
+18
+00:00:44,600 --> 00:00:47,453
+The real fight between buyers and sellers, and
+
+19
+00:00:47,453 --> 00:00:50,000
+how to use it without fooling yourself.
+
+20
+00:00:50,000 --> 00:00:52,075
+And it all starts with one idea
+
+21
+00:00:52,075 --> 00:00:54,200
+that changes how you see every chart.
+
+22
+00:00:54,200 --> 00:00:56,444
+The market is an auction.
+
+23
+00:00:59,900 --> 00:01:03,400
+Every candle you have ever looked at is only four numbers.
+
+24
+00:01:03,400 --> 00:01:09,200
+Where price opened, the highest point, the lowest point, and where it closed.
+
+25
+00:01:09,200 --> 00:01:10,500
+That's it.
+
+26
+00:01:10,500 --> 00:01:12,600
+Now think about what's missing.
+
+27
+00:01:12,600 --> 00:01:17,300
+In those five minutes, maybe three thousand contracts changed hands.
+
+28
+00:01:17,300 --> 00:01:19,000
+Some traders bought aggressively.
+
+29
+00:01:19,000 --> 00:01:20,700
+Some sold aggressively.
+
+30
+00:01:20,700 --> 00:01:22,900
+Some just waited with limit orders.
+
+31
+00:01:22,900 --> 00:01:26,000
+Some got stopped out and were forced to trade.
+
+32
+00:01:26,000 --> 00:01:29,800
+The candle throws all of that away and keeps four numbers.
+
+33
+00:01:29,800 --> 00:01:34,000
+Let me show you three very different stories hiding behind this one candle.
+
+34
+00:01:34,000 --> 00:01:35,590
+I'll give you the numbers for each, because
+
+35
+00:01:35,590 --> 00:01:37,181
+numbers are what order flow is made of.
+
+36
+00:01:38,281 --> 00:01:41,117
+Story one: real strength.
+
+37
+00:01:41,117 --> 00:01:46,789
+At 3998 to 4000, about 400 contracts trade.
+
+38
+00:01:46,789 --> 00:01:49,681
+At 4001 to 4003, 600.
+
+39
+00:01:49,681 --> 00:01:53,133
+At 4004 to 4006, 800.
+
+40
+00:01:53,133 --> 00:01:56,047
+Volume grows as price rises.
+
+41
+00:01:56,047 --> 00:01:58,495
+Every time price reaches a new level,
+
+42
+00:01:58,495 --> 00:02:00,994
+new buyers are willing to pay it.
+
+43
+00:02:00,994 --> 00:02:06,681
+That's what a healthy move looks like: more participation as price goes higher.
+
+44
+00:02:06,681 --> 00:02:08,478
+Story two: a wall.
+
+45
+00:02:08,478 --> 00:02:12,807
+The bottom of the candle is quiet, 300 contracts.
+
+46
+00:02:12,807 --> 00:02:15,913
+But at 4006 to 4009, suddenly 1,900
+
+47
+00:02:15,913 --> 00:02:19,069
+contracts trade, and price just sits there.
+
+48
+00:02:19,069 --> 00:02:21,757
+Buyers are hitting the market as hard
+
+49
+00:02:21,757 --> 00:02:24,495
+as they can, and price won't move.
+
+50
+00:02:24,495 --> 00:02:27,581
+Someone large is selling into every buy order.
+
+51
+00:02:27,581 --> 00:02:27,581
+Huge effort, tiny result.
+
+52
+00:02:27,581 --> 00:02:31,148
+That's a wall, and we will study exactly
+
+53
+00:02:31,148 --> 00:02:34,581
+how to spot it in Episode 7.
+
+54
+00:02:34,581 --> 00:02:35,968
+Story three: a short squeeze.
+
+55
+00:02:35,968 --> 00:02:38,100
+Here, most of the buying comes from traders
+
+56
+00:02:38,100 --> 00:02:40,281
+who were short and are now panicking out.
+
+57
+00:02:40,281 --> 00:02:44,112
+Their stop orders turn into buy orders.
+
+58
+00:02:44,112 --> 00:02:48,553
+Price jumps, but nobody new actually wants to own gold at these prices.
+
+59
+00:02:48,553 --> 00:02:51,506
+Once the stops are done, there is nothing left
+
+60
+00:02:51,506 --> 00:02:54,181
+to push price higher, and it falls back.
+
+61
+00:02:54,181 --> 00:02:54,181
+Three stories.
+
+62
+00:02:54,181 --> 00:02:55,617
+One candle.
+
+63
+00:02:55,617 --> 00:02:57,324
+If you only trade the candle, you
+
+64
+00:02:57,324 --> 00:02:59,081
+are guessing which story you are in.
+
+65
+00:02:59,081 --> 00:03:02,203
+And the market charges you for guessing.
+
+66
+00:03:03,303 --> 00:03:07,803
+Forget charts for a minute and think about an auction.
+
+67
+00:03:07,803 --> 00:03:09,903
+The auctioneer calls a price.
+
+68
+00:03:09,903 --> 00:03:12,603
+If lots of hands go up, he raises it.
+
+69
+00:03:12,603 --> 00:03:16,003
+He keeps raising it until the hands stop going up.
+
+70
+00:03:16,003 --> 00:03:20,103
+If nobody bids, he lowers it until someone does.
+
+71
+00:03:20,103 --> 00:03:25,303
+The auction is a search, and price is the search tool.
+
+72
+00:03:25,303 --> 00:03:28,603
+Now picture a fish market near closing time.
+
+73
+00:03:28,603 --> 00:03:31,030
+In the morning the fresh catch sells at
+
+74
+00:03:31,030 --> 00:03:33,203
+a high price, because buyers want it.
+
+75
+00:03:33,203 --> 00:03:36,978
+By evening the seller still has fish left, so he
+
+76
+00:03:36,978 --> 00:03:40,803
+drops the price, again and again, until buyers show up.
+
+77
+00:03:40,803 --> 00:03:43,003
+Nobody "predicted" the evening price.
+
+78
+00:03:43,003 --> 00:03:47,203
+The price simply moved until it found the other side.
+
+79
+00:03:47,203 --> 00:03:52,003
+The financial market works the same way, every second of every day.
+
+80
+00:03:52,003 --> 00:03:53,903
+Price is not a forecast.
+
+81
+00:03:53,903 --> 00:03:56,403
+Price is an advertisement.
+
+82
+00:03:56,403 --> 00:04:00,303
+When price moves up, it is advertising to sellers:
+
+83
+00:04:00,303 --> 00:04:03,156
+"Is this high enough for you?" When price
+
+84
+00:04:03,156 --> 00:04:05,703
+moves down, it is advertising to buyers:
+
+85
+00:04:05,703 --> 00:04:06,795
+"Is this low enough for you?"
+
+86
+00:04:08,395 --> 00:04:10,395
+Watch this move in gold futures.
+
+87
+00:04:10,395 --> 00:04:12,905
+Price climbs from 3996 to 4012.
+
+88
+00:04:13,595 --> 00:04:14,995
+But look at the volume.
+
+89
+00:04:14,995 --> 00:04:16,113
+Near 4000 it's heavy.
+
+90
+00:04:16,795 --> 00:04:20,426
+By 4010 it's thin, and at 4012 almost nothing trades.
+
+91
+00:04:20,426 --> 00:04:21,795
+Buyers have stopped raising their hands.
+
+92
+00:04:21,795 --> 00:04:26,117
+Price advertised high, and the only response was sellers.
+
+93
+00:04:27,195 --> 00:04:30,230
+So the auction found its upper edge, and price turns back down.
+
+94
+00:04:31,095 --> 00:04:34,495
+There's a name for that kind of quick, thin, abandoned top: excess.
+
+95
+00:04:34,495 --> 00:04:39,357
+It means the auction went too far, found no business, and rejected it.
+
+96
+00:04:40,095 --> 00:04:42,136
+Excess at a high is often a sign that
+
+97
+00:04:42,136 --> 00:04:44,595
+the high will hold, at least for a while.
+
+98
+00:04:44,595 --> 00:04:47,795
+So here is the habit I want you to start building today.
+
+99
+00:04:47,795 --> 00:04:51,095
+Whenever price moves, ask: what is it looking for?
+
+100
+00:04:51,095 --> 00:04:52,495
+Buyers, or sellers?
+
+101
+00:04:52,495 --> 00:04:53,026
+And did it find them?
+
+102
+00:04:54,126 --> 00:04:56,651
+In every auction there is a range of
+
+103
+00:04:56,651 --> 00:04:59,226
+prices where most of the business gets done.
+
+104
+00:04:59,226 --> 00:05:02,026
+Both sides agree those prices are fair.
+
+105
+00:05:02,026 --> 00:05:06,026
+Buyers are happy to buy there and sellers are happy to sell.
+
+106
+00:05:06,026 --> 00:05:09,226
+In trading we call that range "value".
+
+107
+00:05:09,226 --> 00:05:11,726
+Here is a full session in gold futures.
+
+108
+00:05:11,726 --> 00:05:16,526
+Price spent most of the day between 3992 and 4008.
+
+109
+00:05:16,526 --> 00:05:18,526
+That's value for this session.
+
+110
+00:05:18,526 --> 00:05:21,603
+And the single price where the most trading happened,
+
+111
+00:05:21,603 --> 00:05:24,679
+4000, is called the point of control, or POC.
+
+112
+00:05:25,326 --> 00:05:28,394
+In Episode 4 we will build this precisely with
+
+113
+00:05:28,394 --> 00:05:31,326
+volume profile, including the classic seventy percent rule.
+
+114
+00:05:31,326 --> 00:05:34,543
+For today you only need the idea, and you can see it
+
+115
+00:05:34,543 --> 00:05:37,926
+even without any tool: just look where price spent the most time.
+
+116
+00:05:37,926 --> 00:05:39,326
+Now look at the edges.
+
+117
+00:05:39,326 --> 00:05:42,226
+At 4012 price stayed only a few minutes.
+
+118
+00:05:42,226 --> 00:05:43,721
+At 3986, the same.
+
+119
+00:05:44,426 --> 00:05:46,612
+Those prices were tried and rejected.
+
+120
+00:05:47,426 --> 00:05:50,326
+So every price falls into one of two groups.
+
+121
+00:05:50,326 --> 00:05:53,493
+Accepted prices: price spends time there, and volume builds.
+
+122
+00:05:54,126 --> 00:05:58,218
+Rejected prices: price touches, finds no business, and leaves quickly.
+
+123
+00:05:59,026 --> 00:06:01,026
+Here's why this matters for you.
+
+124
+00:06:01,026 --> 00:06:03,777
+A rejected price is usually a good place to look
+
+125
+00:06:03,777 --> 00:06:06,526
+for a reaction the next time price gets there.
+
+126
+00:06:06,526 --> 00:06:09,573
+An accepted price is a place the market is comfortable, where price
+
+127
+00:06:09,573 --> 00:06:12,619
+can sit and chop for hours and eat up your stop loss
+
+128
+00:06:12,619 --> 00:06:15,158
+if you are on the wrong side of the range.
+
+129
+00:06:16,258 --> 00:06:20,458
+The market is always in one of two states.
+
+130
+00:06:20,458 --> 00:06:20,458
+Balance.
+
+131
+00:06:20,458 --> 00:06:24,058
+Buyers and sellers agree on value.
+
+132
+00:06:24,058 --> 00:06:27,633
+Price rotates inside a range: it goes
+
+133
+00:06:27,633 --> 00:06:31,258
+up, finds sellers, comes down, finds buyers.
+
+134
+00:06:31,258 --> 00:06:34,258
+Like a ball bouncing between two walls.
+
+135
+00:06:34,258 --> 00:06:39,458
+Most of the time, on most days, the market is in balance.
+
+136
+00:06:39,458 --> 00:06:39,458
+Imbalance.
+
+137
+00:06:39,458 --> 00:06:43,691
+Something changes: news, a large order, a session open,
+
+138
+00:06:43,691 --> 00:06:48,158
+or simply that one side runs out of patience.
+
+139
+00:06:48,158 --> 00:06:52,058
+Now one side wants to trade far more than the other.
+
+140
+00:06:52,058 --> 00:06:55,346
+Price leaves the range and travels quickly, looking for a
+
+141
+00:06:55,346 --> 00:06:58,458
+new place where the other side will show up.
+
+142
+00:06:58,458 --> 00:07:02,758
+And when it finds that place, it starts building a new balance.
+
+143
+00:07:02,758 --> 00:07:06,458
+Balance, imbalance, new balance.
+
+144
+00:07:06,458 --> 00:07:09,195
+The cycle repeats on every timeframe, from
+
+145
+00:07:09,195 --> 00:07:12,058
+a one-minute chart to a monthly chart.
+
+146
+00:07:12,058 --> 00:07:15,411
+A one-hour breakout can be nothing more than
+
+147
+00:07:15,411 --> 00:07:18,558
+a rotation inside a bigger daily balance.
+
+148
+00:07:18,558 --> 00:07:21,358
+How do you tell a real breakout from a fake one?
+
+149
+00:07:21,358 --> 00:07:23,258
+Three things to watch.
+
+150
+00:07:23,258 --> 00:07:26,528
+First, does price stay outside the range, or
+
+151
+00:07:26,528 --> 00:07:29,458
+snap back inside within a few bars?
+
+152
+00:07:29,458 --> 00:07:34,858
+Second, does volume build outside, or does it dry up?
+
+153
+00:07:34,858 --> 00:07:38,658
+Third, does the old edge now hold from the other side?
+
+154
+00:07:38,658 --> 00:07:40,648
+The old top of the range should act
+
+155
+00:07:40,648 --> 00:07:42,390
+as support if the breakout is real.
+
+156
+00:07:43,490 --> 00:07:45,090
+Here's a failed one.
+
+157
+00:07:45,090 --> 00:07:47,793
+The range is 3992 to 4008.
+
+158
+00:07:48,690 --> 00:07:52,462
+Price breaks out to 4013, but volume is thin,
+
+159
+00:07:52,462 --> 00:07:56,790
+and two bars later it's back inside at 4005.
+
+160
+00:07:56,790 --> 00:07:57,807
+That's not imbalance.
+
+161
+00:07:58,490 --> 00:08:04,390
+That's the market testing the edge, finding no buyers, and returning to value.
+
+162
+00:08:04,390 --> 00:08:07,807
+Most losing trades come from mixing up these two states: buying every
+
+163
+00:08:07,807 --> 00:08:11,224
+breakout while the market is balancing, or fading a move while the
+
+164
+00:08:11,224 --> 00:08:14,071
+market is in a real imbalance and getting run over.
+
+165
+00:08:15,171 --> 00:08:19,471
+Inside every auction there are two kinds of orders.
+
+166
+00:08:19,471 --> 00:08:22,271
+Aggressive traders use market orders.
+
+167
+00:08:22,271 --> 00:08:26,971
+They want in now, and they accept whatever price is available.
+
+168
+00:08:26,971 --> 00:08:30,796
+When aggressive buyers arrive, they take the sell orders sitting on
+
+169
+00:08:30,796 --> 00:08:34,671
+the book, one level at a time, and price ticks up.
+
+170
+00:08:34,671 --> 00:08:38,171
+Aggressive orders are what move price.
+
+171
+00:08:38,171 --> 00:08:41,571
+Passive traders use limit orders.
+
+172
+00:08:41,571 --> 00:08:43,671
+They wait at a price they like.
+
+173
+00:08:43,671 --> 00:08:47,592
+A big passive seller at 4008 can absorb wave after
+
+174
+00:08:47,592 --> 00:08:51,171
+wave of aggressive buying without price going any higher.
+
+175
+00:08:51,171 --> 00:08:55,171
+Passive orders are what stop price.
+
+176
+00:08:55,171 --> 00:08:57,071
+Here's a simple example.
+
+177
+00:08:57,071 --> 00:09:01,171
+Say a trader sends a market order to buy 300 contracts.
+
+178
+00:09:01,171 --> 00:09:05,178
+If there are only 50 contracts offered at each price above,
+
+179
+00:09:05,178 --> 00:09:08,871
+that order eats through six price levels and price jumps.
+
+180
+00:09:08,871 --> 00:09:13,228
+But if a passive seller is offering 2,000 contracts at the very
+
+181
+00:09:13,228 --> 00:09:17,271
+next price, the same 300-contract order doesn't move price at all.
+
+182
+00:09:17,271 --> 00:09:18,711
+Same effort.
+
+183
+00:09:18,711 --> 00:09:20,871
+Completely different result.
+
+184
+00:09:20,871 --> 00:09:25,771
+In Episode 2 we'll see this on the order book, level by level.
+
+185
+00:09:25,771 --> 00:09:29,571
+Traders also come with two kinds of intent.
+
+186
+00:09:29,571 --> 00:09:31,671
+Initiative traders start moves.
+
+187
+00:09:31,671 --> 00:09:34,418
+They buy above value or sell below value,
+
+188
+00:09:34,418 --> 00:09:36,871
+because they believe value itself is changing.
+
+189
+00:09:36,871 --> 00:09:38,871
+Responsive traders react.
+
+190
+00:09:38,871 --> 00:09:42,040
+They sell when price is above value and buy when it's
+
+191
+00:09:42,040 --> 00:09:44,971
+below, because they expect price to return to fair value.
+
+192
+00:09:44,971 --> 00:09:47,671
+In balance, responsive traders usually win.
+
+193
+00:09:47,671 --> 00:09:50,771
+In imbalance, initiative traders usually win.
+
+194
+00:09:50,771 --> 00:09:53,096
+That's the same balance and imbalance idea,
+
+195
+00:09:53,096 --> 00:09:55,471
+seen through the people who trade it.
+
+196
+00:09:55,471 --> 00:09:58,596
+And that gives us our first real order-flow tell,
+
+197
+00:09:58,596 --> 00:10:01,771
+one we'll use in every episode: effort versus result.
+
+198
+00:10:01,771 --> 00:10:04,392
+If aggressive buyers put in a lot of volume,
+
+199
+00:10:04,392 --> 00:10:06,771
+and price moves a lot, effort matches result.
+
+200
+00:10:06,771 --> 00:10:07,871
+That's healthy.
+
+201
+00:10:07,871 --> 00:10:10,333
+If they put in a lot of volume, and
+
+202
+00:10:10,333 --> 00:10:12,571
+price barely moves, effort and result don't match.
+
+203
+00:10:12,571 --> 00:10:14,571
+Somebody passive is absorbing them.
+
+204
+00:10:14,571 --> 00:10:16,063
+That's a warning, not a buy signal.
+
+205
+00:10:17,163 --> 00:10:20,763
+Let's put everything together on one session.
+
+206
+00:10:20,763 --> 00:10:24,645
+Yesterday, value in gold futures was 3992
+
+207
+00:10:24,645 --> 00:10:28,963
+to 4008, with the POC at 4000.
+
+208
+00:10:28,963 --> 00:10:35,063
+Today, price opens at 4011, just above yesterday's value.
+
+209
+00:10:35,063 --> 00:10:39,663
+First question: is the market trying to leave balance upwards?
+
+210
+00:10:39,663 --> 00:10:42,163
+Price is outside value, above it.
+
+211
+00:10:42,163 --> 00:10:47,063
+If initiative buyers are serious, they'll hold it up here.
+
+212
+00:10:47,063 --> 00:10:49,018
+Ending A: acceptance.
+
+213
+00:10:49,663 --> 00:10:54,363
+Price pulls back to 4009, right at the top of yesterday's value.
+
+214
+00:10:54,363 --> 00:10:57,163
+Buyers step in and it holds.
+
+215
+00:10:57,163 --> 00:11:01,140
+Over the next hour price trades between 4010 and
+
+216
+00:11:01,140 --> 00:11:04,963
+4020, and volume builds there, bar after bar.
+
+217
+00:11:04,963 --> 00:11:10,763
+Time plus volume above the old value means the higher prices are accepted.
+
+218
+00:11:10,763 --> 00:11:13,163
+Value is migrating up.
+
+219
+00:11:13,163 --> 00:11:16,214
+In this story, a trader who sells the
+
+220
+00:11:16,214 --> 00:11:19,563
+top of yesterday's range is fighting the market.
+
+221
+00:11:19,563 --> 00:11:22,063
+Ending B: rejection.
+
+222
+00:11:22,063 --> 00:11:24,363
+Replay the exact same open.
+
+223
+00:11:24,363 --> 00:11:28,963
+Price pokes up to 4014, but volume is thin.
+
+224
+00:11:28,963 --> 00:11:34,563
+Every push up gets sold, and the buyers' effort produces almost no result.
+
+225
+00:11:34,563 --> 00:11:40,163
+Within twenty minutes price is back inside yesterday's value at 4006.
+
+226
+00:11:40,163 --> 00:11:43,251
+That's a rejection of higher prices: the market searched
+
+227
+00:11:43,251 --> 00:11:46,063
+for buyers up there and didn't find them.
+
+228
+00:11:46,063 --> 00:11:50,044
+Now the natural targets are the middle of value
+
+229
+00:11:50,044 --> 00:11:53,663
+at 4000, and maybe the bottom at 3992.
+
+230
+00:11:53,663 --> 00:11:53,663
+Same open.
+
+231
+00:11:53,663 --> 00:11:57,063
+Same first five minutes.
+
+232
+00:11:57,063 --> 00:11:59,963
+Two completely different days.
+
+233
+00:11:59,963 --> 00:12:02,463
+And the difference wasn't an indicator.
+
+234
+00:12:02,463 --> 00:12:07,665
+It was the answer to one question: did price get accepted, or rejected?
+
+235
+00:12:08,765 --> 00:12:10,085
+Practice round.
+
+236
+00:12:10,085 --> 00:12:12,065
+Three quick scenarios.
+
+237
+00:12:12,065 --> 00:12:15,665
+Pause the video, answer, then check.
+
+238
+00:12:15,665 --> 00:12:17,165
+Scenario one.
+
+239
+00:12:17,165 --> 00:12:21,665
+Yesterday's value was 3992 to 4008.
+
+240
+00:12:21,665 --> 00:12:26,065
+Today price opens at 3998, inside value, and
+
+241
+00:12:26,065 --> 00:12:29,965
+swings between 3994 and 4006 all morning.
+
+242
+00:12:29,965 --> 00:12:32,515
+Balance or imbalance?
+
+243
+00:12:35,765 --> 00:12:35,765
+Balance.
+
+244
+00:12:35,765 --> 00:12:39,165
+Price is inside value and rotating.
+
+245
+00:12:39,165 --> 00:12:45,565
+The edges, 3992 and 4008, are where the decisions happen, not the middle.
+
+246
+00:12:45,565 --> 00:12:46,809
+Scenario two.
+
+247
+00:12:46,809 --> 00:12:51,165
+Price breaks above 4008 and reaches 4016.
+
+248
+00:12:51,165 --> 00:12:54,125
+For the next hour it stays between 4012
+
+249
+00:12:54,125 --> 00:12:56,765
+and 4018, and volume keeps building there.
+
+250
+00:12:56,765 --> 00:12:59,315
+Accepted or rejected?
+
+251
+00:13:02,565 --> 00:13:02,565
+Accepted.
+
+252
+00:13:02,565 --> 00:13:05,440
+Time and volume above the old value
+
+253
+00:13:05,440 --> 00:13:08,365
+mean a new value is forming higher.
+
+254
+00:13:08,365 --> 00:13:08,365
+Scenario three.
+
+255
+00:13:08,365 --> 00:13:13,665
+A seller hits the market with 300 contracts at 4004.
+
+256
+00:13:13,665 --> 00:13:15,285
+Then another 300.
+
+257
+00:13:16,365 --> 00:13:16,365
+Then another.
+
+258
+00:13:16,365 --> 00:13:17,950
+Price doesn't drop.
+
+259
+00:13:17,950 --> 00:13:20,065
+It stays at 4004.
+
+260
+00:13:20,065 --> 00:13:21,815
+What does that tell you?
+
+261
+00:13:25,065 --> 00:13:28,565
+Someone passive is buying everything at 4004.
+
+262
+00:13:28,565 --> 00:13:30,698
+Big effort, no result.
+
+263
+00:13:31,765 --> 00:13:34,665
+That's absorption, and we'll study it properly in Episode 7.
+
+264
+00:13:34,665 --> 00:13:36,490
+If you got all three right, you already read
+
+265
+00:13:36,490 --> 00:13:38,316
+the market better than most people staring at indicators.
+
+266
+00:13:39,416 --> 00:13:43,716
+Before we finish, three mistakes I see all the time.
+
+267
+00:13:43,716 --> 00:13:47,916
+Mistake one: reading one candle as the whole story.
+
+268
+00:13:47,916 --> 00:13:50,816
+A big green candle is not proof of strength.
+
+269
+00:13:50,816 --> 00:13:54,116
+Check whether the volume and the follow-through agree.
+
+270
+00:13:54,116 --> 00:13:57,316
+Mistake two: buying every breakout.
+
+271
+00:13:57,316 --> 00:14:00,016
+Most breakouts inside a balance fail.
+
+272
+00:14:00,016 --> 00:14:03,816
+Wait to see acceptance outside, not just a touch.
+
+273
+00:14:03,816 --> 00:14:07,916
+Mistake three: believing volume means direction.
+
+274
+00:14:07,916 --> 00:14:10,816
+High volume only tells you there was a lot of business.
+
+275
+00:14:10,816 --> 00:14:15,316
+Whether that business pushed price or got absorbed is what matters.
+
+276
+00:14:15,316 --> 00:14:19,616
+So starting today, before every trade, ask three questions.
+
+277
+00:14:19,616 --> 00:14:21,616
+One: where is value?
+
+278
+00:14:21,616 --> 00:14:25,716
+Where did most trading happen yesterday, and where is it happening now?
+
+279
+00:14:25,716 --> 00:14:29,016
+Two: is price being accepted or rejected?
+
+280
+00:14:29,016 --> 00:14:33,316
+Is it spending time and building volume, or touching and leaving?
+
+281
+00:14:33,316 --> 00:14:36,516
+Three: who is aggressive, and is it working?
+
+282
+00:14:36,516 --> 00:14:38,841
+Are buyers or sellers hitting the market,
+
+283
+00:14:38,841 --> 00:14:41,216
+and is price actually moving for them?
+
+284
+00:14:41,216 --> 00:14:44,016
+If you can't answer all three, you don't have a trade yet.
+
+285
+00:14:44,016 --> 00:14:45,816
+You have a guess.
+
+286
+00:14:45,816 --> 00:14:47,183
+One honest note.
+
+287
+00:14:47,183 --> 00:14:50,214
+Real order flow needs real volume, and that
+
+288
+00:14:50,214 --> 00:14:52,916
+comes from futures markets like COMEX gold.
+
+289
+00:14:52,916 --> 00:14:56,741
+Spot gold and forex don't trade on one central exchange, so
+
+290
+00:14:56,741 --> 00:15:00,616
+the volume you see there is an estimate, called tick volume.
+
+291
+00:15:00,616 --> 00:15:02,776
+In Episode 3 we'll go deep into what
+
+292
+00:15:02,776 --> 00:15:04,716
+you can trust and what you can't.
+
+293
+00:15:04,716 --> 00:15:08,591
+In the next episode we go inside the auction itself:
+
+294
+00:15:08,591 --> 00:15:12,466
+bids and offers, the order book, liquidity, and exactly how
+
+295
+00:15:12,466 --> 00:15:15,616
+one market order moves price, level by level.
+
+296
+00:15:15,616 --> 00:15:17,791
+If this changed the way you look at a candle,
+
+297
+00:15:17,791 --> 00:15:20,016
+subscribe, so you don't miss the rest of the series.
+
+298
+00:15:20,016 --> 00:15:22,108
+Everything here is education, not financial advice.
+
