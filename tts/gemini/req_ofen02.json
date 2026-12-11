@@ -1,0 +1,310 @@
+[
+ {
+  "name": "ofen02p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The chart said 4000. You pressed buy. Your trade opened at 4000.4. You put your stop at 3995. Price hit it, and you got out at 3994.6."
+   ],
+   [
+    "calm, clear teacher",
+    "Forty cents here, forty cents there. Your broker didn't steal it. That's how the market is built, and once you see how it works, you'll understand exactly how price moves, one order at a time."
+   ],
+   [
+    "calm, clear teacher",
+    "On Monday, the same 30-lot buy order moved gold by one tick. On Wednesday, the same order moved it by eight ticks. Same size, same trader, completely different result. By the end of this episode you'll know why."
+   ],
+   [
+    "calm, clear teacher",
+    "Think of a currency exchange counter at an airport. The board says: we buy dollars at 3.66, we sell dollars at 3.68. If you want dollars, you pay 3.68. If you want to sell dollars, you get 3.66. One dollar, two prices. The gap is how the counter gets paid."
+   ],
+   [
+    "calm, clear teacher",
+    "Every market works like that, all the time. There are always two prices. The bid is the highest price someone is willing to buy at right now."
+   ],
+   [
+    "calm, clear teacher",
+    "The ask, also called the offer, is the lowest price someone is willing to sell at right now. The ask is always above the bid. If you want to buy immediately, you buy at the ask. If you want to sell immediately, you sell at the bid."
+   ],
+   [
+    "calm, clear teacher",
+    "And here's the catch most beginners miss: most charts draw the bid. So the chart shows 4000.0, but if you buy right now, you pay the ask, 4000.4. The gap between the bid and the ask is the spread. In this example, the spread is 0.4, or four ticks."
+   ]
+  ]
+ },
+ {
+  "name": "ofen02p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The spread is the first cost of every trade. The moment you buy at 4000.4, you could only sell at 4000.0. You start every trade slightly in the red, and price has to travel through the spread before you make a cent. That's why trading very often, for very small targets, is so expensive: you pay this toll every single time."
+   ],
+   [
+    "calm, clear teacher",
+    "The spread also changes through the day. When many traders are active, like the London and New York sessions, the spread is tight. At night, on holidays, or in the seconds before major news, traders pull back and the spread widens."
+   ],
+   [
+    "calm, clear teacher",
+    "So the spread is a thermometer for how crowded the market is. A tight spread means a busy market. A wide spread means a thin, nervous market."
+   ],
+   [
+    "calm, clear teacher",
+    "Every order you send answers one question: do you want speed, or do you want a guaranteed price? You can't have both. That gives us three main order types."
+   ],
+   [
+    "calm, clear teacher",
+    "A market order says: fill me now, at whatever price is available. A buy market order fills at the ask. A sell market order fills at the bid. It never waits. Speed is guaranteed. Price is not."
+   ],
+   [
+    "calm, clear teacher",
+    "A limit order says: fill me at my price or better, or not at all. A buy limit sits below the current price. A sell limit sits above it. It waits in a queue until price comes to it. Price is guaranteed. The fill is not. Price can touch your level and leave before your turn in the queue arrives."
+   ]
+  ]
+ },
+ {
+  "name": "ofen02p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "A stop order says: when price reaches this level, turn me into a market order. A buy stop sits above the market, a sell stop sits below. Your stop loss is a stop order. It sleeps until price reaches it, then it wakes up and becomes a market order, and runs."
+   ],
+   [
+    "calm, clear teacher",
+    "And a market order, remember, doesn't guarantee price. That's why your stop at 3995.0 was filled at 3994.6."
+   ],
+   [
+    "calm, clear teacher",
+    "Let's take the same idea three ways. Bid 4000.0, ask 4000.4, and you want to buy. With a market order: you're in at 4000.4 instantly. Your cost is the spread."
+   ],
+   [
+    "calm, clear teacher",
+    "With a buy limit at 3998.0: price dips to 3998.3, turns, and rallies to 4010 without you. Your cost is a missed trade. With a buy stop at 4005.0 for a breakout: the stop triggers, but in the rush you're filled at 4005.6. Your cost is slippage."
+   ],
+   [
+    "calm, clear teacher",
+    "Every order has a cost. The only question is which cost you choose to pay, and whether you chose it on purpose. The difference between the price you expected and the price you got is called slippage. Here's exactly why it happens."
+   ],
+   [
+    "calm, clear teacher",
+    "At every price there is only a limited amount for sale. Say at 4000.4 there are 10 lots offered, at 4000.5 another 10, and at 4000.6, 20."
+   ],
+   [
+    "calm, clear teacher",
+    "You send a market order to buy 30 lots. You get 10 at 4000.4, the next 10 at 4000.5, and the last 10 at 4000.6. Your average price is 4000.5, not the 4000.4 you saw on the screen."
+   ]
+  ]
+ },
+ {
+  "name": "ofen02p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "In a quiet, thin market, or around news, there's even less sitting at each level, so the same order travels further and slippage gets bigger. Slippage isn't random bad luck. It's the size of your order compared to how much is waiting at each price."
+   ],
+   [
+    "calm, clear teacher",
+    "Now let's put all the waiting orders on one board. Every seller who has posted a price, and every buyer who has posted a price, listed level by level. That board is the order book. On trading platforms it's usually shown as a vertical ladder called the DOM, depth of market."
+   ],
+   [
+    "calm, clear teacher",
+    "Sell limit orders sit above: these are the asks. Buy limit orders sit below: these are the bids. Next to every price you see how many lots are waiting there. The lowest ask and the highest bid are the two prices we met at the start: 4000.4 and 4000.0."
+   ],
+   [
+    "calm, clear teacher",
+    "Three things the book does not show you, and they matter."
+   ],
+   [
+    "calm, clear teacher",
+    "It doesn't show market orders. A market order doesn't wait in the book. It arrives, takes what's there, and it's gone."
+   ],
+   [
+    "calm, clear teacher",
+    "It doesn't show stop orders. They are asleep until triggered. And it doesn't show intent that hasn't been posted yet. A big buyer can be sitting on his hands, watching."
+   ],
+   [
+    "calm, clear teacher",
+    "So the book is not the whole market. It's a list of the traders who are waiting."
+   ]
+  ]
+ },
+ {
+  "name": "ofen02p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Today's most important word: liquidity. Liquidity simply means how much is waiting near the current price, so that you can trade without moving the price much."
+   ],
+   [
+    "calm, clear teacher",
+    "Think of water. Drop a stone into a deep lake and you get a small ripple. Drop the same stone into a shallow puddle and water splashes everywhere. In the market, the water is limit orders. The stone is a market order."
+   ],
+   [
+    "calm, clear teacher",
+    "A book with lots of size at every level is a thick book. A big order barely moves it. A book with little size at every level is a thin book. Even a small order pushes price through several levels."
+   ],
+   [
+    "calm, clear teacher",
+    "Watch a market order eat the book. A 30-lot buy order arrives. It takes the 10 lots at 4000.4. That level is now empty. It takes the 10 at 4000.5. Empty too. It takes the remaining 10 from the 20 at 4000.6. Now the lowest seller left is at 4000.6, so the ask has moved from 4000.4 to 4000.6."
+   ],
+   [
+    "calm, clear teacher",
+    "Nobody pushed price up. The order simply ate the offers that were in the way. That, right there, is how price moves."
+   ],
+   [
+    "calm, clear teacher",
+    "Now the cold open. Same 30-lot order on a thick day: 200 lots waiting at 4000.4. The entire order fills there and the ask doesn't move at all. On a thin day it ate three levels."
+   ],
+   [
+    "calm, clear teacher",
+    "Same order, different book. That's why the same size sometimes moves price a lot and sometimes not at all. And that's why order flow always looks at two things together: how hard the aggressive traders hit, and how much was waiting to absorb them."
+   ]
+  ]
+ },
+ {
+  "name": "ofen02p5",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Sometimes one price has a very large limit order on it. Say 500 lots offered at 4005.0. Market buy orders keep hitting it, but it doesn't run out. Price stalls there. On a candle chart, this shows up as resistance. Two things can happen next."
+   ],
+   [
+    "calm, clear teacher",
+    "The wall holds: buyers give up and price drops back. Or the wall gets eaten: 500, then 320, then 140, then gone. And because the levels behind a big wall are often thin, price can then jump quickly, here from 4005 to 4006.5 in a few seconds."
+   ],
+   [
+    "calm, clear teacher",
+    "So a wall is not automatically a sell signal. A wall that is being eaten is often the start of a fast move through it. What matters is what the aggressive traders do when they reach it, and whether the wall stays."
+   ],
+   [
+    "calm, clear teacher",
+    "One more thing about the book. It's not a photo, it's a video. Limit orders can be added or cancelled at any moment, and they are, constantly."
+   ],
+   [
+    "calm, clear teacher",
+    "Before big news, many traders cancel their orders. The book suddenly thins out, the spread widens, and slippage jumps. That's the same thing we saw earlier, just seen from inside the book."
+   ],
+   [
+    "calm, clear teacher",
+    "And sometimes the book lies on purpose. Large orders can be shown just to influence others and pulled before they trade. And large traders can hide their real size by showing only a small part of it at a time. Both are real, and both have names: spoofing and icebergs. We cover them properly in Episode 8."
+   ],
+   [
+    "calm, clear teacher",
+    "For now, one rule: what you see in the book is an intention, not a promise."
+   ]
+  ]
+ },
+ {
+  "name": "ofen02p6",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario one. Bid 4000.0, ask 4000.4. You send a market order to buy 5 lots, and 10 lots are offered at 4000.4. Where are you filled, and what did it cost you?"
+   ],
+   [
+    "calm, clear teacher",
+    "At 4000.4, all of it. Five lots fit inside the ten that were waiting. Your cost is the spread, 0.4. Scenario two. Offers: 5 lots at 4000.4, 5 at 4000.5, and 10 at 4000.6. You market-buy 15 lots. What is your average price?"
+   ],
+   [
+    "calm, clear teacher",
+    "4000.5. Five at 4000.4, five at 4000.5, five at 4000.6. You paid one tick more on average than the price on your screen. That's slippage."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario three. 500 lots are offered at 4005.0. Buyers keep hitting it, and it shrinks: 500, then 300, then 100. What should you be ready for?"
+   ],
+   [
+    "calm, clear teacher",
+    "A fast move up. The wall is being eaten, and the levels behind a big wall are usually thin. When it's gone, price can jump. If you got all three, you already understand how price really moves better than most people looking at candles."
+   ],
+   [
+    "calm, clear teacher",
+    "An honest point. In spot gold and forex there is no single central order book. The depth you see on your broker's platform is only that broker's own book, not the whole market. A real central book exists on futures exchanges like COMEX for gold. In the next episode we'll see exactly what that means for the volume and depth data you use."
+   ]
+  ]
+ },
+ {
+  "name": "ofen02p7",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Let's recap. You buy at the ask and sell at the bid, and the spread between them is the toll on every trade."
+   ],
+   [
+    "calm, clear teacher",
+    "Market orders guarantee speed, limit orders guarantee price, and a stop order is a market order waiting to wake up."
+   ],
+   [
+    "calm, clear teacher",
+    "Slippage is just your size compared with what's waiting at each price."
+   ],
+   [
+    "calm, clear teacher",
+    "The order book shows the limit orders that are waiting, and liquidity is how much is waiting near the price."
+   ],
+   [
+    "calm, clear teacher",
+    "Market orders eat through the book, and that's how price moves. Thin book, big moves. Thick book, small moves."
+   ],
+   [
+    "calm, clear teacher",
+    "Next episode: the uncomfortable truth about volume. What real volume is, why spot gold and forex don't have it, and what you can actually trust."
+   ],
+   [
+    "calm, clear teacher",
+    "If this helped, subscribe and save the playlist. Everything here is education, not financial advice."
+   ]
+  ]
+ }
+]
