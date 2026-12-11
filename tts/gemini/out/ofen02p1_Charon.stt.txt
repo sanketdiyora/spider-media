@@ -1,0 +1,30 @@
+   0.0 But the spread is the first cost of every trade.
+   3.8 The moment you buy at 4000.4, you could only sell at 4000.0.
+   9.7 You start every trade slightly in the red, and price has to travel through the spread
+  14.6 before you make a cent.
+  16.5 That's why trading very often for very small targets is so expensive.
+  21.2 You pay this toll every single time.
+  24.5 The spread also changes through the day.
+  27.3 When many traders are active, like the London and New York sessions, the spread is tight.
+  32.8 At night, on holidays, or in the seconds before major news, traders pull back, and the spread
+  38.7 widens.
+  40.5 So the spread is a thermometer for how crowded the market is.
+  44.7 A tight spread means a busy market.
+  47.4 A wide spread means a thin, nervous market.
+  51.9 Every order you send answers one question.
+  54.7 Do you want speed, or do you want a guaranteed price?
+  58.3 You can't have both.
+  59.9 That gives us three main order types.
+  62.4 A market order says, fill me now at whatever price is available.
+  67.2 A buy market order fills at the ask.
+  69.9 A sell market order fills at the bid.
+  72.5 It never waits.
+  74.0 Speed is guaranteed.
+  75.6 Price is not.
+  76.8 A limit order says, fill me at my price or better or not at all.
+  81.0 A buy limit sits below the current price.
+  83.4 A sell limit sits above it.
+  85.3 It waits in a queue until price comes to it.
+  88.4 Price is guaranteed.
+  89.7 The fill is not.
+  91.3 Price can touch your level and leave before your turn in the queue arrives.

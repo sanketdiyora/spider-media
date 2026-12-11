@@ -1,0 +1,18 @@
+   0.0 Let's recap.
+   1.6 You buy at the ask and sell at the bid,
+   4.2 and the spread between them is the toll on every trade.
+   7.9 Market orders guarantee speed,
+  10.0 limit orders guarantee price,
+  12.1 and a stop order is a market order waiting to wake up.
+  16.0 Slipage is just your size
+  17.6 compared with what's waiting at each price.
+  20.6 The order book shows the limit orders that are waiting,
+  23.3 and liquidity is how much is waiting near the price.
+  27.0 Market orders eat through the book,
+  28.7 and that's how price moves.
+  30.3 Thin book, big moves, thick book, small moves.
+  34.8 Next episode, the uncomfortable truth about volume,
+  38.2 what real volume is, why SpotGold and Forex don't have it,
+  41.7 and what you can actually trust.
+  44.4 If this helped, subscribe and save the playlist.
+  47.0 Everything here is education, not financial advice.

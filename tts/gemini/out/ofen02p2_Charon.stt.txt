@@ -1,0 +1,24 @@
+   0.0 A stop order says, when price reaches this level, turn me into a market order.
+   6.2 A buy stop sits above the market, a sell stop sits below.
+  11.0 Your stop loss is a stop order.
+  13.6 It sleeps until price reaches it.
+  16.1 Then it wakes up and becomes a market order and runs.
+  20.4 And a market order, remember, doesn't guarantee price.
+  24.0 That's why your stop at 399.5 was filled at 399.6.
+  30.4 Let's take the same idea three ways.
+  33.0 Bid 4000.0, ask 4000.4 and you want to buy.
+  39.1 With a market order, you're in at 4000.4 instantly.
+  43.9 Your cost is the spread.
+  46.3 With a buy limit at 399.8, price dips to 399.3, turns and rallies to 410 without you.
+  55.6 Your cost is a missed trade.
+  58.3 With a buy stop at 4000.5.0 for a breakout, the stop triggers but in the rush you're
+  64.2 filled at 4000.5.6, your cost is slippage.
+  69.4 Every order has a cost.
+  71.2 The only question is which cost you choose to pay and whether you chose it on purpose.
+  76.9 The difference between the price you expected and the price you got is called slippage.
+  81.7 Here's exactly why it happens.
+  83.7 At every price there is only a limited amount for sale.
+  87.0 Say at 4000.4 there are 10 lots offered, at 4000.5 another 10 and at 4000.6 20.
+  95.5 You send a market order to buy 30 lots.
+  98.1 You get 10 at 4000.4, the next 10 at 4000.5 and the last 10 at 4000.6.
+ 104.6 Your average price is 4000.4, not the 4000.4 you saw on the screen.

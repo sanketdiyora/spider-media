@@ -1,0 +1,18 @@
+   0.0 The chart said 4,000. You pressed buy, your trade opened at 4,000.4. You put your stop
+   7.1 at 39.95, price hit it, and you got out at 39.94.6. 40 cents here, 40 cents there.
+  16.6 Your broker didn't steal it. That's how the market is built, and once you see how
+  20.5 it works, you'll understand exactly how price moves one order at a time.
+  26.7 On Monday, the same 30 lot buy order moved gold by one tick. On Wednesday, the same
+  32.0 order moved it by eight ticks. Same size, same trader, completely different result.
+  37.2 By the end of this episode, you'll know why. Think of a currency exchange counter
+  42.3 at an airport. The board says, we buy dollars at 3.66, we sell dollars at
+  47.4 3.68. If you want dollars, you pay 3.68. If you want to sell dollars, you get
+  53.2 3.66. $1, two prices. The gap is how the counter gets paid. Every market works
+  60.6 like that all the time. There are always two prices. The bid is the highest price
+  65.7 someone is willing to buy at right now. The ask, also called the offer, is the
+  70.5 lowest price someone is willing to sell at right now. The ask is always above
+  74.7 the bid. If you want to buy immediately, you buy at the ask. If you
+  78.1 want to sell immediately, you sell at the bid. And here's the catch most
+  81.8 beginners miss. Most charts draw the bid. So the chart shows 4,000.0, but if you buy
+  88.1 right now, you pay the ask, 4,000.4. The gap between the bid and the ask is the
+  94.0 spread. In this example, the spread is 0.4, or four ticks.

@@ -1,0 +1,27 @@
+   0.0 But sometimes one price has a very large limit order on it, say 500 lots offered at 4,005.0.
+   8.8 Market buy orders keep hitting it, but it doesn't run out.
+  12.3 Price stalls there.
+  14.0 On a candle chart, this shows up as resistance.
+  17.1 Two things can happen next.
+  19.1 The wall holds, buyers give up, and price drops back.
+  23.2 Or the wall gets eaten, 500, then 320, then 140, then gone.
+  29.9 But because the levels behind a big wall are often thin, price can then jump quickly, here
+  34.7 from 4,005 to 4,006.5 in a few seconds.
+  39.5 So a wall is not automatically a sell signal.
+  43.0 A wall that is being eaten is often the start of a fast move through it.
+  48.0 What matters is what the aggressive traders do when they reach it, and whether the wall
+  52.1 stays.
+  53.7 One more thing about the book.
+  54.9 It's not a photo, it's a video.
+  58.2 Market orders can be added or canceled at any moment, and they are, constantly.
+  63.5 Before big news, many traders cancel their orders.
+  66.6 The book suddenly thins out, the spread widens, and slippage jumps.
+  71.9 That's the same thing we saw earlier, just seen from inside the book.
+  76.2 And sometimes the book lies on purpose.
+  79.4 Large orders can be shown just to influence others, and pulled before they trade.
+  84.2 And large traders can hide their real size by showing only a small part of it at a time.
+  89.3 Both are real and both have names.
+  91.5 Spoofing and icebergs.
+  93.5 We cover them properly in episode 8.
+  95.6 For now, one rule.
+  97.4 What you see in the book is an intention, not a promise.

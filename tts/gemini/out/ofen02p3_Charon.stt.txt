@@ -1,0 +1,27 @@
+   0.0 In a quiet, thin market, or around news, there's even less sitting at each level.
+   6.7 So the same order travels further, and slippage gets bigger.
+  12.4 Slippage isn't random bad luck.
+  14.6 It's the size of your order compared to how much is waiting at each price.
+  19.1 Now, let's put all the waiting orders on one board.
+  24.2 Every seller who has posted a price, and every buyer who has posted a price, listed
+  29.4 level by level.
+  31.6 That board is the order book.
+  34.1 On trading platforms, it's usually shown as a vertical ladder, called the DOM, depth of
+  39.1 market.
+  41.2 Sell limit orders, sit above.
+  43.2 These are the asks.
+  44.7 Buy limit orders, sit below.
+  46.8 These are the bids.
+  48.7 Next to every price, you see how many lots are waiting there.
+  52.1 The lowest ask and the highest bid are the two prices we met at the start, 4,000.4
+  57.9 and 4,000.0.
+  60.8 Three things the book does not show you, and they matter.
+  64.8 It doesn't show market orders.
+  66.8 A market order doesn't wait in the book.
+  69.1 It arrives, takes what's there, and it's gone.
+  72.9 It doesn't show stop orders.
+  75.0 They are asleep until triggered.
+  77.1 And it doesn't show intent that hasn't been posted yet.
+  80.2 A big buyer can be sitting on his hands, watching.
+  83.4 So the book is not the whole market.
+  85.8 It's a list of the traders who are waiting.

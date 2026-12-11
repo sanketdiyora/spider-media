@@ -1,0 +1,40 @@
+   0.0 Practice round.
+   1.4 Three quick situations.
+   3.5 Pause the video, answer, then check.
+   8.1 Scenario one, bid 4,000.0, ask 4,000.4.
+  15.3 You send a market order to buy five lots
+  18.2 and 10 lots are offered at 4,000.4.
+  21.9 Where are you filled and what did it cost you?
+  25.7 At 4,000.4, all of it.
+  29.1 Five lots fit inside the 10 that we're waiting.
+  32.3 Your cost is the spread, 0.4.
+  35.6 Scenario two, offers five lots at 4,000.4,
+  40.8 five at 4,000.5, and 10 at 4,000.6.
+  45.4 You market by 15 lots.
+  47.9 What is your average price?
+  50.2 4,000.5, five at 4,000.4, five at 4,000.5,
+  55.2 five at 4,000.5, five at 4,000.6.
+  59.8 You paid one tick more on average
+  61.9 than the price on your screen.
+  63.8 That's slippage.
+  65.5 Scenario three, 500 lots are offered at 4,000.5.0.
+  71.2 Buyers keep hitting it and it shrinks.
+  74.0 500, then 300, then 100.
+  77.5 What should you be ready for?
+  79.6 A fast move up.
+  81.6 The wall is being eaten
+  83.2 and the levels behind a big wall are usually thin.
+  86.5 When it's gone, price can jump.
+  89.2 If you got all three,
+  90.4 you already understand how price really moves
+  93.2 better than most people looking at candles.
+  96.1 An honest point.
+  97.4 In spot gold and forex,
+  99.3 there is no single central order book.
+ 102.1 The depth you see on your broker's platform
+ 104.1 is only that broker's own book, not the whole market.
+ 108.0 A real central book exists on futures exchanges
+ 110.5 like Comex for gold.
+ 112.4 In the next episode,
+ 113.3 we'll see exactly what that means
+ 114.8 for the volume and depth data you use.

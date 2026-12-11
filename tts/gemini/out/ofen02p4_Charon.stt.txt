@@ -1,0 +1,37 @@
+   0.0 Today's most important word, liquidity.
+   4.1 Liquidity simply means how much is waiting near the current price,
+   8.6 so that you can trade without moving the price much.
+  12.7 Think of water.
+  14.2 Drop a stone into a deep lake and you get a small ripple.
+  18.5 Drop the same stone into a shallow puddle,
+  21.0 and water splashes everywhere.
+  23.6 In the market, the water is limit orders.
+  26.5 The stone is a market order.
+  29.4 A book with lots of size at every level is a thick book.
+  33.4 A big order barely moves it.
+  35.7 A book with little size at every level is a thin book.
+  39.0 Even a small order pushes price through several levels.
+  43.4 Watch a market order eat the book.
+  45.9 A 30-lot buy order arrives.
+  48.2 It takes the 10 lots at 4,000.4.
+  51.6 That level is now empty.
+  53.5 It takes the 10 at 4,000.5, empty too.
+  58.0 It takes the remaining 10 from the 20 at 4,000.6.
+  62.5 Now the lowest seller left is at 4,000.6,
+  66.0 so the ask has moved from 4,000.4 to 4,000.6.
+  71.8 Nobody pushed price up.
+  74.0 The order simply ate the offers that were in the way.
+  77.6 That, right there, is how price moves.
+  81.6 Now the cold open.
+  83.0 Same 30-lot order on a thick day,
+  85.0 200-lots waiting at 4,000.4.
+  88.1 The entire order fills there,
+  89.9 and the ask doesn't move at all.
+  92.3 On a thin day, it ate three levels.
+  95.0 Same order, different book.
+  96.8 That's why the same size sometimes moves price a lot
+  99.8 and sometimes not at all.
+ 101.4 And that's why order flow always looks
+ 103.6 at two things together,
+ 105.0 how hard the aggressive traders hit
+ 106.9 and how much was waiting to absorb them.
