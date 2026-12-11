@@ -1,0 +1,976 @@
+1
+00:00:04,200 --> 00:00:05,876
+The chart said 4000.
+
+2
+00:00:05,876 --> 00:00:07,133
+You pressed buy.
+
+3
+00:00:07,133 --> 00:00:09,648
+Your trade opened at 4000.4.
+
+4
+00:00:09,648 --> 00:00:11,300
+You put your stop at 3995.
+
+5
+00:00:11,300 --> 00:00:17,048
+Price hit it, and you got out at 3994.6.
+
+6
+00:00:17,048 --> 00:00:19,908
+Forty cents here, forty cents there.
+
+7
+00:00:20,800 --> 00:00:20,800
+Your broker didn't steal it.
+
+8
+00:00:20,800 --> 00:00:25,427
+That's how the market is built, and once you see how it
+
+9
+00:00:25,427 --> 00:00:30,054
+works, you'll understand exactly how price moves, one order at a time.
+
+10
+00:00:30,900 --> 00:00:34,414
+On Monday, the same 30-lot buy order moved gold by one tick.
+
+11
+00:00:34,414 --> 00:00:37,922
+On Wednesday, the same order moved it by eight ticks.
+
+12
+00:00:37,922 --> 00:00:40,732
+Same size, same trader, completely different result.
+
+13
+00:00:41,400 --> 00:00:43,853
+By the end of this episode you'll know why.
+
+14
+00:00:47,303 --> 00:00:49,900
+Think of a currency exchange counter at an airport.
+
+15
+00:00:49,900 --> 00:00:55,000
+The board says: we buy dollars at 3.66, we sell dollars at 3.68.
+
+16
+00:00:55,000 --> 00:00:57,731
+If you want dollars, you pay 3.68.
+
+17
+00:00:57,731 --> 00:01:00,800
+If you want to sell dollars, you get 3.66.
+
+18
+00:01:00,800 --> 00:01:02,893
+One dollar, two prices.
+
+19
+00:01:02,893 --> 00:01:06,606
+The gap is how the counter gets paid.
+
+20
+00:01:06,606 --> 00:01:09,660
+Every market works like that, all the time.
+
+21
+00:01:09,660 --> 00:01:11,260
+There are always two prices.
+
+22
+00:01:11,260 --> 00:01:13,402
+The bid is the highest price someone
+
+23
+00:01:13,402 --> 00:01:15,595
+is willing to buy at right now.
+
+24
+00:01:15,595 --> 00:01:18,182
+The ask, also called the offer, is the lowest
+
+25
+00:01:18,182 --> 00:01:20,819
+price someone is willing to sell at right now.
+
+26
+00:01:20,819 --> 00:01:22,300
+The ask is always above the bid.
+
+27
+00:01:22,300 --> 00:01:25,700
+If you want to buy immediately, you buy at the ask.
+
+28
+00:01:25,700 --> 00:01:28,030
+If you want to sell immediately, you sell at the bid.
+
+29
+00:01:28,030 --> 00:01:31,941
+And here's the catch most beginners miss: most charts draw the bid.
+
+30
+00:01:31,941 --> 00:01:35,094
+So the chart shows 4000.0, but if you
+
+31
+00:01:35,094 --> 00:01:38,296
+buy right now, you pay the ask, 4000.4.
+
+32
+00:01:38,296 --> 00:01:41,600
+The gap between the bid and the ask is the spread.
+
+33
+00:01:41,600 --> 00:01:45,651
+In this example, the spread is 0.4, or four ticks.
+
+34
+00:01:46,751 --> 00:01:50,551
+The spread is the first cost of every trade.
+
+35
+00:01:50,551 --> 00:01:56,451
+The moment you buy at 4000.4, you could only sell at 4000.0.
+
+36
+00:01:56,451 --> 00:01:59,848
+You start every trade slightly in the red, and price has
+
+37
+00:01:59,848 --> 00:02:03,251
+to travel through the spread before you make a cent.
+
+38
+00:02:03,251 --> 00:02:07,274
+That's why trading very often, for very small targets, is
+
+39
+00:02:07,274 --> 00:02:11,251
+so expensive: you pay this toll every single time.
+
+40
+00:02:11,251 --> 00:02:14,051
+The spread also changes through the day.
+
+41
+00:02:14,051 --> 00:02:16,687
+When many traders are active, like the London
+
+42
+00:02:16,687 --> 00:02:19,551
+and New York sessions, the spread is tight.
+
+43
+00:02:19,551 --> 00:02:22,476
+At night, on holidays, or in the seconds before
+
+44
+00:02:22,476 --> 00:02:25,451
+major news, traders pull back and the spread widens.
+
+45
+00:02:25,451 --> 00:02:31,451
+So the spread is a thermometer for how crowded the market is.
+
+46
+00:02:31,451 --> 00:02:34,151
+A tight spread means a busy market.
+
+47
+00:02:34,151 --> 00:02:38,651
+A wide spread means a thin, nervous market.
+
+48
+00:02:38,651 --> 00:02:41,782
+Every order you send answers one question: do you
+
+49
+00:02:41,782 --> 00:02:45,051
+want speed, or do you want a guaranteed price?
+
+50
+00:02:45,051 --> 00:02:46,651
+You can't have both.
+
+51
+00:02:46,651 --> 00:02:49,151
+That gives us three main order types.
+
+52
+00:02:49,151 --> 00:02:53,951
+A market order says: fill me now, at whatever price is available.
+
+53
+00:02:53,951 --> 00:02:56,651
+A buy market order fills at the ask.
+
+54
+00:02:56,651 --> 00:02:59,251
+A sell market order fills at the bid.
+
+55
+00:02:59,251 --> 00:03:00,751
+It never waits.
+
+56
+00:03:00,751 --> 00:03:02,351
+Speed is guaranteed.
+
+57
+00:03:02,351 --> 00:03:03,551
+Price is not.
+
+58
+00:03:03,551 --> 00:03:05,765
+A limit order says: fill me at my
+
+59
+00:03:05,765 --> 00:03:07,751
+price or better, or not at all.
+
+60
+00:03:07,751 --> 00:03:10,151
+A buy limit sits below the current price.
+
+61
+00:03:10,151 --> 00:03:12,051
+A sell limit sits above it.
+
+62
+00:03:12,051 --> 00:03:15,151
+It waits in a queue until price comes to it.
+
+63
+00:03:15,151 --> 00:03:16,451
+Price is guaranteed.
+
+64
+00:03:16,451 --> 00:03:18,051
+The fill is not.
+
+65
+00:03:18,051 --> 00:03:19,462
+Price can touch your level and leave
+
+66
+00:03:19,462 --> 00:03:20,873
+before your turn in the queue arrives.
+
+67
+00:03:21,973 --> 00:03:25,253
+A stop order says: when price reaches this
+
+68
+00:03:25,253 --> 00:03:28,173
+level, turn me into a market order.
+
+69
+00:03:28,173 --> 00:03:32,973
+A buy stop sits above the market, a sell stop sits below.
+
+70
+00:03:32,973 --> 00:03:35,573
+Your stop loss is a stop order.
+
+71
+00:03:35,573 --> 00:03:39,146
+It sleeps until price reaches it, then it wakes
+
+72
+00:03:39,146 --> 00:03:42,373
+up and becomes a market order, and runs.
+
+73
+00:03:42,373 --> 00:03:45,973
+And a market order, remember, doesn't guarantee price.
+
+74
+00:03:45,973 --> 00:03:52,373
+That's why your stop at 3995.0 was filled at 3994.6.
+
+75
+00:03:52,373 --> 00:03:54,973
+Let's take the same idea three ways.
+
+76
+00:03:54,973 --> 00:04:01,073
+Bid 4000.0, ask 4000.4, and you want to buy.
+
+77
+00:04:01,073 --> 00:04:05,873
+With a market order: you're in at 4000.4 instantly.
+
+78
+00:04:05,873 --> 00:04:08,273
+Your cost is the spread.
+
+79
+00:04:08,273 --> 00:04:13,170
+With a buy limit at 3998.0: price dips to
+
+80
+00:04:13,170 --> 00:04:17,573
+3998.3, turns, and rallies to 4010 without you.
+
+81
+00:04:17,573 --> 00:04:20,273
+Your cost is a missed trade.
+
+82
+00:04:20,273 --> 00:04:24,388
+With a buy stop at 4005.0 for a breakout: the
+
+83
+00:04:24,388 --> 00:04:28,552
+stop triggers, but in the rush you're filled at 4005.6.
+
+84
+00:04:28,552 --> 00:04:31,373
+Your cost is slippage.
+
+85
+00:04:31,373 --> 00:04:33,173
+Every order has a cost.
+
+86
+00:04:33,173 --> 00:04:36,068
+The only question is which cost you choose to
+
+87
+00:04:36,068 --> 00:04:38,873
+pay, and whether you chose it on purpose.
+
+88
+00:04:38,873 --> 00:04:41,334
+The difference between the price you expected and
+
+89
+00:04:41,334 --> 00:04:43,673
+the price you got is called slippage.
+
+90
+00:04:43,673 --> 00:04:45,673
+Here's exactly why it happens.
+
+91
+00:04:45,673 --> 00:04:48,973
+At every price there is only a limited amount for sale.
+
+92
+00:04:48,973 --> 00:04:53,152
+Say at 4000.4 there are 10 lots offered,
+
+93
+00:04:53,152 --> 00:04:57,473
+at 4000.5 another 10, and at 4000.6, 20.
+
+94
+00:04:57,473 --> 00:05:00,073
+You send a market order to buy 30 lots.
+
+95
+00:05:00,073 --> 00:05:03,298
+You get 10 at 4000.4, the next 10
+
+96
+00:05:03,298 --> 00:05:06,573
+at 4000.5, and the last 10 at 4000.6.
+
+97
+00:05:06,573 --> 00:05:10,725
+Your average price is 4000.5, not the 4000.4 you saw on the screen.
+
+98
+00:05:11,825 --> 00:05:18,247
+In a quiet, thin market, or around news, there's even less sitting at
+
+99
+00:05:18,247 --> 00:05:24,225
+each level, so the same order travels further and slippage gets bigger.
+
+100
+00:05:24,225 --> 00:05:26,425
+Slippage isn't random bad luck.
+
+101
+00:05:26,425 --> 00:05:28,798
+It's the size of your order compared to
+
+102
+00:05:28,798 --> 00:05:30,925
+how much is waiting at each price.
+
+103
+00:05:30,925 --> 00:05:36,025
+Now let's put all the waiting orders on one board.
+
+104
+00:05:36,025 --> 00:05:39,893
+Every seller who has posted a price, and every buyer
+
+105
+00:05:39,893 --> 00:05:43,425
+who has posted a price, listed level by level.
+
+106
+00:05:43,425 --> 00:05:45,925
+That board is the order book.
+
+107
+00:05:45,925 --> 00:05:49,450
+On trading platforms it's usually shown as a
+
+108
+00:05:49,450 --> 00:05:53,025
+vertical ladder called the DOM, depth of market.
+
+109
+00:05:53,025 --> 00:05:56,525
+Sell limit orders sit above: these are the asks.
+
+110
+00:05:56,525 --> 00:06:00,525
+Buy limit orders sit below: these are the bids.
+
+111
+00:06:00,525 --> 00:06:03,925
+Next to every price you see how many lots are waiting there.
+
+112
+00:06:03,925 --> 00:06:06,502
+The lowest ask and the highest bid are
+
+113
+00:06:06,502 --> 00:06:09,080
+the two prices we met at the start:
+
+114
+00:06:09,725 --> 00:06:12,625
+4000.4 and 4000.0.
+
+115
+00:06:12,625 --> 00:06:16,625
+Three things the book does not show you, and they matter.
+
+116
+00:06:16,625 --> 00:06:18,625
+It doesn't show market orders.
+
+117
+00:06:18,625 --> 00:06:20,925
+A market order doesn't wait in the book.
+
+118
+00:06:20,925 --> 00:06:24,725
+It arrives, takes what's there, and it's gone.
+
+119
+00:06:24,725 --> 00:06:26,825
+It doesn't show stop orders.
+
+120
+00:06:26,825 --> 00:06:28,925
+They are asleep until triggered.
+
+121
+00:06:28,925 --> 00:06:32,025
+And it doesn't show intent that hasn't been posted yet.
+
+122
+00:06:32,025 --> 00:06:35,225
+A big buyer can be sitting on his hands, watching.
+
+123
+00:06:35,225 --> 00:06:37,625
+So the book is not the whole market.
+
+124
+00:06:37,625 --> 00:06:39,306
+It's a list of the traders who are waiting.
+
+125
+00:06:40,406 --> 00:06:44,506
+Today's most important word: liquidity.
+
+126
+00:06:44,506 --> 00:06:48,985
+Liquidity simply means how much is waiting near the current price,
+
+127
+00:06:48,985 --> 00:06:53,106
+so that you can trade without moving the price much.
+
+128
+00:06:53,106 --> 00:06:54,606
+Think of water.
+
+129
+00:06:54,606 --> 00:06:58,906
+Drop a stone into a deep lake and you get a small ripple.
+
+130
+00:06:58,906 --> 00:07:04,006
+Drop the same stone into a shallow puddle and water splashes everywhere.
+
+131
+00:07:04,006 --> 00:07:06,906
+In the market, the water is limit orders.
+
+132
+00:07:06,906 --> 00:07:09,806
+The stone is a market order.
+
+133
+00:07:09,806 --> 00:07:13,806
+A book with lots of size at every level is a thick book.
+
+134
+00:07:13,806 --> 00:07:16,106
+A big order barely moves it.
+
+135
+00:07:16,106 --> 00:07:19,406
+A book with little size at every level is a thin book.
+
+136
+00:07:19,406 --> 00:07:23,806
+Even a small order pushes price through several levels.
+
+137
+00:07:23,806 --> 00:07:26,306
+Watch a market order eat the book.
+
+138
+00:07:26,306 --> 00:07:28,606
+A 30-lot buy order arrives.
+
+139
+00:07:28,606 --> 00:07:32,006
+It takes the 10 lots at 4000.4.
+
+140
+00:07:32,006 --> 00:07:33,906
+That level is now empty.
+
+141
+00:07:33,906 --> 00:07:37,406
+It takes the 10 at 4000.5.
+
+142
+00:07:38,406 --> 00:07:38,406
+Empty too.
+
+143
+00:07:38,406 --> 00:07:42,906
+It takes the remaining 10 from the 20 at 4000.6.
+
+144
+00:07:42,906 --> 00:07:47,803
+Now the lowest seller left is at 4000.6, so
+
+145
+00:07:47,803 --> 00:07:52,206
+the ask has moved from 4000.4 to 4000.6.
+
+146
+00:07:52,206 --> 00:07:54,406
+Nobody pushed price up.
+
+147
+00:07:54,406 --> 00:07:58,006
+The order simply ate the offers that were in the way.
+
+148
+00:07:58,006 --> 00:08:02,006
+That, right there, is how price moves.
+
+149
+00:08:02,006 --> 00:08:03,406
+Now the cold open.
+
+150
+00:08:03,406 --> 00:08:05,406
+Same 30-lot order on a thick day:
+
+151
+00:08:05,406 --> 00:08:08,506
+200 lots waiting at 4000.4.
+
+152
+00:08:08,506 --> 00:08:12,706
+The entire order fills there and the ask doesn't move at all.
+
+153
+00:08:12,706 --> 00:08:15,406
+On a thin day it ate three levels.
+
+154
+00:08:15,406 --> 00:08:17,206
+Same order, different book.
+
+155
+00:08:17,206 --> 00:08:19,633
+That's why the same size sometimes moves price
+
+156
+00:08:19,633 --> 00:08:21,806
+a lot and sometimes not at all.
+
+157
+00:08:21,806 --> 00:08:25,468
+And that's why order flow always looks at two things together: how hard
+
+158
+00:08:25,468 --> 00:08:28,848
+the aggressive traders hit, and how much was waiting to absorb them.
+
+159
+00:08:29,948 --> 00:08:35,062
+Sometimes one price has a very large limit order on it.
+
+160
+00:08:35,062 --> 00:08:38,748
+Say 500 lots offered at 4005.0.
+
+161
+00:08:38,748 --> 00:08:42,248
+Market buy orders keep hitting it, but it doesn't run out.
+
+162
+00:08:42,248 --> 00:08:43,948
+Price stalls there.
+
+163
+00:08:43,948 --> 00:08:47,048
+On a candle chart, this shows up as resistance.
+
+164
+00:08:47,048 --> 00:08:49,048
+Two things can happen next.
+
+165
+00:08:49,048 --> 00:08:53,148
+The wall holds: buyers give up and price drops back.
+
+166
+00:08:53,148 --> 00:08:55,508
+Or the wall gets eaten:
+
+167
+00:08:55,508 --> 00:08:59,848
+500, then 320, then 140, then gone.
+
+168
+00:08:59,848 --> 00:09:04,660
+And because the levels behind a big wall are often thin, price can
+
+169
+00:09:04,660 --> 00:09:09,448
+then jump quickly, here from 4005 to 4006.5 in a few seconds.
+
+170
+00:09:09,448 --> 00:09:12,948
+So a wall is not automatically a sell signal.
+
+171
+00:09:12,948 --> 00:09:15,361
+A wall that is being eaten is often
+
+172
+00:09:15,361 --> 00:09:17,948
+the start of a fast move through it.
+
+173
+00:09:17,948 --> 00:09:20,548
+What matters is what the aggressive traders do when
+
+174
+00:09:20,548 --> 00:09:22,860
+they reach it, and whether the wall stays.
+
+175
+00:09:23,648 --> 00:09:24,848
+One more thing about the book.
+
+176
+00:09:24,848 --> 00:09:28,148
+It's not a photo, it's a video.
+
+177
+00:09:28,148 --> 00:09:30,724
+Limit orders can be added or cancelled
+
+178
+00:09:30,724 --> 00:09:33,448
+at any moment, and they are, constantly.
+
+179
+00:09:33,448 --> 00:09:36,548
+Before big news, many traders cancel their orders.
+
+180
+00:09:36,548 --> 00:09:41,848
+The book suddenly thins out, the spread widens, and slippage jumps.
+
+181
+00:09:41,848 --> 00:09:46,148
+That's the same thing we saw earlier, just seen from inside the book.
+
+182
+00:09:46,148 --> 00:09:49,348
+And sometimes the book lies on purpose.
+
+183
+00:09:49,348 --> 00:09:51,715
+Large orders can be shown just to
+
+184
+00:09:51,715 --> 00:09:54,148
+influence others and pulled before they trade.
+
+185
+00:09:54,148 --> 00:09:56,806
+And large traders can hide their real size by showing
+
+186
+00:09:56,806 --> 00:09:59,248
+only a small part of it at a time.
+
+187
+00:09:59,248 --> 00:10:03,448
+Both are real, and both have names: spoofing and icebergs.
+
+188
+00:10:03,448 --> 00:10:05,548
+We cover them properly in Episode 8.
+
+189
+00:10:05,548 --> 00:10:07,694
+For now, one rule: what you see in
+
+190
+00:10:07,694 --> 00:10:09,840
+the book is an intention, not a promise.
+
+191
+00:10:10,940 --> 00:10:12,340
+Practice round.
+
+192
+00:10:12,340 --> 00:10:14,440
+Three quick situations.
+
+193
+00:10:14,440 --> 00:10:19,040
+Pause the video, answer, then check.
+
+194
+00:10:19,040 --> 00:10:21,066
+Scenario one.
+
+195
+00:10:21,066 --> 00:10:26,240
+Bid 4000.0, ask 4000.4.
+
+196
+00:10:26,240 --> 00:10:29,515
+You send a market order to buy 5
+
+197
+00:10:29,515 --> 00:10:32,840
+lots, and 10 lots are offered at 4000.4.
+
+198
+00:10:32,840 --> 00:10:36,590
+Where are you filled, and what did it cost you?
+
+199
+00:10:39,840 --> 00:10:43,240
+At 4000.4, all of it.
+
+200
+00:10:43,240 --> 00:10:46,440
+Five lots fit inside the ten that were waiting.
+
+201
+00:10:46,440 --> 00:10:49,740
+Your cost is the spread, 0.4.
+
+202
+00:10:49,740 --> 00:10:51,921
+Scenario two.
+
+203
+00:10:51,921 --> 00:10:52,584
+Offers:
+
+204
+00:10:52,584 --> 00:10:59,540
+5 lots at 4000.4, 5 at 4000.5, and 10 at 4000.6.
+
+205
+00:10:59,540 --> 00:11:02,040
+You market-buy 15 lots.
+
+206
+00:11:02,040 --> 00:11:04,290
+What is your average price?
+
+207
+00:11:07,540 --> 00:11:09,479
+4000.5.
+
+208
+00:11:09,479 --> 00:11:16,054
+Five at 4000.4, five at 4000.5, five at 4000.6.
+
+209
+00:11:17,140 --> 00:11:21,140
+You paid one tick more on average than the price on your screen.
+
+210
+00:11:21,140 --> 00:11:21,140
+That's slippage.
+
+211
+00:11:21,140 --> 00:11:22,840
+Scenario three.
+
+212
+00:11:22,840 --> 00:11:27,159
+500 lots are offered at 4005.0.
+
+213
+00:11:27,159 --> 00:11:30,425
+Buyers keep hitting it, and it shrinks:
+
+214
+00:11:31,340 --> 00:11:33,307
+500, then 300, then 100.
+
+215
+00:11:33,307 --> 00:11:36,214
+What should you be ready for?
+
+216
+00:11:40,140 --> 00:11:41,141
+A fast move up.
+
+217
+00:11:42,140 --> 00:11:44,453
+The wall is being eaten, and the levels
+
+218
+00:11:44,453 --> 00:11:47,040
+behind a big wall are usually thin.
+
+219
+00:11:47,040 --> 00:11:49,024
+When it's gone, price can jump.
+
+220
+00:11:49,740 --> 00:11:53,105
+If you got all three, you already understand how price
+
+221
+00:11:53,105 --> 00:11:56,640
+really moves better than most people looking at candles.
+
+222
+00:11:56,640 --> 00:11:57,940
+An honest point.
+
+223
+00:11:57,940 --> 00:12:02,640
+In spot gold and forex there is no single central order book.
+
+224
+00:12:02,640 --> 00:12:05,476
+The depth you see on your broker's platform is
+
+225
+00:12:05,476 --> 00:12:08,540
+only that broker's own book, not the whole market.
+
+226
+00:12:08,540 --> 00:12:12,940
+A real central book exists on futures exchanges like COMEX for gold.
+
+227
+00:12:12,940 --> 00:12:15,065
+In the next episode we'll see exactly what that
+
+228
+00:12:15,065 --> 00:12:17,191
+means for the volume and depth data you use.
+
+229
+00:12:18,291 --> 00:12:19,891
+Let's recap.
+
+230
+00:12:19,891 --> 00:12:23,161
+You buy at the ask and sell at the bid, and
+
+231
+00:12:23,161 --> 00:12:26,191
+the spread between them is the toll on every trade.
+
+232
+00:12:26,191 --> 00:12:30,189
+Market orders guarantee speed, limit orders guarantee price, and a
+
+233
+00:12:30,189 --> 00:12:34,291
+stop order is a market order waiting to wake up.
+
+234
+00:12:34,291 --> 00:12:38,891
+Slippage is just your size compared with what's waiting at each price.
+
+235
+00:12:38,891 --> 00:12:41,988
+The order book shows the limit orders that are waiting,
+
+236
+00:12:41,988 --> 00:12:45,291
+and liquidity is how much is waiting near the price.
+
+237
+00:12:45,291 --> 00:12:48,591
+Market orders eat through the book, and that's how price moves.
+
+238
+00:12:48,591 --> 00:12:50,463
+Thin book, big moves.
+
+239
+00:12:50,463 --> 00:12:53,091
+Thick book, small moves.
+
+240
+00:12:53,091 --> 00:12:56,491
+Next episode: the uncomfortable truth about volume.
+
+241
+00:12:56,491 --> 00:12:59,566
+What real volume is, why spot gold and forex
+
+242
+00:12:59,566 --> 00:13:02,691
+don't have it, and what you can actually trust.
+
+243
+00:13:02,691 --> 00:13:05,291
+If this helped, subscribe and save the playlist.
+
+244
+00:13:05,291 --> 00:13:07,593
+Everything here is education, not financial advice.
+

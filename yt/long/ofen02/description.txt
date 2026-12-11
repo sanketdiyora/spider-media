@@ -1,0 +1,37 @@
+The chart said 4000. You pressed buy and got filled at 4000.4. Your stop at 3995 filled at 3994.6. Your broker didn't steal it: that's how the market is built. Once you see it, you'll understand exactly how price moves, one order at a time.
+
+Episode 2 of "Order Flow, Properly", a complete English course on reading order flow, explained with gold futures examples near 4000.
+
+In this episode:
+• Bid, ask and the spread: the toll you pay on every trade
+• Market, limit and stop orders: speed or price, never both
+• Slippage: your order size vs what's waiting at each price
+• The order book (DOM): what it shows, and what it hides
+• Liquidity: thick book vs thin book, and how a market order eats the book
+• Walls: why they hold, and what happens when they're eaten
+• Why the book is intent, and trades are action
+• Practice round: pause and answer 3 scenarios
+
+Chapters:
+0:00 Same order, different result
+0:43 Two prices, always: bid and ask
+2:38 Three orders, one trade-off
+4:38 Slippage
+5:30 The order book (DOM)
+6:40 Liquidity: deep and shallow water
+8:29 Walls, and when they break
+9:23 The book is a video, not a photo
+10:10 Practice round
+11:56 Whose book is it?
+12:18 Recap
+
+Previous: Episode 1, How Markets Really Move: The Auction: https://youtu.be/rhwfiNcAHZg
+Next: Episode 3, Volume You Can Trust.
+
+Instagram: https://www.instagram.com/spider.trades/
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+
+Examples in this video are illustrative, not live market data.
+For educational purposes only. This is not financial advice. Trading involves risk of loss.
+
+#OrderFlow #Trading #GoldTrading #DayTrading #OrderBook
