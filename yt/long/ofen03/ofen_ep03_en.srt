@@ -1,0 +1,768 @@
+1
+00:00:04,200 --> 00:00:08,000
+Open a gold chart on almost any retail platform.
+
+2
+00:00:08,000 --> 00:00:10,800
+At the bottom you see volume bars.
+
+3
+00:00:10,800 --> 00:00:14,325
+One of them is huge, and you think: a
+
+4
+00:00:14,325 --> 00:00:17,900
+lot of gold traded here, big players were active.
+
+5
+00:00:17,900 --> 00:00:21,000
+But that bar doesn't tell you how much gold traded.
+
+6
+00:00:21,000 --> 00:00:23,900
+It tells you how many times the price changed.
+
+7
+00:00:23,900 --> 00:00:27,540
+That's a completely different thing, and if you build order flow
+
+8
+00:00:27,540 --> 00:00:30,900
+on top of it without knowing, you're building on sand.
+
+9
+00:00:30,900 --> 00:00:34,725
+Today we sort out the most important practical question
+
+10
+00:00:34,725 --> 00:00:38,550
+in this whole series: which volume can you trust?
+
+11
+00:00:42,000 --> 00:00:46,400
+Real volume is simple: how much was actually traded.
+
+12
+00:00:46,400 --> 00:00:49,025
+If a market stall sold 500 kilos
+
+13
+00:00:49,025 --> 00:00:51,700
+of tomatoes today, that's the day's volume.
+
+14
+00:00:51,700 --> 00:00:55,700
+In futures it's counted in contracts, in stocks in shares.
+
+15
+00:00:55,700 --> 00:00:58,825
+But to count volume for the whole market, you
+
+16
+00:00:58,825 --> 00:01:02,000
+need one place where every single trade is recorded.
+
+17
+00:01:02,000 --> 00:01:04,300
+That place is an exchange.
+
+18
+00:01:04,300 --> 00:01:07,862
+Stocks and futures trade on exchanges, and every trade is
+
+19
+00:01:07,862 --> 00:01:11,425
+written into one register: the time, the price, the number
+
+20
+00:01:11,425 --> 00:01:14,987
+of contracts, and even which side was aggressive, whether the
+
+21
+00:01:14,987 --> 00:01:18,600
+buyer lifted the ask or the seller hit the bid.
+
+22
+00:01:18,600 --> 00:01:21,600
+That last part is gold for order flow.
+
+23
+00:01:21,600 --> 00:01:24,785
+It's what lets us separate aggressive buying from aggressive selling, which
+
+24
+00:01:24,785 --> 00:01:27,971
+is the whole basis of footprint and delta in Episode 6.
+
+25
+00:01:29,671 --> 00:01:31,571
+Here's the problem.
+
+26
+00:01:31,571 --> 00:01:35,671
+Spot forex and spot gold don't trade on one exchange.
+
+27
+00:01:35,671 --> 00:01:38,896
+They trade across thousands of banks, brokers and
+
+28
+00:01:38,896 --> 00:01:42,171
+liquidity providers, all at once, in different places.
+
+29
+00:01:42,171 --> 00:01:44,771
+There's no single register.
+
+30
+00:01:44,771 --> 00:01:49,134
+So nobody, not your broker, not a bank, knows the true
+
+31
+00:01:49,134 --> 00:01:53,771
+total volume of spot gold or EURUSD in a given minute.
+
+32
+00:01:53,771 --> 00:01:57,371
+It simply isn't recorded in one place.
+
+33
+00:01:57,371 --> 00:02:00,871
+The same goes for the order book we studied in Episode 2.
+
+34
+00:02:00,871 --> 00:02:06,671
+Your broker's depth window shows only that broker's own orders, not the market's.
+
+35
+00:02:06,671 --> 00:02:09,671
+So what's that volume bar on your chart?
+
+36
+00:02:09,671 --> 00:02:11,671
+It's tick volume.
+
+37
+00:02:11,671 --> 00:02:14,371
+A tick is one change in price.
+
+38
+00:02:14,371 --> 00:02:18,867
+If price changed 1,840 times in five minutes,
+
+39
+00:02:18,867 --> 00:02:23,671
+the tick volume for that candle is 1,840.
+
+40
+00:02:23,671 --> 00:02:25,371
+Notice what's missing.
+
+41
+00:02:25,371 --> 00:02:32,071
+A tick could be someone trading 0.01 lots, or someone trading 100 lots.
+
+42
+00:02:32,071 --> 00:02:35,071
+Tick volume counts both as one.
+
+43
+00:02:35,071 --> 00:02:38,756
+And it's counted from your broker's own price feed, so another
+
+44
+00:02:38,756 --> 00:02:42,571
+broker can show a different number for the exact same candle.
+
+45
+00:02:42,571 --> 00:02:44,671
+Is tick volume useless, then?
+
+46
+00:02:44,671 --> 00:02:45,671
+No.
+
+47
+00:02:45,671 --> 00:02:49,856
+When more trading happens, price tends to change more often, so
+
+48
+00:02:49,856 --> 00:02:53,771
+tick volume usually rises and falls together with real volume.
+
+49
+00:02:53,771 --> 00:02:56,044
+Several studies over the years have found a
+
+50
+00:02:56,044 --> 00:02:58,371
+strong correlation between the two in liquid markets.
+
+51
+00:02:58,371 --> 00:03:01,396
+So tick volume is a decent activity meter: it tells
+
+52
+00:03:01,396 --> 00:03:04,471
+you when the market is busy and when it's quiet.
+
+53
+00:03:04,471 --> 00:03:08,871
+But it fails in three places, and all three matter for order flow.
+
+54
+00:03:08,871 --> 00:03:10,771
+One: no size.
+
+55
+00:03:10,771 --> 00:03:13,223
+You can't tell one big trader from a crowd of small ones.
+
+56
+00:03:14,323 --> 00:03:15,593
+Two: no side.
+
+57
+00:03:15,593 --> 00:03:19,454
+You can't tell whether the buyer or the seller was aggressive,
+
+58
+00:03:19,454 --> 00:03:23,314
+so any "delta" built from tick data is an estimate, usually
+
+59
+00:03:23,314 --> 00:03:26,523
+guessed from whether each tick went up or down.
+
+60
+00:03:26,523 --> 00:03:29,398
+Three: one broker's view.
+
+61
+00:03:29,398 --> 00:03:33,423
+It's not the market, it's a sample.
+
+62
+00:03:33,423 --> 00:03:38,103
+Here's the same half hour, real futures volume next to spot tick volume.
+
+63
+00:03:38,823 --> 00:03:42,948
+The broad shape matches: busy when it's busy, quiet when it's quiet.
+
+64
+00:03:42,948 --> 00:03:48,737
+But look here: a big tick-volume spike with no matching real-volume spike.
+
+65
+00:03:48,737 --> 00:03:52,592
+Lots of tiny price changes, very little actual size.
+
+66
+00:03:52,592 --> 00:03:58,523
+If you read that as "big players stepped in", you'd be wrong.
+
+67
+00:03:58,523 --> 00:04:00,837
+So where do you get real volume?
+
+68
+00:04:00,837 --> 00:04:01,609
+From futures.
+
+69
+00:04:01,609 --> 00:04:04,791
+Most major spot markets have a futures sibling that trades
+
+70
+00:04:04,791 --> 00:04:08,023
+on an exchange, in this case the CME Group exchanges.
+
+71
+00:04:08,023 --> 00:04:13,523
+Every trade there is recorded with its size, price, and aggressor side.
+
+72
+00:04:13,523 --> 00:04:16,883
+Gold's sibling is GC, COMEX gold futures.
+
+73
+00:04:16,883 --> 00:04:22,088
+Euro is 6E, the pound is 6B, the Australian dollar is 6A.
+
+74
+00:04:22,088 --> 00:04:24,280
+For the stock indices, ES for the
+
+75
+00:04:24,280 --> 00:04:26,523
+S&P 500 and NQ for the Nasdaq.
+
+76
+00:04:26,523 --> 00:04:31,423
+One trap: some currency futures are quoted the other way round.
+
+77
+00:04:31,423 --> 00:04:37,354
+6J is the yen priced in dollars, so it moves opposite to USDJPY.
+
+78
+00:04:37,354 --> 00:04:40,648
+When USDJPY goes up, 6J goes down.
+
+79
+00:04:40,648 --> 00:04:46,423
+The same is true for 6C against USDCAD and 6S against USDCHF.
+
+80
+00:04:46,423 --> 00:04:50,663
+If you forget this, every signal you read will be upside down.
+
+81
+00:04:51,723 --> 00:04:54,631
+Crypto is different again: each crypto exchange publishes its own real
+
+82
+00:04:54,631 --> 00:04:57,275
+volume, but no single exchange is the whole market either.
+
+83
+00:04:58,375 --> 00:05:02,375
+The futures price and the spot price aren't identical.
+
+84
+00:05:02,375 --> 00:05:06,628
+Futures usually trade a little above spot, because owning gold for future
+
+85
+00:05:06,628 --> 00:05:10,775
+delivery includes the cost of carrying it until then: mostly interest.
+
+86
+00:05:10,775 --> 00:05:12,975
+The gap is called the basis.
+
+87
+00:05:12,975 --> 00:05:15,705
+For gold, depending on how far away the contract's
+
+88
+00:05:15,705 --> 00:05:18,436
+expiry is and on interest rates, it can be
+
+89
+00:05:18,436 --> 00:05:21,475
+a few dollars or a few tens of dollars.
+
+90
+00:05:21,475 --> 00:05:25,975
+The good news: the two move together almost perfectly over a trading day.
+
+91
+00:05:25,975 --> 00:05:30,075
+When GC goes up five dollars, spot goes up about five dollars.
+
+92
+00:05:30,075 --> 00:05:32,575
+So the method is simple.
+
+93
+00:05:32,575 --> 00:05:35,175
+Read the order flow on the futures chart.
+
+94
+00:05:35,175 --> 00:05:40,175
+Then shift the level onto your spot chart using the basis.
+
+95
+00:05:40,175 --> 00:05:40,175
+Example.
+
+96
+00:05:40,175 --> 00:05:47,375
+Today GC is at 4018.0 and spot gold is at 4000.0.
+
+97
+00:05:47,375 --> 00:05:49,875
+The basis is 18.0.
+
+98
+00:05:49,875 --> 00:05:53,450
+On the futures chart you find a clear level
+
+99
+00:05:53,450 --> 00:05:57,075
+at 4026.0, a spot where aggressive buyers got absorbed.
+
+100
+00:05:57,075 --> 00:06:00,800
+On your spot chart, that level sits
+
+101
+00:06:00,800 --> 00:06:04,575
+at 4026 minus 18, which is 4008.0.
+
+102
+00:06:04,575 --> 00:06:06,175
+Two practical cautions.
+
+103
+00:06:06,175 --> 00:06:10,075
+First, check the basis every session, not once a month.
+
+104
+00:06:10,075 --> 00:06:13,975
+It drifts slowly as expiry gets closer and as rates change.
+
+105
+00:06:13,975 --> 00:06:17,950
+Second, around the contract roll, when traders move from one
+
+106
+00:06:17,950 --> 00:06:21,975
+expiry to the next, volume moves to the new contract.
+
+107
+00:06:21,975 --> 00:06:24,982
+Always use the active contract, the one with the most volume,
+
+108
+00:06:24,982 --> 00:06:27,716
+or your levels will be built on a dying contract.
+
+109
+00:06:28,816 --> 00:06:31,916
+Let's put it together on one morning.
+
+110
+00:06:31,916 --> 00:06:35,416
+The basis today is 18.0.
+
+111
+00:06:35,416 --> 00:06:41,316
+On the futures chart, GC drops to 4021.0 in the first hour.
+
+112
+00:06:41,316 --> 00:06:45,992
+Aggressive sellers hit it again and again, real volume is
+
+113
+00:06:45,992 --> 00:06:50,816
+heavy, but price stops at 4021.0 and won't go lower.
+
+114
+00:06:50,816 --> 00:06:53,216
+Big effort, no result.
+
+115
+00:06:53,216 --> 00:06:56,716
+That's a passive buyer defending the level.
+
+116
+00:06:56,716 --> 00:06:59,616
+Now look at the same minutes on spot.
+
+117
+00:06:59,616 --> 00:07:06,316
+Price dips to 4003.0, which is 4021 minus 18.
+
+118
+00:07:06,316 --> 00:07:08,941
+The tick volume bar is tall, but it can't
+
+119
+00:07:08,941 --> 00:07:11,616
+tell you who was hitting and who was absorbing.
+
+120
+00:07:11,616 --> 00:07:15,816
+On spot alone, you'd see a tall bar and guess.
+
+121
+00:07:15,816 --> 00:07:21,216
+Later, at 10:40, the spot chart prints a big tick-volume spike.
+
+122
+00:07:21,216 --> 00:07:25,616
+You check the futures chart: real volume at that moment is ordinary.
+
+123
+00:07:25,616 --> 00:07:28,916
+Lots of tiny price changes, no real size.
+
+124
+00:07:28,916 --> 00:07:31,416
+So you ignore it.
+
+125
+00:07:31,416 --> 00:07:33,916
+Same morning, two charts.
+
+126
+00:07:33,916 --> 00:07:37,416
+The futures chart told you where real money stood.
+
+127
+00:07:37,416 --> 00:07:40,716
+The spot chart is where you'd place the order.
+
+128
+00:07:40,716 --> 00:07:44,191
+Let's be precise about what you can and can't do with
+
+129
+00:07:44,191 --> 00:07:47,716
+tick data, because the rest of this series uses these tools.
+
+130
+00:07:47,716 --> 00:07:52,416
+Activity, meaning when the market is busy, is fine on tick volume.
+
+131
+00:07:52,416 --> 00:07:57,116
+Volume profile and VWAP built on tick volume are usable estimates.
+
+132
+00:07:57,116 --> 00:08:00,141
+Their shapes often look close to the futures
+
+133
+00:08:00,141 --> 00:08:03,216
+version, but treat the exact POC as approximate.
+
+134
+00:08:03,216 --> 00:08:08,216
+Footprint charts, delta and cumulative delta need to know who was aggressive.
+
+135
+00:08:08,216 --> 00:08:10,541
+Tick data can only guess that, so
+
+136
+00:08:10,541 --> 00:08:12,916
+on spot they are estimates at best.
+
+137
+00:08:12,916 --> 00:08:17,116
+Spotting single large trades or hidden orders needs real trade sizes.
+
+138
+00:08:17,116 --> 00:08:18,848
+On tick data that's simply not possible.
+
+139
+00:08:19,948 --> 00:08:24,586
+So the honest rule for this series: we learn every
+
+140
+00:08:24,586 --> 00:08:29,224
+tool on real futures data, and wherever you trade spot,
+
+141
+00:08:29,224 --> 00:08:33,448
+you use futures to read and spot to execute.
+
+142
+00:08:33,448 --> 00:08:35,748
+Where can you actually see this?
+
+143
+00:08:35,748 --> 00:08:38,848
+A few names, and this is not a promotion.
+
+144
+00:08:38,848 --> 00:08:43,848
+TradingView shows CME futures charts, with free data delayed.
+
+145
+00:08:43,848 --> 00:08:47,739
+For footprint and order flow, traders commonly use platforms
+
+146
+00:08:47,739 --> 00:08:51,248
+like ATAS, Sierra Chart, NinjaTrader, Quantower or Bookmap.
+
+147
+00:08:51,248 --> 00:08:55,548
+Real-time exchange data is usually a paid add-on.
+
+148
+00:08:56,248 --> 00:08:59,248
+For learning, delayed data is completely fine.
+
+149
+00:08:59,248 --> 00:09:00,448
+Practice round.
+
+150
+00:09:00,448 --> 00:09:01,448
+Three quick situations.
+
+151
+00:09:01,448 --> 00:09:06,448
+Pause the video, answer, then check.
+
+152
+00:09:06,448 --> 00:09:07,948
+Scenario one.
+
+153
+00:09:07,948 --> 00:09:10,791
+On your spot gold chart, one candle's
+
+154
+00:09:10,791 --> 00:09:13,634
+tick volume is three times the normal.
+
+155
+00:09:14,348 --> 00:09:18,071
+On the futures chart, real volume for the same five minutes is normal.
+
+156
+00:09:18,748 --> 00:09:20,068
+Did big players step in?
+
+157
+00:09:24,148 --> 00:09:24,148
+No.
+
+158
+00:09:24,148 --> 00:09:29,668
+Price changed many times, but very little size actually traded.
+
+159
+00:09:30,548 --> 00:09:32,976
+That's a busy tape, not big money.
+
+160
+00:09:33,948 --> 00:09:33,948
+Scenario two.
+
+161
+00:09:33,948 --> 00:09:40,948
+GC is at 4022.0 and spot gold is at 4004.0.
+
+162
+00:09:42,048 --> 00:09:46,648
+On the futures chart you find a strong level at 4030.0.
+
+163
+00:09:46,648 --> 00:09:49,710
+Where is that level on your spot chart?
+
+164
+00:09:53,348 --> 00:09:53,348
+4012.0.
+
+165
+00:09:53,348 --> 00:10:02,448
+The basis is 18.0, so 4030 minus 18 is 4012.
+
+166
+00:10:02,448 --> 00:10:03,348
+Scenario three.
+
+167
+00:10:03,348 --> 00:10:05,848
+You trade USDJPY.
+
+168
+00:10:05,848 --> 00:10:09,248
+On the 6J futures chart you see heavy aggressive buying.
+
+169
+00:10:09,248 --> 00:10:13,198
+Is that bullish or bearish for USDJPY?
+
+170
+00:10:16,448 --> 00:10:17,448
+Bearish.
+
+171
+00:10:17,448 --> 00:10:22,648
+6J is the yen priced in dollars, so it moves opposite to USDJPY.
+
+172
+00:10:22,648 --> 00:10:26,048
+Buying in 6J means the yen is getting stronger.
+
+173
+00:10:26,048 --> 00:10:28,354
+If you got all three, you already know more about
+
+174
+00:10:28,354 --> 00:10:30,430
+volume than most people trading with it every day.
+
+175
+00:10:31,530 --> 00:10:33,073
+Let's recap.
+
+176
+00:10:33,830 --> 00:10:36,755
+Real volume is how much traded, and it
+
+177
+00:10:36,755 --> 00:10:39,730
+needs one central register, which only exchanges have.
+
+178
+00:10:39,730 --> 00:10:45,170
+Spot gold and forex have no central exchange, so your chart shows
+
+179
+00:10:45,170 --> 00:10:50,530
+tick volume: how many times price changed, from your broker's feed.
+
+180
+00:10:50,530 --> 00:10:55,079
+Tick volume is a fair activity meter, but it has no
+
+181
+00:10:55,079 --> 00:10:59,530
+size, no aggressor side, and it's only one broker's view.
+
+182
+00:10:59,530 --> 00:11:01,438
+Real volume lives in futures:
+
+183
+00:11:01,438 --> 00:11:04,575
+GC for gold, 6E, 6B and the
+
+184
+00:11:04,575 --> 00:11:07,930
+rest, watching out for the inverted ones.
+
+185
+00:11:07,930 --> 00:11:10,330
+Futures and spot differ by the basis.
+
+186
+00:11:10,330 --> 00:11:14,730
+Read on futures, shift by the basis, trade on spot.
+
+187
+00:11:14,730 --> 00:11:18,230
+Next episode: volume profile and market profile.
+
+188
+00:11:18,230 --> 00:11:21,350
+Where the market did its business, what the point of
+
+189
+00:11:21,350 --> 00:11:24,471
+control and value area really are, and how the shape
+
+190
+00:11:24,471 --> 00:11:27,330
+of a day tells you who was in charge.
+
+191
+00:11:27,330 --> 00:11:29,630
+Subscribe and save the playlist if this was useful.
+
+192
+00:11:29,630 --> 00:11:31,431
+Education only, not financial advice.
+

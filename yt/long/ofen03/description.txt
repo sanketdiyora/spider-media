@@ -1,0 +1,37 @@
+That tall volume bar on your gold chart doesn't tell you how much gold traded. It tells you how many times the price changed. Build order flow on it without knowing, and you're building on sand. Today: which volume you can actually trust.
+
+Episode 3 of "Order Flow, Properly", a complete English course on reading order flow, explained with gold futures examples near 4000.
+
+In this episode:
+• What real volume is, and why it needs one central register (an exchange)
+• Why spot gold and forex have no true total volume and no central order book
+• Tick volume: a fair activity meter, but no size, no side, one broker's view
+• Futures siblings for real volume: GC, 6E, 6B, 6A, ES, NQ, and the inverted ones (6J, 6C, 6S)
+• Basis: how to map a futures level onto your spot chart
+• Worked example: one morning, futures chart vs spot chart
+• What profile, VWAP, footprint and delta can and can't do on tick data
+• Practice round: pause and answer 3 scenarios
+
+Chapters:
+0:00 The tall volume bar
+0:38 What real volume is
+1:29 Why spot gold and forex don't have it
+2:06 Tick volume: what it is, and what it isn't
+3:58 Where real volume lives: futures siblings
+4:58 Basis: futures vs spot price
+6:28 Worked example: one morning, two charts
+7:40 What each tool can do on tick data
+8:33 Where to see the data
+8:59 Practice round
+10:31 Recap
+
+Previous: Episode 2, Bid, Ask, Slippage & the Order Book: https://youtu.be/pcqXqv5bV0M
+Next: Episode 4, Volume Profile & Market Profile.
+
+Instagram: https://www.instagram.com/spider.trades/
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+
+Platforms named are examples only, not a recommendation. Charts are illustrative, not live market data.
+For educational purposes only. This is not financial advice. Trading involves risk of loss.
+
+#OrderFlow #Trading #GoldTrading #Futures #VolumeAnalysis
