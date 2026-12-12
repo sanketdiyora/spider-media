@@ -1,0 +1,34 @@
+   0.0 So, the honest rule for this series, we learn every tool on real futures data, and wherever
+   7.4 you trade spot, you use futures to read and spot to execute.
+  13.5 Where can you actually see this?
+  15.8 A few names, and this is not a promotion.
+  18.9 Trading View shows CME futures charts with free data delayed.
+  23.9 For footprint and order flow, traders commonly use platforms like ATAS, Sierra Chart, Ninja
+  29.8 Trader, Quantower, or Bookmap.
+  32.8 Real-time exchange data is usually a paid add-on.
+  36.3 For learning, delayed data is completely fine.
+  40.5 Practice Round
+  41.5 3 Quick Situations
+  43.5 Pause the video, answer, then check.
+  48.0 Scenario 1
+  49.4 On your spot gold chart, one candle's tick volume is 3 times the normal.
+  54.4 On the futures chart, real volume for the same 5 minutes is normal.
+  58.8 Did big players step in?
+  61.0 No.
+  63.0 Price changed many times, but very little size actually traded.
+  67.4 That's a busy tape, not big money.
+  70.8 Scenario 2
+  72.3 GC is at 4022.0, and spot gold is at 4004.0.
+  78.9 On the futures chart, you find a strong level at 4030.
+  83.5 Where is that level on your spot chart?
+  87.0 4012.0
+  88.9 The basis is 18.0, so 4030-18 is 4012.
+  96.1 Scenario 3
+  97.0 You trade USDJPY
+  99.5 On the 6J futures chart, you see heavy aggressive buying.
+ 102.9 Is that bullish or bearish for USDJPY?
+ 106.9 Bearish.
+ 107.9 6J is the yen priced in dollars, so it moves opposite to USDJPY.
+ 113.1 Buying in 6J means the yen is getting stronger.
+ 116.5 If you got all three, you already know more about volume than most people trading with it
+ 120.3 every day.

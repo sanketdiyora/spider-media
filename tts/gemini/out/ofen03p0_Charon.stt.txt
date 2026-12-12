@@ -1,0 +1,33 @@
+   0.0 Open a gold chart on almost any retail platform.
+   3.8 At the bottom, you see volume bars.
+   6.6 One of them is huge.
+   8.4 And you think, a lot of gold traded here.
+  11.4 Big players were active.
+  13.7 But that bar doesn't tell you how much gold traded.
+  16.8 It tells you how many times the price changed.
+  19.7 That's a completely different thing.
+  21.0 And if you build order flow on top of it
+  23.6 without knowing, you're building on sand.
+  26.7 Today, we sort out the most important practical question
+  29.8 in this whole series.
+  31.4 Which volume can you trust?
+  34.4 Real volume is simple.
+  36.4 How much was actually traded?
+  38.8 If a market stall sold 500 kilos of tomatoes today,
+  42.4 that's the day's volume.
+  44.1 In futures, it's counted in contracts
+  46.1 and stocks and shares.
+  48.1 But to count volume for the whole market,
+  50.4 you need one place where every single trade is recorded.
+  54.4 That place is an exchange.
+  56.7 Stocks and futures trade on exchanges.
+  59.1 And every trade is written into one register.
+  61.9 The time, the price, the number of contracts
+  65.2 and even which side was aggressive,
+  67.3 whether the buyer lifted the ask
+  69.2 or the seller hit the bid.
+  71.0 That last part is gold for order flow.
+  74.0 It's what lets us separate aggressive buying
+  76.0 from aggressive selling,
+  77.4 which is the whole basis of footprint
+  79.2 and delta in episode six.

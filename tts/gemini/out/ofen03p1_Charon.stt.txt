@@ -1,0 +1,29 @@
+   0.6 Here's the problem.
+   2.5 Spot forex and spot gold don't trade on one exchange.
+   6.6 They trade across thousands of banks, brokers, and liquidity providers all at once in different
+  12.1 places.
+  13.1 There's no single register.
+  15.7 So nobody, not a broker, not a bank, knows the true total volume of spot gold or Euro-USD
+  23.3 in a given minute.
+  24.7 It simply isn't recorded in one place.
+  28.3 The same goes for the order book we studied in episode 2.
+  31.8 Your broker's depth window shows only that broker's own orders, not the markets.
+  37.6 So what's that volume bar on your chart?
+  40.6 It's tick volume.
+  42.6 A tick is one change in price.
+  45.3 If price changed 1,840 times in five minutes, the tick volume for that candle is 1,840.
+  54.6 Notice what's missing.
+  56.3 A tick could be someone trading 0.01 lots, or someone trading 100 lots.
+  63.0 Tick volume counts both as one.
+  66.0 And it's counted from your broker's own price feed.
+  68.7 So another broker can show a different number for the exact same candle.
+  73.5 Is tick volume useless then?
+  75.6 No.
+  76.6 When more trading happens, price tends to change more often.
+  79.8 So tick volume usually rises and falls together with real volume.
+  84.7 Most studies over the years have found a strong correlation between the two in liquid markets.
+  89.3 So tick volume is a decent activity meter.
+  92.2 It tells you when the market is busy and when it's quiet.
+  95.4 But it fails in three places, and all three matter for order flow.
+  99.8 One, no size.
+ 101.7 You can't tell one big trader from a crowd of small ones.

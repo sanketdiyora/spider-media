@@ -1,0 +1,18 @@
+   0.0 2. No side. You can't tell whether the buyer or the seller was aggressive, so any delta
+   7.2 built from tick data is an estimate, usually guessed from whether each tick went up or
+  12.2 down. 3. One broker's view. It's not the market, it's a sample.
+  19.1 Here's the same half hour. Real futures volume next to spot tick volume. The broad
+  24.5 shape matches. Busy when it's busy, quiet when it's quiet. But look here, a big tick
+  31.1 volume spike with no matching real volume spike. Lots of tiny price changes, very
+  36.9 little actual size. If you read that as big player stepped in, you'd be wrong. So
+  44.2 where do you get real volume? From futures. Most major spot markets have a
+  49.6 futures sibling that trades on an exchange. In this case, the CME Group
+  53.7 exchanges. Every trade there is recorded with its size, price, and aggressor side.
+  59.2 Gold sibling is GC, Comex Gold Futures. Euro is 6E, the pound is 6B, the
+  66.4 Australian dollar is 6A, for the stock indices ES for the S&P 500, and NQ for
+  72.2 the NASDAQ. One trap. Some currency futures are quoted the other way round.
+  77.1 6J is the yen priced in dollars, so it moves opposite to USDJPY. When USDJPY goes
+  84.4 up, 6J goes down. The same is true for 6C against USDCAD and 6S against USDCHF.
+  92.1 If you forget this, every signal you read will be upside down. Crypto is different
+  97.4 again. Each crypto exchange publishes its own real volume, but no single exchange
+ 102.0 is the whole market either.

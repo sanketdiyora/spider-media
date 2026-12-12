@@ -1,0 +1,16 @@
+   0.0 But let's recap.
+   2.3 Real volume is how much traded, and it needs one central register, which only exchanges
+   8.2 have.
+   9.2 Spot, Gold, and Forex have no central exchange, so your chart shows tick volume, how many
+  15.4 times price changed from your broker's feed.
+  19.0 Tick volume is a fair activity meter, but it has no size, no aggressor side, and
+  25.3 it's only one broker's view.
+  28.0 Real volume lives in futures, GC for gold, 6E, 6B, and the rest, watching
+  34.0 out for the inverted ones.
+  36.4 Futures and spot differ by the basis.
+  38.8 Read on futures, shift by the basis, trade on spot.
+  43.2 Next episode, volume profile and market profile.
+  46.7 Where the market did its business, what the point of control and value area
+  50.4 really are, and how the shape of a day tells you who was in charge.
+  55.8 Deep and save the playlist if this was useful.
+  58.1 Education only, not financial advice.

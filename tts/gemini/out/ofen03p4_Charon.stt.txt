@@ -1,0 +1,30 @@
+   0.0 Let's put it together on one morning.
+   3.1 The basis today is 18.0.
+   6.6 On the futures chart, GC drops to 4021.0 in the first hour.
+  12.5 Aggressive sellers hit it again and again.
+  15.4 Real volume is heavy, but price stops at 4021.0
+  20.3 and won't go lower.
+  22.0 Big effort, no result.
+  24.4 That's a passive buyer defending the level.
+  27.9 Now look at the same minutes on spot.
+  30.8 Price dips to 4003.0, which is 4021-18.
+  37.5 The tick volume bar is tall, but it can't tell you who was hitting and who was absorbing.
+  42.8 On spot alone, you'd see a tall bar and guess.
+  47.0 Later, at 1040, the spot chart prints a big tick volume spike.
+  52.4 You check the futures chart?
+  54.1 Real volume at that moment is ordinary.
+  56.8 Lots of tiny price changes, no real size.
+  60.1 So you ignore it.
+  62.6 Same morning, two charts.
+  65.1 The futures chart told you where real money stood.
+  68.6 The spot chart is where you'd place the order.
+  71.9 Let's be precise about what you can and can't do with tick data,
+  75.7 because the rest of this series uses these tools.
+  78.9 Activity, meaning when the market is busy, is fine on tick volume.
+  83.6 Volume profile and VWAP built on tick volume are usable estimates.
+  88.3 Their shapes often look close to the futures version,
+  90.8 but treat the exact POC as approximate.
+  94.4 Footprint charts, delta and cumulative delta need to know who was aggressive.
+  99.4 Tick data can only guess that, so on spot, they are estimates of best.
+ 104.1 Spotting single large trades or hidden orders needs real trade sizes.
+ 108.3 On tick data, that's simply not possible.
