@@ -1,0 +1,29 @@
+[
+{
+"name": "ch_d19p1",
+"voices": [
+"Fenrir"
+],
+"style": "Narrate in natural Hindi (Hinglish written in Roman letters; English words like bot, followers, challenge, profit, balance, account, score, trades, target, match, percent, Telegram, link, bio, follow, video stay English) like an energetic Indian sports commentator calling a close match, mixed with a friendly trading creator. Expressive, never robotic. Follow the DIRECTOR'S NOTES per line. Short pauses at '...' and '—'. Brisk, about 3 words per second. Say all numbers in Hindi words the natural Indian way, e.g. 50000 = 'pachaas hazaar', 23321 = in Hindi words, 73321 = in Hindi words. 'Day 19' = 'Day' then the number in English. GoldMint TITAN = 'Gold Mint Titan'. This is ONE PART of a longer reel: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, events, greetings or sign-offs. Do not repeat any line. Numbers are already written in words: read them exactly as written. 'ek hazaar chhe sau do' is one thousand six hundred and two, NOT sixteen thousand.",
+"mode": "notes",
+"force": true,
+"lines": [
+[
+"impressed",
+"Day 17 pe ye sirf bees hazaar iksath tha. do din mein teen hazaar do sau saath aur."
+],
+[
+"suspense, twist",
+"Lekin match abhi khatam nahi hua. Gold ke kuch trades abhi khule hain... aur wo ek hazaar chhe sau do cent minus mein chal rahe hain."
+],
+[
+"calm, wise rule",
+"Isliye hum sirf balance ginte hain. Jo band hua, wahi score. Yahi hai Scoreboard Rule: chalta hua profit, score nahi hota."
+],
+[
+"playful, teasing",
+"Aur followers? 121. Bot 47 percent raasta tay kar chuka... followers abhi ek percent bhi nahi."
+]
+]
+}
+]
