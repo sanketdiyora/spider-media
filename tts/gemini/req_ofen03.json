@@ -1,0 +1,271 @@
+[
+ {
+  "name": "ofen03p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Open a gold chart on almost any retail platform. At the bottom you see volume bars. One of them is huge, and you think: a lot of gold traded here, big players were active."
+   ],
+   [
+    "calm, clear teacher",
+    "But that bar doesn't tell you how much gold traded. It tells you how many times the price changed. That's a completely different thing, and if you build order flow on top of it without knowing, you're building on sand."
+   ],
+   [
+    "calm, clear teacher",
+    "Today we sort out the most important practical question in this whole series: which volume can you trust?"
+   ],
+   [
+    "calm, clear teacher",
+    "Real volume is simple: how much was actually traded. If a market stall sold 500 kilos of tomatoes today, that's the day's volume. In futures it's counted in contracts, in stocks in shares."
+   ],
+   [
+    "calm, clear teacher",
+    "But to count volume for the whole market, you need one place where every single trade is recorded. That place is an exchange. Stocks and futures trade on exchanges, and every trade is written into one register: the time, the price, the number of contracts, and even which side was aggressive, whether the buyer lifted the ask or the seller hit the bid."
+   ],
+   [
+    "calm, clear teacher",
+    "That last part is gold for order flow. It's what lets us separate aggressive buying from aggressive selling, which is the whole basis of footprint and delta in Episode 6."
+   ]
+  ]
+ },
+ {
+  "name": "ofen03p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Here's the problem. Spot forex and spot gold don't trade on one exchange. They trade across thousands of banks, brokers and liquidity providers, all at once, in different places. There's no single register."
+   ],
+   [
+    "calm, clear teacher",
+    "So nobody, not your broker, not a bank, knows the true total volume of spot gold or EURUSD in a given minute. It simply isn't recorded in one place."
+   ],
+   [
+    "calm, clear teacher",
+    "The same goes for the order book we studied in Episode 2. Your broker's depth window shows only that broker's own orders, not the market's."
+   ],
+   [
+    "calm, clear teacher",
+    "So what's that volume bar on your chart? It's tick volume. A tick is one change in price. If price changed 1,840 times in five minutes, the tick volume for that candle is 1,840."
+   ],
+   [
+    "calm, clear teacher",
+    "Notice what's missing. A tick could be someone trading 0.01 lots, or someone trading 100 lots. Tick volume counts both as one. And it's counted from your broker's own price feed, so another broker can show a different number for the exact same candle."
+   ],
+   [
+    "calm, clear teacher",
+    "Is tick volume useless, then? No. When more trading happens, price tends to change more often, so tick volume usually rises and falls together with real volume. Several studies over the years have found a strong correlation between the two in liquid markets. So tick volume is a decent activity meter: it tells you when the market is busy and when it's quiet."
+   ],
+   [
+    "calm, clear teacher",
+    "But it fails in three places, and all three matter for order flow. One: no size. You can't tell one big trader from a crowd of small ones."
+   ]
+  ]
+ },
+ {
+  "name": "ofen03p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Two: no side. You can't tell whether the buyer or the seller was aggressive, so any \"delta\" built from tick data is an estimate, usually guessed from whether each tick went up or down."
+   ],
+   [
+    "calm, clear teacher",
+    "Three: one broker's view. It's not the market, it's a sample."
+   ],
+   [
+    "calm, clear teacher",
+    "Here's the same half hour, real futures volume next to spot tick volume. The broad shape matches: busy when it's busy, quiet when it's quiet. But look here: a big tick-volume spike with no matching real-volume spike. Lots of tiny price changes, very little actual size. If you read that as \"big players stepped in\", you'd be wrong."
+   ],
+   [
+    "calm, clear teacher",
+    "So where do you get real volume? From futures. Most major spot markets have a futures sibling that trades on an exchange, in this case the CME Group exchanges. Every trade there is recorded with its size, price, and aggressor side."
+   ],
+   [
+    "calm, clear teacher",
+    "Gold's sibling is GC, COMEX gold futures. Euro is 6E, the pound is 6B, the Australian dollar is 6A. For the stock indices, ES for the S&P 500 and NQ for the Nasdaq."
+   ],
+   [
+    "calm, clear teacher",
+    "One trap: some currency futures are quoted the other way round. 6J is the yen priced in dollars, so it moves opposite to USDJPY. When USDJPY goes up, 6J goes down. The same is true for 6C against USDCAD and 6S against USDCHF. If you forget this, every signal you read will be upside down."
+   ],
+   [
+    "calm, clear teacher",
+    "Crypto is different again: each crypto exchange publishes its own real volume, but no single exchange is the whole market either."
+   ]
+  ]
+ },
+ {
+  "name": "ofen03p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The futures price and the spot price aren't identical. Futures usually trade a little above spot, because owning gold for future delivery includes the cost of carrying it until then: mostly interest. The gap is called the basis. For gold, depending on how far away the contract's expiry is and on interest rates, it can be a few dollars or a few tens of dollars."
+   ],
+   [
+    "calm, clear teacher",
+    "The good news: the two move together almost perfectly over a trading day. When GC goes up five dollars, spot goes up about five dollars. So the method is simple."
+   ],
+   [
+    "calm, clear teacher",
+    "Read the order flow on the futures chart. Then shift the level onto your spot chart using the basis."
+   ],
+   [
+    "calm, clear teacher",
+    "Example. Today GC is at 4018.0 and spot gold is at 4000.0. The basis is 18.0. On the futures chart you find a clear level at 4026.0, a spot where aggressive buyers got absorbed. On your spot chart, that level sits at 4026 minus 18, which is 4008.0."
+   ],
+   [
+    "calm, clear teacher",
+    "Two practical cautions."
+   ],
+   [
+    "calm, clear teacher",
+    "First, check the basis every session, not once a month. It drifts slowly as expiry gets closer and as rates change."
+   ],
+   [
+    "calm, clear teacher",
+    "Second, around the contract roll, when traders move from one expiry to the next, volume moves to the new contract. Always use the active contract, the one with the most volume, or your levels will be built on a dying contract."
+   ]
+  ]
+ },
+ {
+  "name": "ofen03p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Let's put it together on one morning. The basis today is 18.0. On the futures chart, GC drops to 4021.0 in the first hour. Aggressive sellers hit it again and again, real volume is heavy, but price stops at 4021.0 and won't go lower. Big effort, no result. That's a passive buyer defending the level."
+   ],
+   [
+    "calm, clear teacher",
+    "Now look at the same minutes on spot. Price dips to 4003.0, which is 4021 minus 18. The tick volume bar is tall, but it can't tell you who was hitting and who was absorbing. On spot alone, you'd see a tall bar and guess."
+   ],
+   [
+    "calm, clear teacher",
+    "Later, at 10:40, the spot chart prints a big tick-volume spike. You check the futures chart: real volume at that moment is ordinary. Lots of tiny price changes, no real size. So you ignore it."
+   ],
+   [
+    "calm, clear teacher",
+    "Same morning, two charts. The futures chart told you where real money stood. The spot chart is where you'd place the order."
+   ],
+   [
+    "calm, clear teacher",
+    "Let's be precise about what you can and can't do with tick data, because the rest of this series uses these tools. Activity, meaning when the market is busy, is fine on tick volume."
+   ],
+   [
+    "calm, clear teacher",
+    "Volume profile and VWAP built on tick volume are usable estimates. Their shapes often look close to the futures version, but treat the exact POC as approximate."
+   ],
+   [
+    "calm, clear teacher",
+    "Footprint charts, delta and cumulative delta need to know who was aggressive. Tick data can only guess that, so on spot they are estimates at best. Spotting single large trades or hidden orders needs real trade sizes. On tick data that's simply not possible."
+   ]
+  ]
+ },
+ {
+  "name": "ofen03p5",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "So the honest rule for this series: we learn every tool on real futures data, and wherever you trade spot, you use futures to read and spot to execute."
+   ],
+   [
+    "calm, clear teacher",
+    "Where can you actually see this? A few names, and this is not a promotion. TradingView shows CME futures charts, with free data delayed. For footprint and order flow, traders commonly use platforms like ATAS, Sierra Chart, NinjaTrader, Quantower or Bookmap. Real-time exchange data is usually a paid add-on. For learning, delayed data is completely fine."
+   ],
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario one. On your spot gold chart, one candle's tick volume is three times the normal. On the futures chart, real volume for the same five minutes is normal. Did big players step in?"
+   ],
+   [
+    "calm, clear teacher",
+    "No. Price changed many times, but very little size actually traded. That's a busy tape, not big money. Scenario two. GC is at 4022.0 and spot gold is at 4004.0. On the futures chart you find a strong level at 4030.0. Where is that level on your spot chart?"
+   ],
+   [
+    "calm, clear teacher",
+    "4012.0. The basis is 18.0, so 4030 minus 18 is 4012. Scenario three. You trade USDJPY. On the 6J futures chart you see heavy aggressive buying. Is that bullish or bearish for USDJPY?"
+   ],
+   [
+    "calm, clear teacher",
+    "Bearish. 6J is the yen priced in dollars, so it moves opposite to USDJPY. Buying in 6J means the yen is getting stronger. If you got all three, you already know more about volume than most people trading with it every day."
+   ]
+  ]
+ },
+ {
+  "name": "ofen03p6",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Let's recap. Real volume is how much traded, and it needs one central register, which only exchanges have."
+   ],
+   [
+    "calm, clear teacher",
+    "Spot gold and forex have no central exchange, so your chart shows tick volume: how many times price changed, from your broker's feed."
+   ],
+   [
+    "calm, clear teacher",
+    "Tick volume is a fair activity meter, but it has no size, no aggressor side, and it's only one broker's view."
+   ],
+   [
+    "calm, clear teacher",
+    "Real volume lives in futures: GC for gold, 6E, 6B and the rest, watching out for the inverted ones."
+   ],
+   [
+    "calm, clear teacher",
+    "Futures and spot differ by the basis. Read on futures, shift by the basis, trade on spot."
+   ],
+   [
+    "calm, clear teacher",
+    "Next episode: volume profile and market profile. Where the market did its business, what the point of control and value area really are, and how the shape of a day tells you who was in charge."
+   ],
+   [
+    "calm, clear teacher",
+    "Subscribe and save the playlist if this was useful. Education only, not financial advice."
+   ]
+  ]
+ }
+]
