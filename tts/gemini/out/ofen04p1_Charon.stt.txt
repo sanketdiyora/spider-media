@@ -1,0 +1,51 @@
+   0.0 Let's actually build it
+   1.5 because most people only ever see it drawn for them.
+   4.8 Total volume this session, 9,970 contracts.
+   9.5 70% of that is about 6,980.
+  13.4 Start at the POC, 1,950.
+  17.2 Now, compare the next level above, 4,004 with 1,310.
+  22.8 Against the next level below, 4,000 with 1,620.
+  27.7 Add the bigger one, 4,000.
+  30.0 We're at 3,570.
+  32.8 Compare again, above is still 4,004 with 1,310.
+  37.7 Below is now 3,998 with 1,380.
+  42.1 Add 3,998.
+  43.8 We're at 4,950.
+  46.7 Next, above 4,004 with 1,310.
+  50.9 Below 3,996 with 910.
+  54.1 Add 4,004.
+  55.9 6,260.
+  58.0 Next, above 4,006 with 820.
+  61.4 Below 3,996 with 910.
+  64.4 Add 3,996.
+  66.1 7,170.
+  68.1 That's over 6,980, so we stop.
+  71.5 The value area runs from 3,996 to 4,004.
+  76.3 VAL, 3996.
+  78.9 VAH, 4,004.
+  81.5 POC, 4,002.
+  84.3 Some platforms add two price levels at a time
+  86.9 instead of one.
+  87.9 So their numbers can be slightly different.
+  89.8 That's normal.
+  90.9 What matters is the idea.
+  92.9 Value is the zone where most of the agreement happened.
+  96.2 Inside value, the market considered price is fair.
+  99.4 Above value, expensive.
+ 101.7 Below value, cheap.
+ 103.6 That's exactly the language of the auction
+ 105.7 from episode one, now with numbers.
+ 108.3 Look at any profile over a few days
+ 110.5 and you'll see bulges and thin spots.
+ 112.9 A bulge is a high volume node, an HVN.
+ 116.1 Lots of business happened there.
+ 117.8 The market accepted those prices.
+ 119.9 A thin spot is a low volume node, an LVN.
+ 123.2 Price barely stopped there.
+ 124.6 Those prices were rejected.
+ 126.3 And they behave very differently when price comes back.
+ 129.5 In an HVN, price tends to slow down and chop
+ 132.6 because both buyers and sellers
+ 134.1 are comfortable trading there.
+ 135.9 Through an LVN, price tends to move fast
+ 138.6 because there's little business to stop at.

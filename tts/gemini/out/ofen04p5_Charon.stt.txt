@@ -1,0 +1,17 @@
+   0.0 Practice round. Three quick situations. Pause the video, answer, then check.
+   7.0 Scenario 1. Yesterday's profile has a thin low volume node between 4,012 and 4,015. Today price rallies up into 4,012.
+  17.0 What do you expect next? Slow chop or a fast move through it?
+  22.0 A fast move. A low volume node is an empty highway. There's little business there to slow price down.
+  29.0 Scenario 2. Today's profile is fat at the top and thin at the bottom, after a quick rally in the morning.
+  36.0 What shape is that and what does it tell you? A P shape.
+  40.0 Price rallied quickly, then built value up high. The question for tomorrow is whether that higher value holds.
+  47.0 Scenario 3. Two sessions. One low is a tail. Only the letter C from 3989 to 3991.
+  56.0 The other low is flat. Letters A, B, D and F all sitting at 3995. Which low looks stronger?
+  64.0 The tail. Price tried those prices once, found strong buyers and left fast.
+  70.0 A flat low with many letters is unfinished business.
+  73.0 If you got all three, you can already read a profile better than most people who have one on their chart.
+  79.0 Recap. Volume profile shows how much traded at each price. The longest bar is the POC.
+  85.0 About 70% of volume around it is the value area with VAH on top and VAL below.
+  92.0 High volume nodes are speed bumps. Low volume nodes are empty highways.
+  97.0 D, P, B and double distributions tell you whether the market was balanced, building value higher, lower or moving to a new value.
+ 106.0 Market profile counts time with letters. Single prints show fast one-way moves and tails at the extremes show strong rejection.

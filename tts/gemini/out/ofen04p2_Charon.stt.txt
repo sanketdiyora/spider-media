@@ -1,0 +1,25 @@
+   0.0 Think of an HVN as a speed bump and an LVN as an empty highway.
+   6.0 Here, price drops from $4,024 toward $4,002.
+  12.0 It slices through the thin area between $4,015 and $4,012 in a few minutes
+  18.0 and then grinds bar after bar as it enters the fat node around $4,002.
+  25.0 This is also why the level in the cold open worked.
+  28.0 When $4,002 wasn't a line anyone drew, it was yesterday's POC, the biggest node.
+  33.0 The market remembered where the business was.
+  36.0 The shape of a profile is a quick summary of the session.
+  40.0 A D shape, fat in the middle, thin at both ends.
+  43.0 The market was in balance.
+  45.0 Both sides were happy trading around the middle.
+  48.0 A P shape, a fat top with a thin tail below.
+  51.0 Price rallied quickly and then built value up high.
+  54.0 Often this comes from short covering or late buyers
+  57.0 and the important question tomorrow is whether that upper value holds.
+  61.0 A B shape, a fat bottom with a thin tail above.
+  65.0 Price dropped quickly and then built value down low.
+  68.0 Often long liquidation, buyers getting out.
+  71.0 A double distribution, two fat areas with a thin gap between them.
+  75.0 The market spent time at one level, moved quickly and built a second value area.
+  80.0 That thin gap in the middle is an LVN
+  83.0 that often acts as a fast lane if price comes back into it.
+  86.0 These shapes are summaries, not trade signals by themselves.
+  90.0 Their job is to tell you what kind of market you're in
+  92.0 before you look for a trade.

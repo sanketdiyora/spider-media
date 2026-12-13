@@ -1,0 +1,34 @@
+   0.0 There are three common ways to draw a profile.
+   3.6 A session profile, one profile per trading session or day.
+   7.9 This is the default, and the one we'll use most in this series.
+  11.6 A fixed range profile, you choose the start and end yourself,
+  15.3 like one swing or one consolidation.
+  18.2 A visible range profile, whatever is on your screen.
+  21.8 It's convenient, but it changes every time you scroll or zoom,
+  25.2 so be careful drawing levels from it.
+  27.9 Start with session profiles.
+  29.9 They match how the market's participants actually think about value,
+  33.3 today versus yesterday.
+  35.7 Volume profile counts contracts.
+  38.3 Market profile counts time.
+  40.7 It was developed for futures pits decades ago,
+  43.3 and is still one of the clearest ways to read a session.
+  46.5 Split the session into 30 minute periods
+  48.8 and give each one a letter.
+  50.9 A for the first, B for the second, and so on.
+  54.2 In each period, print that period's letter
+  56.5 at every price that traded.
+  58.8 Each printed letter is called a TPO, a time price opportunity.
+  63.6 Then push all the letters to the left.
+  65.9 A shape appears, and it reads just like the volume profile,
+  69.5 except it's measuring time.
+  71.9 The price with the most letters is the TPO point of control,
+  75.3 where the market spent the most time.
+  77.8 And the same 70% idea gives you a TPO value area.
+  83.1 Now two important details only market profile shows clearly.
+  87.2 Single prints.
+  88.5 A price with only one letter means price passed through it
+  91.8 in one 30 minute period and never came back.
+  94.9 Here, between 4013 and 4015, only the letter H.
+  99.3 Price raced through and didn't return.
+ 101.9 That's an area of fast one-sided business.

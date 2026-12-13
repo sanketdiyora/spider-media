@@ -1,0 +1,22 @@
+   0.0 Tails.
+   1.6 Single prints at the very top or very bottom of the session's profile.
+   5.5 Here, from $39.89 to $39.91, only C at the session low.
+  11.0 That's a tail.
+  12.4 It tells you the market tried those prices, found strong opposite interest, and
+  16.4 rejected them hard.
+  18.3 In episode one, we called this excess.
+  21.3 A clean tail at a low often means the low was a real low.
+  26.1 If a session's high or low has no tail, just flat.
+  29.4 Several letters at the same extreme, that's a different story.
+  32.8 We'll come back to that in episode nine,
+  34.4 because it's one of the most useful clues for what tomorrow might do.
+  38.7 Volume and time usually agree, but not always.
+  42.3 Here, the volume POC is 4002, and the TPO POC is 4,000.
+  47.8 Price spent the most time at 4,000, but the most contracts traded at 4,002.
+  53.7 When they differ, the volume version tells you where the big business was.
+  57.6 The time version tells you where the market was most comfortable.
+  60.8 Both are useful, and the level where both agree is stronger.
+  65.1 One honest reminder from episode three.
+  67.3 On spot gold or forex, volume profile is built on tick volume, so it's an estimate.
+  72.7 The shape is usually close, but the exact POC can move by a few ticks.
+  77.4 For key levels, check the futures profile and shift it by the basis.

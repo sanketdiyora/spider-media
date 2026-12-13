@@ -1,0 +1,18 @@
+   0.0 price drops to $4,002 and stops. A few hours later, it stops there again. And again. There's
+   8.9 no trend line there, no moving average, no round number. So why does price keep sticking
+  15.6 to that exact level? Because yesterday, more gold changed hands at $4,002 than at
+  23.6 any other price. And the normal volume bars under your chart can't show you that.
+  29.2 To see it, you have to turn volume on its side. Normal volume bars answer one
+  35.4 question. How much traded in this period of time? Volume profile answers a different,
+  41.6 much more useful question. How much traded at each price? Picture of vegetable
+  48.9 market. Through the day, tomatoes sold anywhere between 90 and 110. In the
+  54.6 evening, you count. At 100, 500 kilos. At 95 and 105, a bit less. At 90 and 110, almost
+  63.6 nothing. Write those amounts next to each price as bars and you have a volume
+  68.7 profile. On a chart, it builds the same way. Every trade adds its volume to the
+  75.0 bar at its price. Where price spent time and lots of business was done, the bar
+  80.2 grows long. Where price passed through quickly, the bar stays short. The single
+  85.7 longest bar is the point of control, or POC. It's the price where the most
+  90.5 business was done. The price both sides agreed on most. Here, the POC is $4,002
+  97.2 with 1,950 contracts. Around the POC is the value area. The range of prices
+ 104.7 where about 70% of the session's volume traded. Its top edge is the value
+ 109.3 area high, VAH. Its bottom edge is the value area low, VAL.
