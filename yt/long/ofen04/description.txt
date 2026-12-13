@@ -1,0 +1,36 @@
+Price drops to 4002 and stops. Then again. And again. No trendline, no moving average, no round number. So why that exact level? Because yesterday more gold traded at 4002 than at any other price, and normal volume bars can't show you that. Today: volume profile and Market Profile.
+
+Episode 4 of "Order Flow, Properly", a complete English course on reading order flow, explained with gold futures examples near 4000.
+
+In this episode:
+• Volume by time vs volume by price
+• POC, value area, VAH and VAL, built step by step (the 70% method)
+• High-volume nodes (speed bumps) and low-volume nodes (empty highways)
+• Profile shapes: D, P, b and double distribution
+• Session, fixed range and visible range profiles
+• Market Profile (TPO): letters, TPO POC, single prints and tails
+• Volume POC vs time POC, and the honest caveat for spot gold and forex
+• Practice round: pause and answer 3 scenarios
+
+Chapters:
+0:00 The level nobody drew
+0:37 Volume by time vs volume by price
+1:32 POC, value area, VAH and VAL: step by step
+3:51 High- and low-volume nodes
+4:59 Profile shapes: who was in charge
+5:57 Which profile to use
+6:33 Market Profile: counting time
+8:21 Volume and time together
+9:04 Practice round
+10:33 Recap
+
+Previous: Episode 3, Tick Volume vs Real Volume: https://youtu.be/ZdV8P_N_Ebw
+Next: Episode 5, VWAP & the Three Sessions.
+
+Instagram: https://www.instagram.com/spider.trades/
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+
+Charts are illustrative, not live market data.
+For educational purposes only. This is not financial advice. Trading involves risk of loss.
+
+#OrderFlow #VolumeProfile #MarketProfile #GoldTrading #DayTrading

@@ -1,0 +1,840 @@
+1
+00:00:04,200 --> 00:00:07,341
+Price drops to 4002 and stops.
+
+2
+00:00:07,341 --> 00:00:11,529
+A few hours later, it stops there again.
+
+3
+00:00:11,529 --> 00:00:13,100
+And again.
+
+4
+00:00:13,100 --> 00:00:14,356
+There's no trendline there.
+
+5
+00:00:14,356 --> 00:00:15,612
+No moving average.
+
+6
+00:00:15,612 --> 00:00:16,868
+No round number.
+
+7
+00:00:16,868 --> 00:00:21,514
+So why does price keep sticking to that exact level?
+
+8
+00:00:21,514 --> 00:00:27,800
+Because yesterday, more gold changed hands at 4002 than at any other price.
+
+9
+00:00:27,800 --> 00:00:33,400
+And the normal volume bars under your chart can't show you that.
+
+10
+00:00:33,400 --> 00:00:37,225
+To see it, you have to turn volume on its side.
+
+11
+00:00:40,617 --> 00:00:43,555
+Normal volume bars answer one question: how
+
+12
+00:00:43,555 --> 00:00:46,542
+much traded in this period of time.
+
+13
+00:00:46,542 --> 00:00:50,628
+Volume profile answers a different, much more useful
+
+14
+00:00:50,628 --> 00:00:54,253
+question: how much traded at each price.
+
+15
+00:00:54,253 --> 00:00:56,500
+Picture a vegetable market.
+
+16
+00:00:56,500 --> 00:01:00,884
+Through the day, tomatoes sold anywhere between 90 and 110.
+
+17
+00:01:00,884 --> 00:01:05,042
+In the evening you count: at 100, 500 kilos.
+
+18
+00:01:05,042 --> 00:01:08,357
+At 95 and 105, a bit less.
+
+19
+00:01:08,357 --> 00:01:11,200
+At 90 and 110, almost nothing.
+
+20
+00:01:11,200 --> 00:01:13,893
+Write those amounts next to each price as
+
+21
+00:01:13,893 --> 00:01:16,300
+bars, and you have a volume profile.
+
+22
+00:01:16,300 --> 00:01:19,450
+On a chart it builds the same way.
+
+23
+00:01:19,450 --> 00:01:22,600
+Every trade adds its volume to the bar at its price.
+
+24
+00:01:22,600 --> 00:01:25,175
+Where price spent time and lots of
+
+25
+00:01:25,175 --> 00:01:27,800
+business was done, the bar grows long.
+
+26
+00:01:27,800 --> 00:01:32,030
+Where price passed through quickly, the bar stays short.
+
+27
+00:01:32,030 --> 00:01:35,860
+The single longest bar is the point of control, or POC.
+
+28
+00:01:35,860 --> 00:01:38,965
+It's the price where the most business was
+
+29
+00:01:38,965 --> 00:01:42,120
+done, the price both sides agreed on most.
+
+30
+00:01:42,120 --> 00:01:44,800
+Here, the POC is 4002, with 1,950 contracts.
+
+31
+00:01:44,800 --> 00:01:49,839
+Around the POC is the value area: the range of
+
+32
+00:01:49,839 --> 00:01:54,928
+prices where about seventy percent of the session's volume traded.
+
+33
+00:01:54,928 --> 00:01:56,900
+Its top edge is the value area high, VAH.
+
+34
+00:01:56,900 --> 00:02:01,601
+Its bottom edge is the value area low, VAL.
+
+35
+00:02:02,701 --> 00:02:05,076
+Let's actually build it, because most people
+
+36
+00:02:05,076 --> 00:02:07,501
+only ever see it drawn for them.
+
+37
+00:02:07,501 --> 00:02:10,635
+Total volume this session:
+
+38
+00:02:10,635 --> 00:02:12,201
+9,970 contracts.
+
+39
+00:02:12,201 --> 00:02:16,101
+Seventy percent of that is about 6,980.
+
+40
+00:02:16,101 --> 00:02:19,901
+Start at the POC:
+
+41
+00:02:19,901 --> 00:02:19,901
+1,950.
+
+42
+00:02:19,901 --> 00:02:25,434
+Now compare the next level above, 4004 with 1,310,
+
+43
+00:02:25,434 --> 00:02:30,401
+against the next level below, 4000 with 1,620.
+
+44
+00:02:30,401 --> 00:02:32,701
+Add the bigger one:
+
+45
+00:02:32,701 --> 00:02:32,701
+4000.
+
+46
+00:02:32,701 --> 00:02:35,501
+We're at 3,570.
+
+47
+00:02:35,501 --> 00:02:40,576
+Compare again: above is still 4004 with
+
+48
+00:02:40,576 --> 00:02:45,651
+1,310, below is now 3998 with 1,380.
+
+49
+00:02:46,501 --> 00:02:46,501
+Add 3998.
+
+50
+00:02:46,501 --> 00:02:49,401
+We're at 4,950.
+
+51
+00:02:49,401 --> 00:02:56,801
+Next: above 4004 with 1,310, below 3996 with 910.
+
+52
+00:02:56,801 --> 00:03:00,701
+Add 4004.
+
+53
+00:03:00,701 --> 00:03:00,701
+6,260.
+
+54
+00:03:00,701 --> 00:03:07,101
+Next: above 4006 with 820, below 3996 with 910.
+
+55
+00:03:07,101 --> 00:03:10,801
+Add 3996.
+
+56
+00:03:10,801 --> 00:03:10,801
+7,170.
+
+57
+00:03:10,801 --> 00:03:14,201
+That's over 6,980, so we stop.
+
+58
+00:03:14,201 --> 00:03:20,301
+The value area runs from 3996 to 4004.
+
+59
+00:03:20,301 --> 00:03:27,001
+VAL 3996, VAH 4004, POC 4002.
+
+60
+00:03:27,001 --> 00:03:29,870
+Some platforms add two price levels at a time instead
+
+61
+00:03:29,870 --> 00:03:32,501
+of one, so their numbers can be slightly different.
+
+62
+00:03:32,501 --> 00:03:33,601
+That's normal.
+
+63
+00:03:33,601 --> 00:03:36,401
+What matters is the idea: value is the
+
+64
+00:03:36,401 --> 00:03:38,901
+zone where most of the agreement happened.
+
+65
+00:03:38,901 --> 00:03:42,101
+Inside value, the market considered prices fair.
+
+66
+00:03:42,101 --> 00:03:44,401
+Above value, expensive.
+
+67
+00:03:44,401 --> 00:03:46,301
+Below value, cheap.
+
+68
+00:03:46,301 --> 00:03:51,001
+That's exactly the language of the auction from Episode 1, now with numbers.
+
+69
+00:03:51,001 --> 00:03:53,428
+Look at any profile over a few days
+
+70
+00:03:53,428 --> 00:03:55,601
+and you'll see bulges and thin spots.
+
+71
+00:03:55,601 --> 00:03:58,801
+A bulge is a high-volume node, an HVN.
+
+72
+00:03:58,801 --> 00:04:02,601
+Lots of business happened there; the market accepted those prices.
+
+73
+00:04:02,601 --> 00:04:05,901
+A thin spot is a low-volume node, an LVN.
+
+74
+00:04:05,901 --> 00:04:09,001
+Price barely stopped there; those prices were rejected.
+
+75
+00:04:09,001 --> 00:04:12,201
+And they behave very differently when price comes back.
+
+76
+00:04:12,201 --> 00:04:15,543
+In an HVN, price tends to slow down and chop,
+
+77
+00:04:15,543 --> 00:04:18,601
+because both buyers and sellers are comfortable trading there.
+
+78
+00:04:18,601 --> 00:04:20,773
+Through an LVN, price tends to move fast,
+
+79
+00:04:20,773 --> 00:04:22,673
+because there's little business to stop it.
+
+80
+00:04:23,773 --> 00:04:26,946
+Think of an HVN as a speed bump
+
+81
+00:04:26,946 --> 00:04:29,773
+and an LVN as an empty highway.
+
+82
+00:04:29,773 --> 00:04:35,773
+Here, price drops from 4024 toward 4002.
+
+83
+00:04:35,773 --> 00:04:40,398
+It slices through the thin area between 4015 and 4012
+
+84
+00:04:40,398 --> 00:04:45,023
+in a few minutes, and then grinds, bar after bar,
+
+85
+00:04:45,023 --> 00:04:48,773
+as it enters the fat node around 4002.
+
+86
+00:04:48,773 --> 00:04:51,773
+This is also why the level in the cold open worked.
+
+87
+00:04:51,773 --> 00:04:53,916
+4002 wasn't a line anyone drew.
+
+88
+00:04:53,916 --> 00:04:56,773
+It was yesterday's POC, the biggest node.
+
+89
+00:04:56,773 --> 00:04:59,773
+The market remembered where the business was.
+
+90
+00:04:59,773 --> 00:05:03,773
+The shape of a profile is a quick summary of the session.
+
+91
+00:05:03,773 --> 00:05:06,773
+A D-shape: fat in the middle, thin at both ends.
+
+92
+00:05:06,773 --> 00:05:08,773
+The market was in balance.
+
+93
+00:05:08,773 --> 00:05:11,773
+Both sides were happy trading around the middle.
+
+94
+00:05:11,773 --> 00:05:14,773
+A P-shape: a fat top with a thin tail below.
+
+95
+00:05:14,773 --> 00:05:17,773
+Price rallied quickly and then built value up high.
+
+96
+00:05:17,773 --> 00:05:21,091
+Often this comes from short covering or late buyers, and
+
+97
+00:05:21,091 --> 00:05:24,773
+the important question tomorrow is whether that upper value holds.
+
+98
+00:05:24,773 --> 00:05:28,773
+A b-shape: a fat bottom with a thin tail above.
+
+99
+00:05:28,773 --> 00:05:31,773
+Price dropped quickly and then built value down low.
+
+100
+00:05:31,773 --> 00:05:34,773
+Often long liquidation: buyers getting out.
+
+101
+00:05:34,773 --> 00:05:38,773
+A double distribution: two fat areas with a thin gap between them.
+
+102
+00:05:38,773 --> 00:05:41,262
+The market spent time at one level, moved
+
+103
+00:05:41,262 --> 00:05:43,773
+quickly, and built a second value area.
+
+104
+00:05:43,773 --> 00:05:46,877
+That thin gap in the middle is an LVN, and it often
+
+105
+00:05:46,877 --> 00:05:49,773
+acts as a fast lane if price comes back into it.
+
+106
+00:05:49,773 --> 00:05:53,773
+These shapes are summaries, not trade signals by themselves.
+
+107
+00:05:53,773 --> 00:05:55,244
+Their job is to tell you what kind of
+
+108
+00:05:55,244 --> 00:05:56,715
+market you're in before you look for a trade.
+
+109
+00:05:57,815 --> 00:06:01,415
+There are three common ways to draw a profile.
+
+110
+00:06:01,415 --> 00:06:05,715
+A session profile: one profile per trading session or day.
+
+111
+00:06:05,715 --> 00:06:09,415
+This is the default and the one we'll use most in this series.
+
+112
+00:06:09,415 --> 00:06:12,882
+A fixed range profile: you choose the start and
+
+113
+00:06:12,882 --> 00:06:16,015
+end yourself, like one swing or one consolidation.
+
+114
+00:06:16,015 --> 00:06:19,615
+A visible range profile: whatever is on your screen.
+
+115
+00:06:19,615 --> 00:06:22,640
+Convenient, but it changes every time you scroll or
+
+116
+00:06:22,640 --> 00:06:25,715
+zoom, so be careful drawing levels from it.
+
+117
+00:06:25,715 --> 00:06:27,715
+Start with session profiles.
+
+118
+00:06:27,715 --> 00:06:32,715
+They match how the market's participants actually think about value: today versus yesterday.
+
+119
+00:06:33,515 --> 00:06:35,465
+Volume profile counts contracts.
+
+120
+00:06:36,115 --> 00:06:38,515
+Market Profile counts time.
+
+121
+00:06:38,515 --> 00:06:41,281
+It was developed for futures pits decades ago, and it's
+
+122
+00:06:41,281 --> 00:06:44,315
+still one of the clearest ways to read a session.
+
+123
+00:06:44,315 --> 00:06:48,715
+Split the session into thirty-minute periods and give each one a letter:
+
+124
+00:06:48,715 --> 00:06:52,015
+A for the first, B for the second, and so on.
+
+125
+00:06:52,015 --> 00:06:56,615
+In each period, print that period's letter at every price that traded.
+
+126
+00:06:56,615 --> 00:07:01,415
+Each printed letter is called a TPO, a time price opportunity.
+
+127
+00:07:01,415 --> 00:07:03,715
+Then push all the letters to the left.
+
+128
+00:07:03,715 --> 00:07:06,595
+A shape appears, and it reads just like
+
+129
+00:07:06,595 --> 00:07:09,715
+the volume profile, except it's measuring time.
+
+130
+00:07:09,715 --> 00:07:12,632
+The price with the most letters is the TPO point
+
+131
+00:07:12,632 --> 00:07:15,615
+of control: where the market spent the most time.
+
+132
+00:07:15,615 --> 00:07:20,915
+And the same seventy percent idea gives you a TPO value area.
+
+133
+00:07:20,915 --> 00:07:25,015
+Now two important details only Market Profile shows clearly.
+
+134
+00:07:25,015 --> 00:07:26,315
+Single prints.
+
+135
+00:07:26,315 --> 00:07:29,657
+A price with only one letter means price passed through
+
+136
+00:07:29,657 --> 00:07:32,715
+it in one thirty-minute period and never came back.
+
+137
+00:07:32,715 --> 00:07:37,115
+Here, between 4013 and 4015, only the letter H.
+
+138
+00:07:37,115 --> 00:07:39,715
+Price raced through and didn't return.
+
+139
+00:07:39,715 --> 00:07:42,086
+That's an area of fast, one-sided business.
+
+140
+00:07:43,186 --> 00:07:44,786
+Tails.
+
+141
+00:07:44,786 --> 00:07:48,686
+Single prints at the very top or very bottom of the session's profile.
+
+142
+00:07:48,686 --> 00:07:53,434
+Here, from 3989 to 3991, only C, at the session low.
+
+143
+00:07:54,186 --> 00:07:54,186
+That's a tail.
+
+144
+00:07:54,186 --> 00:07:56,861
+It tells you the market tried those prices,
+
+145
+00:07:56,861 --> 00:07:59,586
+found strong opposite interest, and rejected them hard.
+
+146
+00:07:59,586 --> 00:08:03,822
+In Episode 1 we called this excess.
+
+147
+00:08:04,486 --> 00:08:06,642
+A clean tail at a low often
+
+148
+00:08:06,642 --> 00:08:09,286
+means the low was a real low.
+
+149
+00:08:09,286 --> 00:08:12,575
+If a session's high or low has no tail, just flat,
+
+150
+00:08:12,575 --> 00:08:15,986
+several letters at the same extreme, that's a different story.
+
+151
+00:08:15,986 --> 00:08:18,894
+We'll come back to that in Episode 9, because it's one
+
+152
+00:08:18,894 --> 00:08:21,886
+of the most useful clues for what tomorrow might do.
+
+153
+00:08:21,886 --> 00:08:25,486
+Volume and time usually agree, but not always.
+
+154
+00:08:25,486 --> 00:08:30,986
+Here, the volume POC is 4002 and the TPO POC is 4000.
+
+155
+00:08:30,986 --> 00:08:33,778
+Price spent the most time at 4000,
+
+156
+00:08:33,778 --> 00:08:36,886
+but the most contracts traded at 4002.
+
+157
+00:08:36,886 --> 00:08:40,786
+When they differ, the volume version tells you where the big business was.
+
+158
+00:08:40,786 --> 00:08:43,986
+The time version tells you where the market was most comfortable.
+
+159
+00:08:43,986 --> 00:08:48,286
+Both are useful, and a level where both agree is stronger.
+
+160
+00:08:48,286 --> 00:08:50,486
+One honest reminder from Episode 3.
+
+161
+00:08:50,486 --> 00:08:53,144
+On spot gold or forex, volume profile is
+
+162
+00:08:53,144 --> 00:08:55,886
+built on tick volume, so it's an estimate.
+
+163
+00:08:55,886 --> 00:08:58,366
+The shape is usually close, but the exact
+
+164
+00:08:58,366 --> 00:09:00,586
+POC can move by a few ticks.
+
+165
+00:09:00,586 --> 00:09:03,708
+For key levels, check the futures profile and shift it by the basis.
+
+166
+00:09:04,808 --> 00:09:06,076
+Practice round.
+
+167
+00:09:06,076 --> 00:09:07,978
+Three quick situations.
+
+168
+00:09:07,978 --> 00:09:11,808
+Pause the video, answer, then check.
+
+169
+00:09:11,808 --> 00:09:11,808
+Scenario one.
+
+170
+00:09:11,808 --> 00:09:18,764
+Yesterday's profile has a thin low-volume node between 4012 and 4015.
+
+171
+00:09:18,764 --> 00:09:21,808
+Today, price rallies up into 4012.
+
+172
+00:09:21,808 --> 00:09:26,748
+What do you expect next: slow chop, or a fast move through it?
+
+173
+00:09:29,816 --> 00:09:30,008
+A fast move.
+
+174
+00:09:30,008 --> 00:09:33,989
+A low-volume node is an empty highway.
+
+175
+00:09:33,989 --> 00:09:37,008
+There's little business there to slow price down.
+
+176
+00:09:37,008 --> 00:09:37,008
+Scenario two.
+
+177
+00:09:37,008 --> 00:09:40,640
+Today's profile is fat at the top and thin at
+
+178
+00:09:40,640 --> 00:09:44,008
+the bottom, after a quick rally in the morning.
+
+179
+00:09:44,008 --> 00:09:46,983
+What shape is that, and what does it tell you?
+
+180
+00:09:51,427 --> 00:09:48,008
+A P-shape.
+
+181
+00:09:48,008 --> 00:09:50,925
+Price rallied quickly, then built value up high.
+
+182
+00:09:54,175 --> 00:09:58,208
+The question for tomorrow is whether that higher value holds.
+
+183
+00:09:58,208 --> 00:09:58,208
+Scenario three.
+
+184
+00:09:58,208 --> 00:10:00,104
+Two sessions.
+
+185
+00:10:00,104 --> 00:10:07,208
+One low is a tail: only the letter C, from 3989 to 3991.
+
+186
+00:10:07,208 --> 00:10:10,433
+The other low is flat: letters A, B,
+
+187
+00:10:10,433 --> 00:10:13,306
+D and F all sitting at 3995.
+
+188
+00:10:13,306 --> 00:10:14,984
+Which low looks stronger?
+
+189
+00:10:18,100 --> 00:10:18,408
+The tail.
+
+190
+00:10:18,408 --> 00:10:24,408
+Price tried those prices once, found strong buyers, and left fast.
+
+191
+00:10:24,408 --> 00:10:27,408
+A flat low with many letters is unfinished business.
+
+192
+00:10:27,408 --> 00:10:30,448
+If you got all three, you can already read a profile
+
+193
+00:10:30,448 --> 00:10:33,408
+better than most people who have one on their chart.
+
+194
+00:10:33,408 --> 00:10:33,408
+Recap.
+
+195
+00:10:33,408 --> 00:10:36,888
+Volume profile shows how much traded at each price.
+
+196
+00:10:36,888 --> 00:10:41,623
+The longest bar is the POC; about seventy percent of volume around
+
+197
+00:10:41,623 --> 00:10:46,408
+it is the value area, with VAH on top and VAL below.
+
+198
+00:10:46,408 --> 00:10:48,981
+High-volume nodes are speed bumps.
+
+199
+00:10:48,981 --> 00:10:51,408
+Low-volume nodes are empty highways.
+
+200
+00:10:51,408 --> 00:10:56,077
+D, P, b and double distributions tell you whether the market was
+
+201
+00:10:56,077 --> 00:11:00,408
+balanced, building value higher, lower, or moving to a new value.
+
+202
+00:11:00,408 --> 00:11:02,737
+Market Profile counts time with letters.
+
+203
+00:11:02,737 --> 00:11:05,613
+Single prints show fast one-way moves, and
+
+204
+00:11:05,613 --> 00:11:08,490
+tails at the extremes show strong rejection.
+
+205
+00:11:09,590 --> 00:11:09,590
+Next episode:
+
+206
+00:11:09,590 --> 00:11:13,638
+VWAP, the price big players benchmark against, plus the three
+
+207
+00:11:13,638 --> 00:11:17,686
+trading sessions, the initial balance, and how the first hour
+
+208
+00:11:17,686 --> 00:11:21,690
+can hint at what kind of day you're in.
+
+209
+00:11:21,690 --> 00:11:24,347
+Subscribe and save the playlist if this helped.
+
+210
+00:11:24,347 --> 00:11:26,321
+Education only, not financial advice.
+
