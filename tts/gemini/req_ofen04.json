@@ -1,0 +1,243 @@
+[
+ {
+  "name": "ofen04p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Price drops to 4002 and stops. A few hours later, it stops there again. And again. There's no trendline there. No moving average. No round number. So why does price keep sticking to that exact level?"
+   ],
+   [
+    "calm, clear teacher",
+    "Because yesterday, more gold changed hands at 4002 than at any other price. And the normal volume bars under your chart can't show you that. To see it, you have to turn volume on its side."
+   ],
+   [
+    "calm, clear teacher",
+    "Normal volume bars answer one question: how much traded in this period of time. Volume profile answers a different, much more useful question: how much traded at each price."
+   ],
+   [
+    "calm, clear teacher",
+    "Picture a vegetable market. Through the day, tomatoes sold anywhere between 90 and 110. In the evening you count: at 100, 500 kilos. At 95 and 105, a bit less. At 90 and 110, almost nothing. Write those amounts next to each price as bars, and you have a volume profile."
+   ],
+   [
+    "calm, clear teacher",
+    "On a chart it builds the same way. Every trade adds its volume to the bar at its price. Where price spent time and lots of business was done, the bar grows long. Where price passed through quickly, the bar stays short."
+   ],
+   [
+    "calm, clear teacher",
+    "The single longest bar is the point of control, or POC. It's the price where the most business was done, the price both sides agreed on most. Here, the POC is 4002, with 1,950 contracts."
+   ],
+   [
+    "calm, clear teacher",
+    "Around the POC is the value area: the range of prices where about seventy percent of the session's volume traded. Its top edge is the value area high, VAH. Its bottom edge is the value area low, VAL."
+   ]
+  ]
+ },
+ {
+  "name": "ofen04p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Let's actually build it, because most people only ever see it drawn for them. Total volume this session: 9,970 contracts. Seventy percent of that is about 6,980. Start at the POC: 1,950."
+   ],
+   [
+    "calm, clear teacher",
+    "Now compare the next level above, 4004 with 1,310, against the next level below, 4000 with 1,620. Add the bigger one: 4000. We're at 3,570. Compare again: above is still 4004 with 1,310, below is now 3998 with 1,380. Add 3998. We're at 4,950."
+   ],
+   [
+    "calm, clear teacher",
+    "Next: above 4004 with 1,310, below 3996 with 910. Add 4004. 6,260. Next: above 4006 with 820, below 3996 with 910. Add 3996. 7,170. That's over 6,980, so we stop. The value area runs from 3996 to 4004. VAL 3996, VAH 4004, POC 4002."
+   ],
+   [
+    "calm, clear teacher",
+    "Some platforms add two price levels at a time instead of one, so their numbers can be slightly different. That's normal. What matters is the idea: value is the zone where most of the agreement happened."
+   ],
+   [
+    "calm, clear teacher",
+    "Inside value, the market considered prices fair. Above value, expensive. Below value, cheap. That's exactly the language of the auction from Episode 1, now with numbers."
+   ],
+   [
+    "calm, clear teacher",
+    "Look at any profile over a few days and you'll see bulges and thin spots. A bulge is a high-volume node, an HVN. Lots of business happened there; the market accepted those prices. A thin spot is a low-volume node, an LVN. Price barely stopped there; those prices were rejected. And they behave very differently when price comes back."
+   ],
+   [
+    "calm, clear teacher",
+    "In an HVN, price tends to slow down and chop, because both buyers and sellers are comfortable trading there. Through an LVN, price tends to move fast, because there's little business to stop it."
+   ]
+  ]
+ },
+ {
+  "name": "ofen04p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Think of an HVN as a speed bump and an LVN as an empty highway. Here, price drops from 4024 toward 4002. It slices through the thin area between 4015 and 4012 in a few minutes, and then grinds, bar after bar, as it enters the fat node around 4002."
+   ],
+   [
+    "calm, clear teacher",
+    "This is also why the level in the cold open worked. 4002 wasn't a line anyone drew. It was yesterday's POC, the biggest node. The market remembered where the business was."
+   ],
+   [
+    "calm, clear teacher",
+    "The shape of a profile is a quick summary of the session. A D-shape: fat in the middle, thin at both ends. The market was in balance. Both sides were happy trading around the middle."
+   ],
+   [
+    "calm, clear teacher",
+    "A P-shape: a fat top with a thin tail below. Price rallied quickly and then built value up high. Often this comes from short covering or late buyers, and the important question tomorrow is whether that upper value holds."
+   ],
+   [
+    "calm, clear teacher",
+    "A b-shape: a fat bottom with a thin tail above. Price dropped quickly and then built value down low. Often long liquidation: buyers getting out."
+   ],
+   [
+    "calm, clear teacher",
+    "A double distribution: two fat areas with a thin gap between them. The market spent time at one level, moved quickly, and built a second value area. That thin gap in the middle is an LVN, and it often acts as a fast lane if price comes back into it."
+   ],
+   [
+    "calm, clear teacher",
+    "These shapes are summaries, not trade signals by themselves. Their job is to tell you what kind of market you're in before you look for a trade."
+   ]
+  ]
+ },
+ {
+  "name": "ofen04p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "There are three common ways to draw a profile. A session profile: one profile per trading session or day. This is the default and the one we'll use most in this series."
+   ],
+   [
+    "calm, clear teacher",
+    "A fixed range profile: you choose the start and end yourself, like one swing or one consolidation. A visible range profile: whatever is on your screen. Convenient, but it changes every time you scroll or zoom, so be careful drawing levels from it."
+   ],
+   [
+    "calm, clear teacher",
+    "Start with session profiles. They match how the market's participants actually think about value: today versus yesterday. Volume profile counts contracts. Market Profile counts time. It was developed for futures pits decades ago, and it's still one of the clearest ways to read a session."
+   ],
+   [
+    "calm, clear teacher",
+    "Split the session into thirty-minute periods and give each one a letter: A for the first, B for the second, and so on. In each period, print that period's letter at every price that traded. Each printed letter is called a TPO, a time price opportunity."
+   ],
+   [
+    "calm, clear teacher",
+    "Then push all the letters to the left. A shape appears, and it reads just like the volume profile, except it's measuring time."
+   ],
+   [
+    "calm, clear teacher",
+    "The price with the most letters is the TPO point of control: where the market spent the most time. And the same seventy percent idea gives you a TPO value area. Now two important details only Market Profile shows clearly."
+   ],
+   [
+    "calm, clear teacher",
+    "Single prints. A price with only one letter means price passed through it in one thirty-minute period and never came back. Here, between 4013 and 4015, only the letter H. Price raced through and didn't return. That's an area of fast, one-sided business."
+   ]
+  ]
+ },
+ {
+  "name": "ofen04p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Tails. Single prints at the very top or very bottom of the session's profile. Here, from 3989 to 3991, only C, at the session low. That's a tail. It tells you the market tried those prices, found strong opposite interest, and rejected them hard. In Episode 1 we called this excess. A clean tail at a low often means the low was a real low."
+   ],
+   [
+    "calm, clear teacher",
+    "If a session's high or low has no tail, just flat, several letters at the same extreme, that's a different story. We'll come back to that in Episode 9, because it's one of the most useful clues for what tomorrow might do."
+   ],
+   [
+    "calm, clear teacher",
+    "Volume and time usually agree, but not always. Here, the volume POC is 4002 and the TPO POC is 4000. Price spent the most time at 4000, but the most contracts traded at 4002. When they differ, the volume version tells you where the big business was. The time version tells you where the market was most comfortable. Both are useful, and a level where both agree is stronger."
+   ],
+   [
+    "calm, clear teacher",
+    "One honest reminder from Episode 3. On spot gold or forex, volume profile is built on tick volume, so it's an estimate. The shape is usually close, but the exact POC can move by a few ticks. For key levels, check the futures profile and shift it by the basis."
+   ]
+  ]
+ },
+ {
+  "name": "ofen04p5",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check. Scenario one. Yesterday's profile has a thin low-volume node between 4012 and 4015. Today, price rallies up into 4012. What do you expect next: slow chop, or a fast move through it?"
+   ],
+   [
+    "calm, clear teacher",
+    "A fast move. A low-volume node is an empty highway. There's little business there to slow price down. Scenario two. Today's profile is fat at the top and thin at the bottom, after a quick rally in the morning. What shape is that, and what does it tell you?"
+   ],
+   [
+    "calm, clear teacher",
+    "A P-shape. Price rallied quickly, then built value up high. The question for tomorrow is whether that higher value holds. Scenario three. Two sessions. One low is a tail: only the letter C, from 3989 to 3991. The other low is flat: letters A, B, D and F all sitting at 3995. Which low looks stronger?"
+   ],
+   [
+    "calm, clear teacher",
+    "The tail. Price tried those prices once, found strong buyers, and left fast. A flat low with many letters is unfinished business. If you got all three, you can already read a profile better than most people who have one on their chart. Recap."
+   ],
+   [
+    "calm, clear teacher",
+    "Volume profile shows how much traded at each price. The longest bar is the POC; about seventy percent of volume around it is the value area, with VAH on top and VAL below."
+   ],
+   [
+    "calm, clear teacher",
+    "High-volume nodes are speed bumps. Low-volume nodes are empty highways. D, P, b and double distributions tell you whether the market was balanced, building value higher, lower, or moving to a new value."
+   ],
+   [
+    "calm, clear teacher",
+    "Market Profile counts time with letters. Single prints show fast one-way moves, and tails at the extremes show strong rejection."
+   ]
+  ]
+ },
+ {
+  "name": "ofen04p6",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Next episode: VWAP, the price big players benchmark against, plus the three trading sessions, the initial balance, and how the first hour can hint at what kind of day you're in."
+   ],
+   [
+    "calm, clear teacher",
+    "Subscribe and save the playlist if this helped. Education only, not financial advice."
+   ]
+  ]
+ }
+]
