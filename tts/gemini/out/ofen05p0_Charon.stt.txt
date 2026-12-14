@@ -1,0 +1,20 @@
+   0.0 A big fund buys 20,000 ounces of gold today.
+   4.3 That evening, the head of the desk asks one question.
+   7.7 Not did gold go up, but did you buy better than VWAP?
+  12.9 That one line, the volume-weighted average price, is how a huge part of institutional
+  18.2 execution gets judged, which means a lot of very large orders are trying to trade
+  23.4 around it.
+  24.7 If they care about it this much, you should at least know where it is.
+  29.5 Three trades today, 10 contracts at $3998, 10 at $4,180, at $4,002.
+  39.6 A simple average of the price is says $4,000, but almost all the business
+  44.0 happen at $4,002, so $4,000 is not a fair average price for today.
+  50.2 VWAP weights each price by how much traded there.
+  53.6 This times volume for every trade, add them all up, then divide by total volume.
+  59.6 $3998 times 10, plus $4,000 times 10, plus $4,002 times 180, divide by 200.
+  68.8 You get $4,001.7, that's the real average price paid today.
+  75.2 On a chart, VWAP is a line that starts at the session open and updates
+  79.4 with every new trade.
+  81.3 Early in the day it moves a lot because each new trade is a big share of the total.
+  86.0 Later, it barely moves because one more trade is tiny compared with everything
+  90.7 already counted.
+  92.2 That's why VWAP in the first few minutes is not worth much.

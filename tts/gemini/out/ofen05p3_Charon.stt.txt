@@ -1,0 +1,40 @@
+   0.0 Instead of one profile for the whole day, build one procession.
+   4.9 Each gets its own POC and value area.
+   7.5 Here's Asia, POC 3996, value area 3992 to 4,000.
+  15.0 London opens and pushes above 4,000, Asia's value area high.
+  20.1 Two possibilities.
+  21.7 If price holds above 4,000 and volume starts building up
+  24.9 there, the market is accepting higher prices.
+  28.0 That's a sign the move can continue.
+  30.2 If price pokes above 4,000 and quickly falls back inside 3992
+  34.8 to 4,000, that's rejection.
+  37.3 And a rejected break often travels all the way
+  39.8 to the other side of value toward 3992.
+  43.6 That's the same acceptance versus rejection logic
+  46.1 from episode one, applied session by session.
+  49.4 Here it holds.
+  50.6 London builds value around 4,004 to 4,008.
+  54.4 Now London's levels become New York's map.
+  57.0 One important difference.
+  58.7 While a session is still running, its profile is developing.
+  62.2 The POC moves around.
+  64.2 Once the session ends, the profile is closed
+  66.8 and those levels are fixed.
+  68.6 Treat closed levels as levels.
+  70.8 Don't treat a developing POC as a fixed level.
+  73.8 For each session, the first hour gets special attention.
+  77.1 In market profile terms, the first two 30-minute periods,
+  80.6 A and B, form the initial balance, or IB.
+  84.6 It's the first agreement between buyers and sellers
+  87.0 for that session.
+  88.2 Everything after is measured against it.
+  90.4 New York's IB here, 4,002 to 4,010.
+  94.4 If price later trades outside the IB,
+  97.0 that's called range extension.
+  99.0 It means new participants arrived
+ 100.8 and pushed one side harder than in the first hour.
+ 103.7 Here, in period E, price trades 4,013.
+ 107.3 Range extension up.
+ 108.9 How many times and in which direction
+ 110.8 the range extends is what tells you
+ 112.6 what kind of day it is.

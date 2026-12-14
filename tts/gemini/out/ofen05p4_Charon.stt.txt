@@ -1,0 +1,42 @@
+   0.0 Three day types cover most sessions.
+   2.9 Normal day, a wide initial balance,
+   5.5 and price stays mostly inside it all day,
+   8.5 little or no extension.
+  10.4 Fat profile in the middle,
+  12.1 fading the edges tends to work.
+  15.2 Trend day, a narrow initial balance,
+  18.1 then price keeps extending in one direction,
+  20.9 new letters stepping higher or lower,
+  23.8 period after period.
+  25.7 The profile is long and thin
+  28.2 and the close is near the extreme.
+  30.6 The single most expensive mistake on a trend day
+  33.6 is fading it again and again.
+  36.9 Neutral day, the IB breaks on both sides,
+  40.1 up and down, but neither side holds.
+  43.3 The close ends up back near the middle.
+  45.9 Lots of movement, no winner.
+  49.3 You won't always know at 10 a.m. which one you're in,
+  52.4 but a narrow IB plus one-sided extension
+  56.0 should make you stop fading.
+  57.9 A wide IB with failed extensions
+  60.6 should make you stop chasing.
+  63.1 How the session opens is often the first clue
+  65.6 about which day you're in.
+  67.5 Open drive, price opens at 4,005
+  70.9 and goes straight one way,
+  72.6 never coming back to the open,
+  74.4 strong conviction.
+  76.6 Open test drive, price first tests one direction,
+  79.9 say down to 4,001,
+  82.2 finds no follow through, then turns
+  84.2 and drives hard the other way.
+  86.2 The test cleared one side out before the real move.
+  89.8 Open rejection reverse, price goes one way,
+  92.9 gets rejected and comes back through the open
+  95.1 to the other side, less conviction than a drive.
+  99.1 Open auction, no urgency, price rotates around the open,
+ 103.4 often the start of a range day.
+ 105.6 These are clues, not guarantees.
+ 108.2 An open drive raises the chances of a trend day
+ 110.9 and doesn't promise one.

@@ -1,0 +1,38 @@
+   0.0 Practice round, three quick situations.
+   3.3 Pause the video, answer, then check.
+   6.7 Scenario one, VWAP is at 4,004.
+  11.0 All morning, price holds above it, around 4,011,
+  14.5 and every pullback stops near 4,005.
+  17.8 Who's in control and where would they likely add?
+  22.1 Buyers, price keeps holding above the average
+  25.3 and the pullbacks toward VWAP
+  27.0 are where the in control side adds.
+  29.8 Scenario two, New York's initial balance is 4,002 to 4,010.
+  36.1 Price extends to 4,013, then 4,017, then 4,021,
+  41.3 and closes near the high.
+  43.2 What kind of day is it?
+  45.5 A trend day, a narrow IB, then one-sided extension,
+  49.3 period after period, and a close near the extreme.
+  52.7 Don't fade it.
+  54.5 Scenario three, Asia's value area is 3,992 to 4,000.
+  60.8 London pokes up to 4,003, then falls back to 3,998
+  65.4 within minutes.
+  66.7 Where is price more likely to travel?
+  69.9 Toward 3,992, that was a rejected break,
+  74.0 and a rejected break often travels
+  75.5 to the other side of value.
+  77.6 If you got all three, you can already read a session
+  79.9 better than most people who just stare at the chart.
+  83.0 Two honest notes.
+  84.7 On spot golden forex, VWAP and session profiles
+  87.7 are built on tick volume, so they're estimates.
+  90.1 For exact levels, use the futures data
+  92.1 and adjust for the basis, as we covered in episode three.
+  95.2 And session times are approximate
+  97.0 and shift with daylight saving.
+  98.8 Use your platform's session settings and stay consistent.
+ 102.2 Recap, VWAP is the volume-weighted average price.
+ 105.7 Above it, buyers are in control, below it, sellers.
+ 108.9 Bands measure stretch, not reversal.
+ 111.5 Anchored VWAP tells you whether everyone
+ 113.4 since a key moment is winning or losing.

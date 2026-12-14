@@ -1,0 +1,6 @@
+   0.0 Each session builds its own profile, and the previous session's levels are the next session's map.
+   7.0 The first hour forms the initial balance.
+  10.0 Range extension and how the session opened help you tell a normal day from a trend day from a neutral day.
+  18.0 Next episode, we finally go inside the candle.
+  22.0 Footprint charts, delta, cumulative delta, and divergence.
+  27.0 Education only, not financial advice.

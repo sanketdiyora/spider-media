@@ -1,0 +1,19 @@
+   0.0 The simplest read is also the most useful.
+   3.6 Price above VWOP and holding, buyers today are willing to pay more than the average.
+   9.6 The buy side is in control. Price below VWOP and holding, sellers are in control.
+  16.7 Price crossing VWOP again and again, nobody is in control. That's a balanced two-sided day,
+  23.7 and it ties straight back to the auction ideas from episode one.
+  27.9 Now the practical part. In a trending session, the first pullback to VWOP is often where the
+  33.6 in-control side adds. In a balanced session, VWOP is often just the middle of the range,
+  39.8 and trading every touch of it is how you get chopped up.
+  43.4 VWOP is a map, not a trigger. It tells you who's in control and where the fair price is.
+  50.4 The trigger always comes from the order flow at that level, which we'll learn in episodes
+  54.7 six and seven. Most platforms draw standard deviation bands around VWOP. They measure how
+  61.4 far price has stretched from the average, weighted by volume. Say VWOP is 4,004.
+  67.8 The first bands are 3,998 and 4,010, and the second bands are 3,992 and 4,016.
+  76.5 Inside the first bands is normal. Reaching the second band is a real stretch.
+  80.7 On a balanced day, price reaching 4,016 often gets pulled back toward VWOP like a rubber band.
+  86.6 But look at the second day. Trending day. Price reaches the upper band and just rides
+  91.2 along it for hours. Anyone who kept selling because it stretched kept losing.
+  96.1 So the bands tell you how stretched price is. They don't tell you it must come back.
+ 100.6 What kind of day it is decides that. And we'll learn to read that later in this episode.

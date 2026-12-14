@@ -1,0 +1,40 @@
+   0.0 Normal VWAP starts at the session open.
+   3.0 Anchored VWAP starts wherever you choose.
+   6.1 A big news candle, a major swing low,
+   9.0 the start of a breakout.
+  10.7 It answers one question.
+  12.6 Everyone who has traded since that moment,
+  15.4 what's their average price?
+  17.0 And are they in profit or in loss?
+  19.7 Here, anchored from the news low at 3968,
+  23.2 the average price since then is 3994.
+  27.0 Price is at 3990.
+  29.0 So the average buyer since that low
+  31.1 is now slightly underwater.
+  33.6 If price gets back above 3994,
+  36.5 those buyers are back in profit and tend to hold.
+  39.9 If price stays below, some of them start getting out.
+  43.6 One rule, anchor from an event that actually mattered.
+  47.4 Anchor from random candles
+  48.8 and you'll find a line that works on every chart,
+  52.3 which means it tells you nothing.
+  54.4 Gold trades nearly 24 hours,
+  56.4 but it's really three markets handing off to each other.
+  59.9 Asia, roughly midnight to eight in the morning UTC,
+  63.6 usually quieter.
+  65.0 Lower volume, smaller range, often balance.
+  69.0 London from about eight UTC, volume jumps.
+  73.0 London often tests or breaks the Asian range.
+  76.5 New York from about 1 p.m. UTC, 8 a.m. in New York.
+  81.4 US economic data comes out here
+  83.4 and Comex Gold futures market is at its busiest.
+  86.7 Moves either continue or reverse.
+  89.5 The busiest window of the whole day
+  91.2 is when London and New York are both open,
+  93.3 roughly one to 4 p.m. UTC.
+  96.1 That's where a large share of the day's volume prints
+  98.3 and many of the biggest moves start.
+ 100.9 These times shift by an hour
+ 102.3 when daylight saving changes and they're approximate.
+ 105.2 What matters is the handoff.
+ 106.8 Each session reacts to what the previous one built.
