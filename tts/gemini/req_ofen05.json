@@ -1,0 +1,259 @@
+[
+ {
+  "name": "ofen05p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "A big fund buys twenty thousand ounces of gold today. That evening, the head of the desk asks one question. Not \"did gold go up?\" but: \"Did you buy better than VWAP?\""
+   ],
+   [
+    "calm, clear teacher",
+    "That one line, the volume-weighted average price, is how a huge part of institutional execution gets judged. Which means a lot of very large orders are trying to trade around it. If they care about it this much, you should at least know where it is."
+   ],
+   [
+    "calm, clear teacher",
+    "Three trades today. Ten contracts at 3,998. Ten at 4,000. A hundred and eighty at 4,002."
+   ],
+   [
+    "calm, clear teacher",
+    "A simple average of the prices says 4,000. But almost all the business happened at 4,002, so 4,000 is not a fair \"average price\" for today."
+   ],
+   [
+    "calm, clear teacher",
+    "VWAP weights each price by how much traded there. Price times volume for every trade, add them all up, then divide by total volume."
+   ],
+   [
+    "calm, clear teacher",
+    "3,998 times 10, plus 4,000 times 10, plus 4,002 times 180. Divide by 200. You get 4,001.7. That's the real average price paid today."
+   ],
+   [
+    "calm, clear teacher",
+    "On a chart, VWAP is a line that starts at the session open and updates with every new trade. Early in the day it moves a lot, because each new trade is a big share of the total. Later it barely moves, because one more trade is tiny compared with everything already counted. That's why VWAP in the first few minutes is not worth much."
+   ]
+  ]
+ },
+ {
+  "name": "ofen05p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The simplest read is also the most useful. Price above VWAP and holding: buyers today are willing to pay more than the average. The buy side is in control. Price below VWAP and holding: sellers are in control."
+   ],
+   [
+    "calm, clear teacher",
+    "Price crossing VWAP again and again: nobody is in control. That's a balanced, two-sided day, and it ties straight back to the auction ideas from Episode 1."
+   ],
+   [
+    "calm, clear teacher",
+    "Now the practical part. In a trending session, the first pullback to VWAP is often where the in-control side adds. In a balanced session, VWAP is often just the middle of the range, and trading every touch of it is how you get chopped up."
+   ],
+   [
+    "calm, clear teacher",
+    "VWAP is a map, not a trigger. It tells you who's in control and where the \"fair\" price is. The trigger always comes from the order flow at that level, which we'll learn in Episodes 6 and 7."
+   ],
+   [
+    "calm, clear teacher",
+    "Most platforms draw standard deviation bands around VWAP. They measure how far price has stretched from the average, weighted by volume. Say VWAP is 4,004, the first bands are 3,998 and 4,010, and the second bands are 3,992 and 4,016."
+   ],
+   [
+    "calm, clear teacher",
+    "Inside the first bands is normal. Reaching the second band is a real stretch. On a balanced day, price reaching 4,016 often gets pulled back toward VWAP like a rubber band. But look at the second day. Trending day. Price reaches the upper band and just rides along it for hours. Anyone who kept selling \"because it's stretched\" kept losing."
+   ],
+   [
+    "calm, clear teacher",
+    "So the bands tell you how stretched price is. They don't tell you it must come back. What kind of day it is decides that, and we'll learn to read that later in this episode."
+   ]
+  ]
+ },
+ {
+  "name": "ofen05p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Normal VWAP starts at the session open. Anchored VWAP starts wherever you choose: a big news candle, a major swing low, the start of a breakout. It answers one question: everyone who has traded since that moment, what's their average price, and are they in profit or in loss?"
+   ],
+   [
+    "calm, clear teacher",
+    "Here, anchored from the news low at 3,968, the average price since then is 3,994. Price is at 3,990. So the average buyer since that low is now slightly underwater. If price gets back above 3,994, those buyers are back in profit and tend to hold. If price stays below, some of them start getting out."
+   ],
+   [
+    "calm, clear teacher",
+    "One rule: anchor from an event that actually mattered. Anchor from random candles and you'll find a line that \"works\" on every chart, which means it tells you nothing. Gold trades nearly twenty-four hours, but it's really three markets handing off to each other."
+   ],
+   [
+    "calm, clear teacher",
+    "Asia, roughly midnight to eight in the morning UTC. Usually quieter: lower volume, smaller range, often balance. London, from about eight UTC. Volume jumps. London often tests or breaks the Asian range."
+   ],
+   [
+    "calm, clear teacher",
+    "New York, from about one p.m. UTC, eight a.m. in New York. US economic data comes out here, and the COMEX gold futures market is at its busiest. Moves either continue or reverse."
+   ],
+   [
+    "calm, clear teacher",
+    "The busiest window of the whole day is when London and New York are both open, roughly one to four p.m. UTC. That's where a large share of the day's volume prints and many of the biggest moves start."
+   ],
+   [
+    "calm, clear teacher",
+    "These times shift by an hour when daylight saving changes, and they're approximate. What matters is the handoff: each session reacts to what the previous one built."
+   ]
+  ]
+ },
+ {
+  "name": "ofen05p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Instead of one profile for the whole day, build one per session. Each gets its own POC and value area. Here's Asia: POC 3,996, value area 3,992 to 4,000. London opens and pushes above 4,000, Asia's value area high. Two possibilities."
+   ],
+   [
+    "calm, clear teacher",
+    "If price holds above 4,000 and volume starts building up there, the market is accepting higher prices. That's a sign the move can continue."
+   ],
+   [
+    "calm, clear teacher",
+    "If price pokes above 4,000 and quickly falls back inside 3,992 to 4,000, that's rejection. And a rejected break often travels all the way to the other side of value, toward 3,992. That's the same acceptance-versus-rejection logic from Episode 1, applied session by session."
+   ],
+   [
+    "calm, clear teacher",
+    "Here it holds: London builds value around 4,004 to 4,008. Now London's levels become New York's map. One important difference. While a session is still running, its profile is developing. The POC moves around. Once the session ends, the profile is closed and those levels are fixed. Treat closed levels as levels. Don't treat a developing POC as a fixed level."
+   ],
+   [
+    "calm, clear teacher",
+    "For each session, the first hour gets special attention. In Market Profile terms, the first two thirty-minute periods, A and B, form the initial balance, or IB."
+   ],
+   [
+    "calm, clear teacher",
+    "It's the first agreement between buyers and sellers for that session. Everything after is measured against it. New York's IB here: 4,002 to 4,010. If price later trades outside the IB, that's called range extension. It means new participants arrived and pushed one side harder than in the first hour."
+   ],
+   [
+    "calm, clear teacher",
+    "Here, in period E, price trades 4,013. Range extension up. How many times and in which direction the range extends is what tells you what kind of day it is."
+   ]
+  ]
+ },
+ {
+  "name": "ofen05p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Three day types cover most sessions. Normal day. A wide initial balance, and price stays mostly inside it all day. Little or no extension. Fat profile in the middle. Fading the edges tends to work."
+   ],
+   [
+    "calm, clear teacher",
+    "Trend day. A narrow initial balance, then price keeps extending in one direction, new letters stepping higher, or lower, period after period. The profile is long and thin, and the close is near the extreme. The single most expensive mistake on a trend day is fading it again and again."
+   ],
+   [
+    "calm, clear teacher",
+    "Neutral day. The IB breaks on both sides, up and down, but neither side holds. The close ends up back near the middle. Lots of movement, no winner."
+   ],
+   [
+    "calm, clear teacher",
+    "You won't always know at ten a.m. which one you're in. But a narrow IB plus one-sided extension should make you stop fading. A wide IB with failed extensions should make you stop chasing."
+   ],
+   [
+    "calm, clear teacher",
+    "How the session opens is often the first clue about which day you're in. Open drive: price opens at 4,005 and goes straight one way, never coming back to the open. Strong conviction."
+   ],
+   [
+    "calm, clear teacher",
+    "Open test drive: price first tests one direction, say down to 4,001, finds no follow-through, then turns and drives hard the other way. The test cleared one side out before the real move. Open rejection reverse: price goes one way, gets rejected, and comes back through the open to the other side. Less conviction than a drive."
+   ],
+   [
+    "calm, clear teacher",
+    "Open auction: no urgency. Price rotates around the open. Often the start of a range day. These are clues, not guarantees. An open drive raises the chances of a trend day. It doesn't promise one."
+   ]
+  ]
+ },
+ {
+  "name": "ofen05p5",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check. Scenario one. VWAP is at 4,004. All morning price holds above it, around 4,011, and every pullback stops near 4,005. Who's in control, and where would they likely add?"
+   ],
+   [
+    "calm, clear teacher",
+    "Buyers. Price keeps holding above the average, and the pullbacks toward VWAP are where the in-control side adds. Scenario two. New York's initial balance is 4,002 to 4,010. Price extends to 4,013, then 4,017, then 4,021, and closes near the high. What kind of day is it?"
+   ],
+   [
+    "calm, clear teacher",
+    "A trend day. A narrow IB, then one-sided extension, period after period, and a close near the extreme. Don't fade it. Scenario three. Asia's value area is 3,992 to 4,000. London pokes up to 4,003, then falls back to 3,998 within minutes. Where is price more likely to travel?"
+   ],
+   [
+    "calm, clear teacher",
+    "Toward 3,992. That was a rejected break, and a rejected break often travels to the other side of value. If you got all three, you can already read a session better than most people who just stare at the chart. Two honest notes."
+   ],
+   [
+    "calm, clear teacher",
+    "On spot gold and forex, VWAP and session profiles are built on tick volume, so they're estimates. For exact levels, use the futures data and adjust for the basis, as we covered in Episode 3."
+   ],
+   [
+    "calm, clear teacher",
+    "And session times are approximate and shift with daylight saving. Use your platform's session settings, and stay consistent."
+   ],
+   [
+    "calm, clear teacher",
+    "Recap. VWAP is the volume-weighted average price. Above it, buyers are in control; below it, sellers. Bands measure stretch, not reversal. Anchored VWAP tells you whether everyone since a key moment is winning or losing."
+   ]
+  ]
+ },
+ {
+  "name": "ofen05p6",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Each session builds its own profile, and the previous session's levels are the next session's map. The first hour forms the initial balance. Range extension, and how the session opened, help you tell a normal day from a trend day from a neutral day."
+   ],
+   [
+    "calm, clear teacher",
+    "Next episode, we finally go inside the candle: footprint charts, delta, cumulative delta, and divergence."
+   ],
+   [
+    "calm, clear teacher",
+    "Education only, not financial advice."
+   ]
+  ]
+ }
+]
