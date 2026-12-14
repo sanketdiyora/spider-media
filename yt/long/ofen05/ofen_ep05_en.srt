@@ -1,0 +1,884 @@
+1
+00:00:04,200 --> 00:00:08,500
+A big fund buys twenty thousand ounces of gold today.
+
+2
+00:00:08,500 --> 00:00:11,900
+That evening, the head of the desk asks one question.
+
+3
+00:00:11,900 --> 00:00:14,741
+Not "did gold go up?" but:
+
+4
+00:00:14,741 --> 00:00:17,100
+"Did you buy better than VWAP?"
+
+5
+00:00:17,100 --> 00:00:19,879
+That one line, the volume-weighted average price, is how
+
+6
+00:00:19,879 --> 00:00:22,400
+a huge part of institutional execution gets judged.
+
+7
+00:00:22,400 --> 00:00:25,620
+Which means a lot of very large
+
+8
+00:00:25,620 --> 00:00:28,900
+orders are trying to trade around it.
+
+9
+00:00:28,900 --> 00:00:31,401
+If they care about it this much, you
+
+10
+00:00:31,401 --> 00:00:33,589
+should at least know where it is.
+
+11
+00:00:36,810 --> 00:00:39,291
+Three trades today.
+
+12
+00:00:39,291 --> 00:00:42,601
+Ten contracts at 3,998.
+
+13
+00:00:42,601 --> 00:00:45,083
+Ten at 4,000.
+
+14
+00:00:45,083 --> 00:00:47,200
+A hundred and eighty at 4,002.
+
+15
+00:00:47,200 --> 00:00:50,734
+A simple average of the prices says 4,000.
+
+16
+00:00:51,600 --> 00:00:54,675
+But almost all the business happened at 4,002, so
+
+17
+00:00:54,675 --> 00:00:57,800
+4,000 is not a fair "average price" for today.
+
+18
+00:00:57,800 --> 00:01:01,200
+VWAP weights each price by how much traded there.
+
+19
+00:01:01,200 --> 00:01:04,373
+Price times volume for every trade, add them
+
+20
+00:01:04,373 --> 00:01:07,200
+all up, then divide by total volume.
+
+21
+00:01:07,200 --> 00:01:15,312
+3,998 times 10, plus 4,000 times 10, plus 4,002 times 180.
+
+22
+00:01:16,400 --> 00:01:16,400
+Divide by 200.
+
+23
+00:01:16,400 --> 00:01:19,440
+You get 4,001.7.
+
+24
+00:01:19,440 --> 00:01:22,800
+That's the real average price paid today.
+
+25
+00:01:22,800 --> 00:01:25,984
+On a chart, VWAP is a line that starts at
+
+26
+00:01:25,984 --> 00:01:28,900
+the session open and updates with every new trade.
+
+27
+00:01:28,900 --> 00:01:31,347
+Early in the day it moves a lot, because each
+
+28
+00:01:31,347 --> 00:01:33,600
+new trade is a big share of the total.
+
+29
+00:01:33,600 --> 00:01:36,880
+Later it barely moves, because one more trade
+
+30
+00:01:36,880 --> 00:01:39,800
+is tiny compared with everything already counted.
+
+31
+00:01:39,800 --> 00:01:42,651
+That's why VWAP in the first few minutes is not worth much.
+
+32
+00:01:43,751 --> 00:01:47,351
+The simplest read is also the most useful.
+
+33
+00:01:47,351 --> 00:01:50,525
+Price above VWAP and holding: buyers today are
+
+34
+00:01:50,525 --> 00:01:53,351
+willing to pay more than the average.
+
+35
+00:01:53,351 --> 00:01:56,191
+The buy side is in control.
+
+36
+00:01:56,191 --> 00:02:00,451
+Price below VWAP and holding: sellers are in control.
+
+37
+00:02:00,451 --> 00:02:04,826
+Price crossing VWAP again and again: nobody is in control.
+
+38
+00:02:04,826 --> 00:02:08,413
+That's a balanced, two-sided day, and it ties straight
+
+39
+00:02:08,413 --> 00:02:11,651
+back to the auction ideas from Episode 1.
+
+40
+00:02:11,651 --> 00:02:12,992
+Now the practical part.
+
+41
+00:02:12,992 --> 00:02:15,876
+In a trending session, the first pullback to
+
+42
+00:02:15,876 --> 00:02:18,810
+VWAP is often where the in-control side adds.
+
+43
+00:02:18,810 --> 00:02:23,121
+In a balanced session, VWAP is often just the middle of the range,
+
+44
+00:02:23,121 --> 00:02:27,151
+and trading every touch of it is how you get chopped up.
+
+45
+00:02:27,151 --> 00:02:29,730
+VWAP is a map, not a trigger.
+
+46
+00:02:29,730 --> 00:02:34,151
+It tells you who's in control and where the "fair" price is.
+
+47
+00:02:34,151 --> 00:02:37,144
+The trigger always comes from the order flow at that
+
+48
+00:02:37,144 --> 00:02:39,887
+level, which we'll learn in Episodes 6 and 7.
+
+49
+00:02:39,887 --> 00:02:43,715
+Most platforms draw standard deviation bands around VWAP.
+
+50
+00:02:43,715 --> 00:02:49,723
+They measure how far price has stretched from the average, weighted by volume.
+
+51
+00:02:49,723 --> 00:02:55,238
+Say VWAP is 4,004, the first bands are 3,998 and
+
+52
+00:02:55,238 --> 00:03:00,251
+4,010, and the second bands are 3,992 and 4,016.
+
+53
+00:03:00,251 --> 00:03:02,051
+Inside the first bands is normal.
+
+54
+00:03:02,051 --> 00:03:04,451
+Reaching the second band is a real stretch.
+
+55
+00:03:04,451 --> 00:03:07,548
+On a balanced day, price reaching 4,016 often gets
+
+56
+00:03:07,548 --> 00:03:10,351
+pulled back toward VWAP like a rubber band.
+
+57
+00:03:10,351 --> 00:03:12,076
+But look at the second day.
+
+58
+00:03:12,076 --> 00:03:12,651
+Trending day.
+
+59
+00:03:12,651 --> 00:03:16,459
+Price reaches the upper band and just rides along it for hours.
+
+60
+00:03:16,459 --> 00:03:19,851
+Anyone who kept selling "because it's stretched" kept losing.
+
+61
+00:03:19,851 --> 00:03:22,234
+So the bands tell you how stretched price is.
+
+62
+00:03:22,234 --> 00:03:24,351
+They don't tell you it must come back.
+
+63
+00:03:24,351 --> 00:03:26,287
+What kind of day it is decides that, and
+
+64
+00:03:26,287 --> 00:03:28,223
+we'll learn to read that later in this episode.
+
+65
+00:03:29,323 --> 00:03:32,323
+Normal VWAP starts at the session open.
+
+66
+00:03:32,323 --> 00:03:36,343
+Anchored VWAP starts wherever you choose: a big news candle,
+
+67
+00:03:36,343 --> 00:03:40,023
+a major swing low, the start of a breakout.
+
+68
+00:03:40,023 --> 00:03:44,658
+It answers one question: everyone who has traded since that moment, what's
+
+69
+00:03:44,658 --> 00:03:49,023
+their average price, and are they in profit or in loss?
+
+70
+00:03:49,023 --> 00:03:52,786
+Here, anchored from the news low at 3,968,
+
+71
+00:03:52,786 --> 00:03:56,323
+the average price since then is 3,994.
+
+72
+00:03:56,323 --> 00:03:58,323
+Price is at 3,990.
+
+73
+00:03:58,323 --> 00:04:02,923
+So the average buyer since that low is now slightly underwater.
+
+74
+00:04:02,923 --> 00:04:05,959
+If price gets back above 3,994, those buyers
+
+75
+00:04:05,959 --> 00:04:09,223
+are back in profit and tend to hold.
+
+76
+00:04:09,223 --> 00:04:12,923
+If price stays below, some of them start getting out.
+
+77
+00:04:12,923 --> 00:04:16,723
+One rule: anchor from an event that actually mattered.
+
+78
+00:04:16,723 --> 00:04:20,058
+Anchor from random candles and you'll find a line that
+
+79
+00:04:20,058 --> 00:04:23,723
+"works" on every chart, which means it tells you nothing.
+
+80
+00:04:23,723 --> 00:04:26,630
+Gold trades nearly twenty-four hours, but it's really
+
+81
+00:04:26,630 --> 00:04:29,223
+three markets handing off to each other.
+
+82
+00:04:29,223 --> 00:04:32,923
+Asia, roughly midnight to eight in the morning UTC.
+
+83
+00:04:32,923 --> 00:04:38,323
+Usually quieter: lower volume, smaller range, often balance.
+
+84
+00:04:38,323 --> 00:04:41,059
+London, from about eight UTC.
+
+85
+00:04:41,059 --> 00:04:42,323
+Volume jumps.
+
+86
+00:04:42,323 --> 00:04:45,823
+London often tests or breaks the Asian range.
+
+87
+00:04:45,823 --> 00:04:48,157
+New York, from about one p.m.
+
+88
+00:04:48,157 --> 00:04:50,723
+UTC, eight a.m. in New York.
+
+89
+00:04:50,723 --> 00:04:53,348
+US economic data comes out here, and the
+
+90
+00:04:53,348 --> 00:04:56,023
+COMEX gold futures market is at its busiest.
+
+91
+00:04:56,023 --> 00:04:58,823
+Moves either continue or reverse.
+
+92
+00:04:58,823 --> 00:05:02,137
+The busiest window of the whole day is when London and
+
+93
+00:05:02,137 --> 00:05:05,423
+New York are both open, roughly one to four p.m.
+
+94
+00:05:05,423 --> 00:05:05,423
+UTC.
+
+95
+00:05:05,423 --> 00:05:07,938
+That's where a large share of the day's volume
+
+96
+00:05:07,938 --> 00:05:10,223
+prints and many of the biggest moves start.
+
+97
+00:05:10,223 --> 00:05:14,523
+These times shift by an hour when daylight saving changes, and they're approximate.
+
+98
+00:05:14,523 --> 00:05:16,434
+What matters is the handoff: each session
+
+99
+00:05:16,434 --> 00:05:18,345
+reacts to what the previous one built.
+
+100
+00:05:19,445 --> 00:05:24,345
+Instead of one profile for the whole day, build one per session.
+
+101
+00:05:24,345 --> 00:05:26,945
+Each gets its own POC and value area.
+
+102
+00:05:26,945 --> 00:05:29,379
+Here's Asia:
+
+103
+00:05:29,379 --> 00:05:34,445
+POC 3,996, value area 3,992 to 4,000.
+
+104
+00:05:34,445 --> 00:05:39,545
+London opens and pushes above 4,000, Asia's value area high.
+
+105
+00:05:39,545 --> 00:05:41,145
+Two possibilities.
+
+106
+00:05:41,145 --> 00:05:44,453
+If price holds above 4,000 and volume starts building
+
+107
+00:05:44,453 --> 00:05:47,445
+up there, the market is accepting higher prices.
+
+108
+00:05:47,445 --> 00:05:49,645
+That's a sign the move can continue.
+
+109
+00:05:49,645 --> 00:05:53,405
+If price pokes above 4,000 and quickly falls
+
+110
+00:05:53,405 --> 00:05:56,745
+back inside 3,992 to 4,000, that's rejection.
+
+111
+00:05:56,745 --> 00:06:00,053
+And a rejected break often travels all the way
+
+112
+00:06:00,053 --> 00:06:03,045
+to the other side of value, toward 3,992.
+
+113
+00:06:03,045 --> 00:06:08,845
+That's the same acceptance-versus-rejection logic from Episode 1, applied session by session.
+
+114
+00:06:08,845 --> 00:06:10,045
+Here it holds:
+
+115
+00:06:10,045 --> 00:06:13,845
+London builds value around 4,004 to 4,008.
+
+116
+00:06:13,845 --> 00:06:16,445
+Now London's levels become New York's map.
+
+117
+00:06:16,445 --> 00:06:18,145
+One important difference.
+
+118
+00:06:18,145 --> 00:06:21,645
+While a session is still running, its profile is developing.
+
+119
+00:06:21,645 --> 00:06:23,645
+The POC moves around.
+
+120
+00:06:23,645 --> 00:06:28,045
+Once the session ends, the profile is closed and those levels are fixed.
+
+121
+00:06:28,045 --> 00:06:30,245
+Treat closed levels as levels.
+
+122
+00:06:30,245 --> 00:06:33,245
+Don't treat a developing POC as a fixed level.
+
+123
+00:06:33,245 --> 00:06:36,545
+For each session, the first hour gets special attention.
+
+124
+00:06:36,545 --> 00:06:40,270
+In Market Profile terms, the first two thirty-minute periods,
+
+125
+00:06:40,270 --> 00:06:44,045
+A and B, form the initial balance, or IB.
+
+126
+00:06:44,045 --> 00:06:47,645
+It's the first agreement between buyers and sellers for that session.
+
+127
+00:06:47,645 --> 00:06:49,845
+Everything after is measured against it.
+
+128
+00:06:49,845 --> 00:06:52,251
+New York's IB here:
+
+129
+00:06:52,251 --> 00:06:53,845
+4,002 to 4,010.
+
+130
+00:06:53,845 --> 00:06:58,445
+If price later trades outside the IB, that's called range extension.
+
+131
+00:06:58,445 --> 00:07:00,925
+It means new participants arrived and pushed one
+
+132
+00:07:00,925 --> 00:07:03,145
+side harder than in the first hour.
+
+133
+00:07:03,145 --> 00:07:06,745
+Here, in period E, price trades 4,013.
+
+134
+00:07:06,745 --> 00:07:08,345
+Range extension up.
+
+135
+00:07:08,345 --> 00:07:10,710
+How many times and in which direction the range extends
+
+136
+00:07:10,710 --> 00:07:13,076
+is what tells you what kind of day it is.
+
+137
+00:07:14,176 --> 00:07:17,076
+Three day types cover most sessions.
+
+138
+00:07:17,076 --> 00:07:17,076
+Normal day.
+
+139
+00:07:17,076 --> 00:07:22,676
+A wide initial balance, and price stays mostly inside it all day.
+
+140
+00:07:22,676 --> 00:07:24,576
+Little or no extension.
+
+141
+00:07:24,576 --> 00:07:26,276
+Fat profile in the middle.
+
+142
+00:07:26,276 --> 00:07:29,376
+Fading the edges tends to work.
+
+143
+00:07:29,376 --> 00:07:29,376
+Trend day.
+
+144
+00:07:29,376 --> 00:07:34,601
+A narrow initial balance, then price keeps extending in one
+
+145
+00:07:34,601 --> 00:07:39,876
+direction, new letters stepping higher, or lower, period after period.
+
+146
+00:07:39,876 --> 00:07:44,776
+The profile is long and thin, and the close is near the extreme.
+
+147
+00:07:44,776 --> 00:07:48,110
+The single most expensive mistake on a trend
+
+148
+00:07:48,110 --> 00:07:51,076
+day is fading it again and again.
+
+149
+00:07:51,076 --> 00:07:51,076
+Neutral day.
+
+150
+00:07:51,076 --> 00:07:57,476
+The IB breaks on both sides, up and down, but neither side holds.
+
+151
+00:07:57,476 --> 00:08:00,076
+The close ends up back near the middle.
+
+152
+00:08:00,076 --> 00:08:03,476
+Lots of movement, no winner.
+
+153
+00:08:03,476 --> 00:08:06,576
+You won't always know at ten a.m. which one you're in.
+
+154
+00:08:06,576 --> 00:08:12,076
+But a narrow IB plus one-sided extension should make you stop fading.
+
+155
+00:08:12,076 --> 00:08:17,276
+A wide IB with failed extensions should make you stop chasing.
+
+156
+00:08:17,276 --> 00:08:19,451
+How the session opens is often the
+
+157
+00:08:19,451 --> 00:08:21,676
+first clue about which day you're in.
+
+158
+00:08:21,676 --> 00:08:25,303
+Open drive: price opens at 4,005 and goes straight
+
+159
+00:08:25,303 --> 00:08:28,576
+one way, never coming back to the open.
+
+160
+00:08:28,576 --> 00:08:30,776
+Strong conviction.
+
+161
+00:08:30,776 --> 00:08:35,759
+Open test drive: price first tests one direction, say down to 4,001,
+
+162
+00:08:35,759 --> 00:08:40,376
+finds no follow-through, then turns and drives hard the other way.
+
+163
+00:08:40,376 --> 00:08:43,976
+The test cleared one side out before the real move.
+
+164
+00:08:43,976 --> 00:08:47,675
+Open rejection reverse: price goes one way, gets rejected, and
+
+165
+00:08:47,675 --> 00:08:51,054
+comes back through the open to the other side.
+
+166
+00:08:51,054 --> 00:08:53,276
+Less conviction than a drive.
+
+167
+00:08:53,276 --> 00:08:55,187
+Open auction: no urgency.
+
+168
+00:08:55,187 --> 00:08:57,576
+Price rotates around the open.
+
+169
+00:08:57,576 --> 00:08:59,776
+Often the start of a range day.
+
+170
+00:08:59,776 --> 00:09:02,376
+These are clues, not guarantees.
+
+171
+00:09:02,376 --> 00:09:05,076
+An open drive raises the chances of a trend day.
+
+172
+00:09:05,076 --> 00:09:05,808
+It doesn't promise one.
+
+173
+00:09:06,908 --> 00:09:08,223
+Practice round.
+
+174
+00:09:08,223 --> 00:09:10,208
+Three quick situations.
+
+175
+00:09:10,208 --> 00:09:13,608
+Pause the video, answer, then check.
+
+176
+00:09:13,608 --> 00:09:15,007
+Scenario one.
+
+177
+00:09:15,007 --> 00:09:17,908
+VWAP is at 4,004.
+
+178
+00:09:17,908 --> 00:09:21,276
+All morning price holds above it, around
+
+179
+00:09:21,276 --> 00:09:24,708
+4,011, and every pullback stops near 4,005.
+
+180
+00:09:24,708 --> 00:09:28,937
+Who's in control, and where would they likely add?
+
+181
+00:09:31,389 --> 00:09:32,208
+Buyers.
+
+182
+00:09:32,208 --> 00:09:36,238
+Price keeps holding above the average, and the pullbacks
+
+183
+00:09:36,238 --> 00:09:39,908
+toward VWAP are where the in-control side adds.
+
+184
+00:09:39,908 --> 00:09:39,908
+Scenario two.
+
+185
+00:09:39,908 --> 00:09:46,208
+New York's initial balance is 4,002 to 4,010.
+
+186
+00:09:46,208 --> 00:09:53,308
+Price extends to 4,013, then 4,017, then 4,021, and closes near the high.
+
+187
+00:09:53,308 --> 00:09:55,483
+What kind of day is it?
+
+188
+00:09:58,028 --> 00:09:58,808
+A trend day.
+
+189
+00:09:58,808 --> 00:10:02,568
+A narrow IB, then one-sided extension, period after
+
+190
+00:10:02,568 --> 00:10:06,008
+period, and a close near the extreme.
+
+191
+00:10:06,008 --> 00:10:07,808
+Don't fade it.
+
+192
+00:10:07,808 --> 00:10:07,808
+Scenario three.
+
+193
+00:10:07,808 --> 00:10:14,108
+Asia's value area is 3,992 to 4,000.
+
+194
+00:10:14,108 --> 00:10:20,008
+London pokes up to 4,003, then falls back to 3,998 within minutes.
+
+195
+00:10:20,008 --> 00:10:22,974
+Where is price more likely to travel?
+
+196
+00:10:25,714 --> 00:10:26,408
+Toward 3,992.
+
+197
+00:10:26,408 --> 00:10:30,377
+That was a rejected break, and a rejected break
+
+198
+00:10:30,377 --> 00:10:34,108
+often travels to the other side of value.
+
+199
+00:10:34,108 --> 00:10:36,829
+If you got all three, you can already read a session
+
+200
+00:10:36,829 --> 00:10:39,508
+better than most people who just stare at the chart.
+
+201
+00:10:39,508 --> 00:10:41,208
+Two honest notes.
+
+202
+00:10:41,208 --> 00:10:44,040
+On spot gold and forex, VWAP and session profiles
+
+203
+00:10:44,040 --> 00:10:46,608
+are built on tick volume, so they're estimates.
+
+204
+00:10:46,608 --> 00:10:49,133
+For exact levels, use the futures data and adjust
+
+205
+00:10:49,133 --> 00:10:51,708
+for the basis, as we covered in Episode 3.
+
+206
+00:10:51,708 --> 00:10:55,308
+And session times are approximate and shift with daylight saving.
+
+207
+00:10:55,308 --> 00:10:58,708
+Use your platform's session settings, and stay consistent.
+
+208
+00:10:58,708 --> 00:10:58,708
+Recap.
+
+209
+00:10:58,708 --> 00:11:02,208
+VWAP is the volume-weighted average price.
+
+210
+00:11:02,208 --> 00:11:05,408
+Above it, buyers are in control; below it, sellers.
+
+211
+00:11:05,408 --> 00:11:08,008
+Bands measure stretch, not reversal.
+
+212
+00:11:08,008 --> 00:11:09,909
+Anchored VWAP tells you whether everyone since
+
+213
+00:11:09,909 --> 00:11:11,810
+a key moment is winning or losing.
+
+214
+00:11:12,910 --> 00:11:16,385
+Each session builds its own profile, and the
+
+215
+00:11:16,385 --> 00:11:19,910
+previous session's levels are the next session's map.
+
+216
+00:11:19,910 --> 00:11:22,910
+The first hour forms the initial balance.
+
+217
+00:11:22,910 --> 00:11:27,074
+Range extension, and how the session opened, help you tell a
+
+218
+00:11:27,074 --> 00:11:30,910
+normal day from a trend day from a neutral day.
+
+219
+00:11:30,910 --> 00:11:35,683
+Next episode, we finally go inside the candle:
+
+220
+00:11:35,683 --> 00:11:39,910
+footprint charts, delta, cumulative delta, and divergence.
+
+221
+00:11:39,910 --> 00:11:42,711
+Education only, not financial advice.
+

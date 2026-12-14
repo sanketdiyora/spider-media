@@ -1,0 +1,39 @@
+A fund buys twenty thousand ounces of gold. That evening the desk head asks one question: "Did you buy better than VWAP?" If big money judges itself against one line, you should know where that line is, and what the sessions and the first hour are telling you.
+
+Episode 5 of "Order Flow, Properly", a complete English course on reading order flow, explained with gold futures examples near 4000.
+
+In this episode:
+• What VWAP actually is, with the math worked through
+• Reading price above, below and around VWAP
+• VWAP bands: stretch, not reversal
+• Anchored VWAP from events that mattered
+• Asia, London and New York, and the overlap
+• Session profiles: the previous session's levels are the next session's map
+• Initial balance and range extension
+• Day types (normal, trend, neutral) and opening types
+• Practice round: pause and answer 3 scenarios
+
+Chapters:
+0:00 Did you beat VWAP?
+0:33 What VWAP actually is
+1:43 Reading price against VWAP
+2:39 VWAP bands: stretch, not reversal
+3:29 Anchored VWAP
+4:23 The three sessions
+5:19 Session profiles: one map per session
+6:33 Initial balance and range extension
+7:14 Day types: normal, trend, neutral
+8:17 Opening types: the earliest clue
+9:06 Practice round
+10:39 Honest notes and recap
+
+Previous: Episode 4, Volume Profile & Market Profile: https://youtu.be/IggwnH_09YA
+Next: Episode 6, Footprint & Delta.
+
+Instagram: https://www.instagram.com/spider.trades/
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+
+Charts are illustrative, not live market data. Session times are approximate.
+For educational purposes only. This is not financial advice. Trading involves risk of loss.
+
+#OrderFlow #VWAP #GoldTrading #DayTrading #MarketProfile
