@@ -1,0 +1,236 @@
+[
+ {
+  "name": "ofen06p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Two green candles. Same open, same close. In the first one, buyers smashed through every offer. In the second, buyers barely did anything. Sellers just stepped away."
+   ],
+   [
+    "calm, clear teacher",
+    "On a normal chart, these are the same candle. Today we open the candle up and read what's inside: the tape, the footprint, and the one number that tells you who was in a hurry, delta."
+   ],
+   [
+    "calm, clear teacher",
+    "Time and sales, also called the tape, is a list of every trade that happened. Each line has four things: time, price, size, and side."
+   ],
+   [
+    "calm, clear teacher",
+    "Side is the important one. If a trade happens at the ask, a buyer used a market order: they were in a hurry to buy. We colour it green. If it happens at the bid, a seller used a market order: in a hurry to sell. Red. Remember Episode 2: the order book shows who's waiting. The tape shows what actually traded."
+   ],
+   [
+    "calm, clear teacher",
+    "Most lines are small: one, two, five contracts. Occasionally a line is fifty times bigger than normal. That's a big print, and it gets attention. But be careful. Large players usually split their orders into small pieces precisely so they don't print big. So a stream of medium prints hitting the same price again and again often tells you more than one big print."
+   ],
+   [
+    "calm, clear teacher",
+    "The speed of the tape matters too. A slow tape, a line every few seconds: low interest. A fast tape with price moving: one side is winning and eating through the book. Moves like this often have some follow-through."
+   ],
+   [
+    "calm, clear teacher",
+    "A fast tape with price not moving: lots of buying, say, but price stuck at 4,010. Somebody's limit orders up there are absorbing everything. We'll dig into that in Episode 7. The problem: in a fast market, thousands of lines a minute. Nobody can read that. So we organise it."
+   ]
+  ]
+ },
+ {
+  "name": "ofen06p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "A footprint takes everything the tape printed during one candle and adds it up at each price. Each row shows two numbers. The left number is volume traded at the bid: aggressive sellers. The right number is volume traded at the ask: aggressive buyers. Left sells, right buys."
+   ],
+   [
+    "calm, clear teacher",
+    "Row 4,002 reads 120 by 260. At 4,002, aggressive sellers did 120 contracts and aggressive buyers did 260. Buyers were heavier at that price."
+   ],
+   [
+    "calm, clear teacher",
+    "One note on these rows. Gold futures tick in ten-cent steps, so a real footprint has ten rows per dollar. Here we've grouped them into one-dollar rows so you can read them. Most platforms let you choose this grouping, and your choice changes how the numbers look, so keep it consistent."
+   ],
+   [
+    "calm, clear teacher",
+    "There are three common ways to show the same data. Bid by ask, like this. Delta per row: ask minus bid. Row 4,002 is plus 140. Volume per row: bid plus ask. Row 4,002 is 380. Same information, three views. Start with bid by ask; it hides the least. Read every footprint candle in the same three steps."
+   ],
+   [
+    "calm, clear teacher",
+    "Step one: where's the POC? The row with the most total volume. Here it's 4,002 with 380. That's where this candle did most of its business. Not at the top, not at the bottom: in the middle."
+   ],
+   [
+    "calm, clear teacher",
+    "Step two: what's the candle's delta? Add the right column: 30, 120, 260, 150, 95. That's 655. Add the left column: 80, 90, 120, 60, 40. That's 390. Delta: 655 minus 390, plus 265. Aggressive buyers led this candle."
+   ],
+   [
+    "calm, clear teacher",
+    "Step three: who won the extremes? The top row, 4,004, reads 80 by 30. Sellers were heavier right at the high. So even inside a green, positive-delta candle, buyers ran out of steam at the top. That's exactly what a normal candle hides. And never judge one footprint candle alone. Read it with the candles around it and the level it's at."
+   ]
+  ]
+ },
+ {
+  "name": "ofen06p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Delta is ask volume minus bid volume. Aggressive buying minus aggressive selling. It tells you who was more in a hurry."
+   ],
+   [
+    "calm, clear teacher",
+    "Positive delta: aggressive buyers dominated. Negative: aggressive sellers. Near zero: a fair fight. Now a mistake almost everyone makes: confusing volume with pressure. Candle P: 1,000 contracts traded. Ask 510, bid 490. Delta plus 20. Huge volume, almost no pressure."
+   ],
+   [
+    "calm, clear teacher",
+    "Candle Q: only 400 contracts. Ask 350, bid 50. Delta plus 300. Small volume, heavy pressure. More volume does not mean more force. Delta tells you the direction of the force."
+   ],
+   [
+    "calm, clear teacher",
+    "And one more: positive delta doesn't mean price must go up. Aggressive buyers can be fully absorbed by a big passive seller, and price goes nowhere, or down. That gap between effort and result is one of the most important things in order flow. Hold on to it; Episode 7 is built on it."
+   ],
+   [
+    "calm, clear teacher",
+    "One bar of delta tells one candle's story. To see the whole session, add them up as you go. That running total is cumulative delta, or CVD. Six candles with deltas: plus 265, plus 120, minus 80, plus 150, minus 40, plus 200. Running total: 265, 385, 305, 455, 415, 615. That's the CVD line."
+   ],
+   [
+    "calm, clear teacher",
+    "Most platforms reset CVD to zero at the start of each session or day. You can also anchor it from a specific point, like a major high or low, just like the anchored VWAP in Episode 5."
+   ],
+   [
+    "calm, clear teacher",
+    "Now put CVD under price. Price making higher highs and CVD making higher highs: buyers are genuinely driving the move. Healthy trend. Price and CVD going different directions: something is off. That's divergence."
+   ]
+  ]
+ },
+ {
+  "name": "ofen06p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Bearish divergence. Price makes a high at 4,010, then a higher high at 4,022. But CVD was plus 1,200 at the first high and only plus 800 at the second. Price went higher with fewer aggressive buyers. Maybe sellers just stepped aside, maybe buyers are tiring. Either way, the push is weakening."
+   ],
+   [
+    "calm, clear teacher",
+    "Bullish divergence is the mirror. Price lows at 3,960, then 3,948. CVD was minus 900, then only minus 500. Price went lower with fewer aggressive sellers."
+   ],
+   [
+    "calm, clear teacher",
+    "And there's hidden divergence, which shows up inside a trend. Uptrend, pullback. Price's first pullback low was 3,970; the next one holds higher at 3,980. But CVD dropped from minus 300 to minus 700. Sellers pushed harder, and price still made a higher low. Somebody was quietly buying underneath. That's a sign the trend wants to continue."
+   ],
+   [
+    "calm, clear teacher",
+    "The key point: a divergence is a warning, not an entry. Three cases. Two work. One doesn't. Honestly. Case one. Bearish divergence at yesterday's high, 4,022. Nothing happens for a while. Then price breaks its own last swing low at 4,008. That's the confirmation. The drop starts there and runs to 3,990."
+   ],
+   [
+    "calm, clear teacher",
+    "Case two. Bullish divergence at the value area low, 3,948. Price makes a new low, but aggressive sellers are fading. Price climbs back into value and travels to the POC at 3,965."
+   ],
+   [
+    "calm, clear teacher",
+    "Case three. A strong trend day. Three bearish divergences in a row, each one looking like \"this is the top\". Price keeps going, from 4,010 to 4,060. Anyone selling every divergence got stopped out three times."
+   ],
+   [
+    "calm, clear teacher",
+    "So when is divergence worth acting on? When it forms at a level that matters: yesterday's high or low, the edge of value, a major reference. When price confirms it, for example by breaking its own last swing. And not on a strong trend day, or around big news, where divergences fail constantly."
+   ]
+  ]
+ },
+ {
+  "name": "ofen06p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check. Scenario one. A footprint candle. Add up the ask column and you get 420. The bid column adds up to 180. What's the candle's delta? Plus 240. Ask minus bid: 420 minus 180. Aggressive buyers led this candle."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario two. Price makes a high at 4,020, then a higher high at 4,030. CVD was plus 900 at the first high, and only plus 500 at the second. What is this? Bearish divergence. Price went higher with fewer aggressive buyers. It's a warning, not an entry. Wait for a level and confirmation."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario three. Candle A traded 2,000 contracts with a delta of plus 40. Candle B traded only 500 contracts with a delta of plus 350. Which one shows more buying pressure?"
+   ],
+   [
+    "calm, clear teacher",
+    "Candle B. More volume doesn't mean more force. Delta shows the direction of the force. If you got all three, you can already read inside a candle better than most people who only look at its colour."
+   ],
+   [
+    "calm, clear teacher",
+    "Everything in this episode needs real trade data: every trade, its size, and whether it hit the bid or the ask. That comes from an exchange."
+   ],
+   [
+    "calm, clear teacher",
+    "Spot gold and spot forex don't have one central exchange, so there's no true tape, no true footprint and no true delta. Tools on MT5 and similar platforms estimate it: if price ticked up, they count it as buying; down, as selling. That can be a useful approximation. It is not the real thing, and a divergence built on estimated delta is an estimate of an estimate."
+   ],
+   [
+    "calm, clear teacher",
+    "For real footprint and delta on gold, use gold futures, GC or MGC, and shift levels by the basis as in Episode 3."
+   ]
+  ]
+ },
+ {
+  "name": "ofen06p5",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Recap. The tape lists every trade. At the ask, an aggressive buyer; at the bid, an aggressive seller."
+   ],
+   [
+    "calm, clear teacher",
+    "A footprint adds the tape up by price inside each candle: bid on the left, ask on the right."
+   ],
+   [
+    "calm, clear teacher",
+    "Read each footprint candle in three steps: POC, delta, extremes."
+   ],
+   [
+    "calm, clear teacher",
+    "Delta is ask minus bid. It measures urgency, and high volume doesn't mean high pressure."
+   ],
+   [
+    "calm, clear teacher",
+    "CVD is the running total. Price and CVD together means a healthy move. When they split, that's divergence: a warning that needs a level and confirmation."
+   ],
+   [
+    "calm, clear teacher",
+    "Next episode: what happens when effort and result don't match. Imbalances, stacked imbalances, absorption and exhaustion."
+   ],
+   [
+    "calm, clear teacher",
+    "Education only, not financial advice."
+   ]
+  ]
+ }
+]
