@@ -1,0 +1,80 @@
+[
+ {
+  "name": "ofen06p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Two green candles. Same open, same close. In the first one, buyers smashed through every offer. In the second, buyers barely did anything. Sellers just stepped away."
+   ],
+   [
+    "calm, clear teacher",
+    "On a normal chart, these are the same candle. Today we open the candle up and read what's inside: the tape, the footprint, and the one number that tells you who was in a hurry, delta."
+   ],
+   [
+    "calm, clear teacher",
+    "Time and sales, also called the tape, is a list of every trade that happened. Each line has four things: time, price, size, and side."
+   ],
+   [
+    "calm, clear teacher",
+    "Side is the important one. If a trade happens at the ask, a buyer used a market order: they were in a hurry to buy. We colour it green. If it happens at the bid, a seller used a market order: in a hurry to sell. Red. Remember Episode 2: the order book shows who's waiting. The tape shows what actually traded."
+   ],
+   [
+    "calm, clear teacher",
+    "Most lines are small: one, two, five contracts. Occasionally a line is fifty times bigger than normal. That's a big print, and it gets attention. But be careful. Large players usually split their orders into small pieces precisely so they don't print big. So a stream of medium prints hitting the same price again and again often tells you more than one big print."
+   ],
+   [
+    "calm, clear teacher",
+    "The speed of the tape matters too. A slow tape, a line every few seconds: low interest. A fast tape with price moving: one side is winning and eating through the book. Moves like this often have some follow-through."
+   ],
+   [
+    "calm, clear teacher",
+    "A fast tape with price not moving: lots of buying, say, but price stuck at 4,010. Somebody's limit orders up there are absorbing everything. We'll dig into that in Episode 7. The problem: in a fast market, thousands of lines a minute. Nobody can read that. So we organise it."
+   ]
+  ]
+ },
+ {
+  "name": "ofen06p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Bearish divergence. Price makes a high at 4,010, then a higher high at 4,022. But CVD was plus 1,200 at the first high and only plus 800 at the second. Price went higher with fewer aggressive buyers. Maybe sellers just stepped aside, maybe buyers are tiring. Either way, the push is weakening."
+   ],
+   [
+    "calm, clear teacher",
+    "Bullish divergence is the mirror. Price lows at 3,960, then 3,948. CVD was minus 900, then only minus 500. Price went lower with fewer aggressive sellers."
+   ],
+   [
+    "calm, clear teacher",
+    "And there's hidden divergence, which shows up inside a trend. Uptrend, pullback. Price's first pullback low was 3,970; the next one holds higher at 3,980. But CVD dropped from minus 300 to minus 700. Sellers pushed harder, and price still made a higher low. Somebody was quietly buying underneath. That's a sign the trend wants to continue."
+   ],
+   [
+    "calm, clear teacher",
+    "The key point: a divergence is a warning, not an entry. Three cases. Two work. One doesn't. Honestly. Case one. Bearish divergence at yesterday's high, 4,022. Nothing happens for a while. Then price breaks its own last swing low at 4,008. That's the confirmation. The drop starts there and runs to 3,990."
+   ],
+   [
+    "calm, clear teacher",
+    "Case two. Bullish divergence at the value area low, 3,948. Price makes a new low, but aggressive sellers are fading. Price climbs back into value and travels to the POC at 3,965."
+   ],
+   [
+    "calm, clear teacher",
+    "Case three. A strong trend day. Three bearish divergences in a row, each one looking like \"this is the top\". Price keeps going, from 4,010 to 4,060. Anyone selling every divergence got stopped out three times."
+   ],
+   [
+    "calm, clear teacher",
+    "So when is divergence worth acting on? When it forms at a level that matters: yesterday's high or low, the edge of value, a major reference. When price confirms it, for example by breaking its own last swing. And not on a strong trend day, or around big news, where divergences fail constantly."
+   ]
+  ]
+ }
+]
