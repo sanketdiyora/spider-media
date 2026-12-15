@@ -1,0 +1,928 @@
+1
+00:00:04,200 --> 00:00:06,085
+Two green candles.
+
+2
+00:00:06,085 --> 00:00:08,600
+Same open, same close.
+
+3
+00:00:08,600 --> 00:00:12,200
+In the first one, buyers smashed through every offer.
+
+4
+00:00:12,200 --> 00:00:15,200
+In the second, buyers barely did anything.
+
+5
+00:00:15,200 --> 00:00:17,800
+Sellers just stepped away.
+
+6
+00:00:17,800 --> 00:00:20,700
+On a normal chart, these are the same candle.
+
+7
+00:00:20,700 --> 00:00:24,183
+Today we open the candle up and read what's
+
+8
+00:00:24,183 --> 00:00:27,666
+inside: the tape, the footprint, and the one number
+
+9
+00:00:27,666 --> 00:00:31,150
+that tells you who was in a hurry, delta.
+
+10
+00:00:34,479 --> 00:00:37,183
+Time and sales, also called the tape, is
+
+11
+00:00:37,183 --> 00:00:39,600
+a list of every trade that happened.
+
+12
+00:00:39,600 --> 00:00:45,600
+Each line has four things: time, price, size, and side.
+
+13
+00:00:45,600 --> 00:00:47,600
+Side is the important one.
+
+14
+00:00:47,600 --> 00:00:50,554
+If a trade happens at the ask, a buyer used
+
+15
+00:00:50,554 --> 00:00:53,509
+a market order: they were in a hurry to buy.
+
+16
+00:00:54,600 --> 00:00:54,600
+We colour it green.
+
+17
+00:00:54,600 --> 00:00:58,041
+If it happens at the bid, a seller used
+
+18
+00:00:58,041 --> 00:01:01,600
+a market order: in a hurry to sell.
+
+19
+00:01:01,600 --> 00:01:01,600
+Red.
+
+20
+00:01:01,600 --> 00:01:05,600
+Remember Episode 2: the order book shows who's waiting.
+
+21
+00:01:05,600 --> 00:01:08,600
+The tape shows what actually traded.
+
+22
+00:01:08,600 --> 00:01:13,600
+Most lines are small: one, two, five contracts.
+
+23
+00:01:13,600 --> 00:01:16,600
+Occasionally a line is fifty times bigger than normal.
+
+24
+00:01:16,600 --> 00:01:19,600
+That's a big print, and it gets attention.
+
+25
+00:01:19,600 --> 00:01:20,600
+But be careful.
+
+26
+00:01:20,600 --> 00:01:23,773
+Large players usually split their orders into small
+
+27
+00:01:23,773 --> 00:01:26,600
+pieces precisely so they don't print big.
+
+28
+00:01:26,600 --> 00:01:30,240
+So a stream of medium prints hitting the same price again
+
+29
+00:01:30,240 --> 00:01:33,600
+and again often tells you more than one big print.
+
+30
+00:01:33,600 --> 00:01:35,600
+The speed of the tape matters too.
+
+31
+00:01:35,600 --> 00:01:39,600
+A slow tape, a line every few seconds: low interest.
+
+32
+00:01:39,600 --> 00:01:42,731
+A fast tape, and the price is moving fast too:
+
+33
+00:01:42,731 --> 00:01:45,600
+one side is winning and eating through the book.
+
+34
+00:01:45,600 --> 00:01:48,600
+Moves like this often have some follow-through.
+
+35
+00:01:48,600 --> 00:01:52,075
+A fast tape with price not moving: lots
+
+36
+00:01:52,075 --> 00:01:55,600
+of buying, say, but price stuck at 4,010.
+
+37
+00:01:55,600 --> 00:01:58,600
+Somebody's limit orders up there are absorbing everything.
+
+38
+00:01:58,600 --> 00:02:00,600
+We'll dig into that in Episode 7.
+
+39
+00:02:00,600 --> 00:02:04,600
+The problem: in a fast market, thousands of lines a minute.
+
+40
+00:02:04,600 --> 00:02:06,600
+Nobody can read that.
+
+41
+00:02:06,600 --> 00:02:08,141
+So we organise it.
+
+42
+00:02:09,241 --> 00:02:12,656
+A footprint takes everything the tape printed during one
+
+43
+00:02:12,656 --> 00:02:15,741
+candle and adds it up at each price.
+
+44
+00:02:15,741 --> 00:02:17,741
+Each row shows two numbers.
+
+45
+00:02:17,741 --> 00:02:22,041
+The left number is volume traded at the bid: aggressive sellers.
+
+46
+00:02:22,041 --> 00:02:26,541
+The right number is volume traded at the ask: aggressive buyers.
+
+47
+00:02:26,541 --> 00:02:29,541
+Left sells, right buys.
+
+48
+00:02:29,541 --> 00:02:34,041
+Row 4,002 reads 120 by 260.
+
+49
+00:02:34,041 --> 00:02:41,441
+At 4,002, aggressive sellers did 120 contracts and aggressive buyers did 260.
+
+50
+00:02:41,441 --> 00:02:43,741
+Buyers were heavier at that price.
+
+51
+00:02:43,741 --> 00:02:45,641
+One note on these rows.
+
+52
+00:02:45,641 --> 00:02:48,888
+Gold futures tick in ten-cent steps, so a
+
+53
+00:02:48,888 --> 00:02:51,841
+real footprint has ten rows per dollar.
+
+54
+00:02:51,841 --> 00:02:55,741
+Here we've grouped them into one-dollar rows so you can read them.
+
+55
+00:02:55,741 --> 00:02:59,189
+Most platforms let you choose this grouping, and your choice
+
+56
+00:02:59,189 --> 00:03:02,341
+changes how the numbers look, so keep it consistent.
+
+57
+00:03:02,341 --> 00:03:05,341
+There are three common ways to show the same data.
+
+58
+00:03:05,341 --> 00:03:07,641
+Bid by ask, like this.
+
+59
+00:03:07,641 --> 00:03:10,241
+Delta per row: ask minus bid.
+
+60
+00:03:10,241 --> 00:03:13,541
+Row 4,002 is plus 140.
+
+61
+00:03:13,541 --> 00:03:15,841
+Volume per row: bid plus ask.
+
+62
+00:03:15,841 --> 00:03:18,441
+Row 4,002 is 380.
+
+63
+00:03:18,441 --> 00:03:20,641
+Same information, three views.
+
+64
+00:03:20,641 --> 00:03:23,741
+Start with bid by ask; it hides the least.
+
+65
+00:03:23,741 --> 00:03:27,241
+Read every footprint candle in the same three steps.
+
+66
+00:03:27,241 --> 00:03:29,241
+Step one: where's the POC?
+
+67
+00:03:29,241 --> 00:03:31,141
+The row with the most total volume.
+
+68
+00:03:31,141 --> 00:03:33,641
+Here it's 4,002 with 380.
+
+69
+00:03:33,641 --> 00:03:35,741
+That's where this candle did most of its business.
+
+70
+00:03:35,741 --> 00:03:38,841
+Not at the top, not at the bottom: in the middle.
+
+71
+00:03:38,841 --> 00:03:41,041
+Step two: what's the candle's delta?
+
+72
+00:03:41,041 --> 00:03:42,341
+Add the right column:
+
+73
+00:03:42,341 --> 00:03:46,241
+30, 120, 260, 150, 95.
+
+74
+00:03:46,241 --> 00:03:47,741
+That's 655.
+
+75
+00:03:47,741 --> 00:03:49,041
+Add the left column:
+
+76
+00:03:49,041 --> 00:03:52,241
+80, 90, 120, 60, 40.
+
+77
+00:03:52,241 --> 00:03:53,441
+That's 390.
+
+78
+00:03:53,441 --> 00:03:53,441
+Delta:
+
+79
+00:03:53,441 --> 00:03:57,341
+655 minus 390, plus 265.
+
+80
+00:03:57,341 --> 00:03:59,441
+Aggressive buyers led this candle.
+
+81
+00:03:59,441 --> 00:04:02,041
+Step three: who won the extremes?
+
+82
+00:04:02,041 --> 00:04:04,941
+The top row, 4,004, reads 80 by 30.
+
+83
+00:04:04,941 --> 00:04:07,241
+Sellers were heavier right at the high.
+
+84
+00:04:07,241 --> 00:04:09,828
+So even inside a green, positive-delta candle, buyers
+
+85
+00:04:09,828 --> 00:04:12,141
+ran out of steam at the top.
+
+86
+00:04:12,141 --> 00:04:14,441
+That's exactly what a normal candle hides.
+
+87
+00:04:14,441 --> 00:04:17,241
+And never judge one footprint candle alone.
+
+88
+00:04:17,241 --> 00:04:19,163
+Read it with the candles around it and the level it's at.
+
+89
+00:04:20,263 --> 00:04:24,363
+Delta is ask volume minus bid volume.
+
+90
+00:04:24,363 --> 00:04:27,763
+Aggressive buying minus aggressive selling.
+
+91
+00:04:27,763 --> 00:04:30,163
+It tells you who was more in a hurry.
+
+92
+00:04:30,163 --> 00:04:33,563
+Positive delta: aggressive buyers dominated.
+
+93
+00:04:33,563 --> 00:04:36,163
+Negative: aggressive sellers.
+
+94
+00:04:36,163 --> 00:04:39,363
+Near zero: a fair fight.
+
+95
+00:04:39,363 --> 00:04:44,563
+Now a mistake almost everyone makes: confusing volume with pressure.
+
+96
+00:04:44,563 --> 00:04:45,792
+Candle P:
+
+97
+00:04:45,792 --> 00:04:47,963
+1,000 contracts traded.
+
+98
+00:04:47,963 --> 00:04:50,863
+Ask 510, bid 490.
+
+99
+00:04:50,863 --> 00:04:52,563
+Delta plus 20.
+
+100
+00:04:52,563 --> 00:04:56,163
+Huge volume, almost no pressure.
+
+101
+00:04:56,163 --> 00:04:59,563
+Candle Q: only 400 contracts.
+
+102
+00:04:59,563 --> 00:05:02,663
+Ask 350, bid 50.
+
+103
+00:05:02,663 --> 00:05:04,863
+Delta plus 300.
+
+104
+00:05:04,863 --> 00:05:07,763
+Small volume, heavy pressure.
+
+105
+00:05:07,763 --> 00:05:10,163
+More volume does not mean more force.
+
+106
+00:05:10,163 --> 00:05:13,563
+Delta tells you the direction of the force.
+
+107
+00:05:13,563 --> 00:05:18,263
+And one more: positive delta doesn't mean price must go up.
+
+108
+00:05:18,263 --> 00:05:21,581
+Aggressive buyers can be fully absorbed by a big
+
+109
+00:05:21,581 --> 00:05:24,763
+passive seller, and price goes nowhere, or down.
+
+110
+00:05:24,763 --> 00:05:27,136
+That gap between effort and result is one
+
+111
+00:05:27,136 --> 00:05:29,663
+of the most important things in order flow.
+
+112
+00:05:29,663 --> 00:05:33,263
+Hold on to it; Episode 7 is built on it.
+
+113
+00:05:33,263 --> 00:05:36,363
+One bar of delta tells one candle's story.
+
+114
+00:05:36,363 --> 00:05:39,763
+To see the whole session, add them up as you go.
+
+115
+00:05:39,763 --> 00:05:43,963
+That running total is cumulative delta, or CVD.
+
+116
+00:05:43,963 --> 00:05:48,276
+Six candles with deltas: plus 265, plus 120,
+
+117
+00:05:48,276 --> 00:05:52,763
+minus 80, plus 150, minus 40, plus 200.
+
+118
+00:05:52,763 --> 00:05:54,446
+Running total:
+
+119
+00:05:54,446 --> 00:06:00,663
+265, 385, 305, 455, 415, 615.
+
+120
+00:06:00,663 --> 00:06:02,563
+That's the CVD line.
+
+121
+00:06:02,563 --> 00:06:04,588
+Most platforms reset CVD to zero at
+
+122
+00:06:04,588 --> 00:06:06,663
+the start of each session or day.
+
+123
+00:06:06,663 --> 00:06:09,872
+You can also anchor it from a specific point, like a major
+
+124
+00:06:09,872 --> 00:06:12,863
+high or low, just like the anchored VWAP in Episode 5.
+
+125
+00:06:12,863 --> 00:06:15,063
+Now put CVD under price.
+
+126
+00:06:15,063 --> 00:06:18,132
+Price making higher highs and CVD making higher
+
+127
+00:06:18,132 --> 00:06:20,818
+highs: buyers are genuinely driving the move.
+
+128
+00:06:21,663 --> 00:06:21,663
+Healthy trend.
+
+129
+00:06:21,663 --> 00:06:24,963
+Price and CVD going different directions: something is off.
+
+130
+00:06:24,963 --> 00:06:25,785
+That's divergence.
+
+131
+00:06:26,885 --> 00:06:26,885
+Bearish divergence.
+
+132
+00:06:26,885 --> 00:06:33,508
+Price makes a high at 4,010, then a higher high at 4,022.
+
+133
+00:06:33,508 --> 00:06:37,399
+But CVD was plus 1,200 at the first
+
+134
+00:06:37,399 --> 00:06:41,385
+high and only plus 800 at the second.
+
+135
+00:06:41,385 --> 00:06:44,885
+Price went higher with fewer aggressive buyers.
+
+136
+00:06:44,885 --> 00:06:48,885
+Maybe sellers just stepped aside, maybe buyers are tiring.
+
+137
+00:06:48,885 --> 00:06:51,985
+Either way, the push is weakening.
+
+138
+00:06:51,985 --> 00:06:53,985
+Bullish divergence is the mirror.
+
+139
+00:06:53,985 --> 00:06:57,985
+Price lows at 3,960, then 3,948.
+
+140
+00:06:57,985 --> 00:07:01,985
+CVD was minus 900, then only minus 500.
+
+141
+00:07:01,985 --> 00:07:05,985
+Price went lower with fewer aggressive sellers.
+
+142
+00:07:05,985 --> 00:07:09,985
+And there's hidden divergence, which shows up inside a trend.
+
+143
+00:07:09,985 --> 00:07:11,985
+Uptrend, pullback.
+
+144
+00:07:11,985 --> 00:07:18,939
+Price's first pullback low was 3,970; the next one holds higher at 3,980.
+
+145
+00:07:18,939 --> 00:07:22,985
+But CVD dropped from minus 300 to minus 700.
+
+146
+00:07:22,985 --> 00:07:26,985
+Sellers pushed harder, and price still made a higher low.
+
+147
+00:07:26,985 --> 00:07:28,985
+Somebody was quietly buying underneath.
+
+148
+00:07:28,985 --> 00:07:31,985
+That's a sign the trend wants to continue.
+
+149
+00:07:31,985 --> 00:07:35,985
+The key point: a divergence is a warning, not an entry.
+
+150
+00:07:35,985 --> 00:07:37,344
+Three cases.
+
+151
+00:07:37,344 --> 00:07:38,668
+Two work.
+
+152
+00:07:38,668 --> 00:07:39,985
+One doesn't.
+
+153
+00:07:39,985 --> 00:07:40,985
+Honestly.
+
+154
+00:07:40,985 --> 00:07:42,230
+Case one.
+
+155
+00:07:42,230 --> 00:07:45,985
+Bearish divergence at yesterday's high, 4,022.
+
+156
+00:07:45,985 --> 00:07:47,985
+Nothing happens for a while.
+
+157
+00:07:47,985 --> 00:07:50,985
+Then price breaks its own last swing low at 4,008.
+
+158
+00:07:50,985 --> 00:07:52,985
+That's the confirmation.
+
+159
+00:07:52,985 --> 00:07:55,985
+The drop starts there and runs to 3,990.
+
+160
+00:07:55,985 --> 00:07:55,985
+Case two.
+
+161
+00:07:55,985 --> 00:08:00,985
+Bullish divergence at the value area low, 3,948.
+
+162
+00:08:00,985 --> 00:08:03,985
+Price makes a new low, but aggressive sellers are fading.
+
+163
+00:08:03,985 --> 00:08:08,985
+Price climbs back into value and travels to the POC at 3,965.
+
+164
+00:08:08,985 --> 00:08:08,985
+Case three.
+
+165
+00:08:08,985 --> 00:08:11,985
+A strong trend day.
+
+166
+00:08:11,985 --> 00:08:13,916
+Three bearish divergences in a row, each
+
+167
+00:08:13,916 --> 00:08:15,985
+one looking like "this is the top".
+
+168
+00:08:15,985 --> 00:08:19,985
+Price keeps going, from 4,010 to 4,060.
+
+169
+00:08:19,985 --> 00:08:23,985
+Anyone selling every divergence got stopped out three times.
+
+170
+00:08:23,985 --> 00:08:25,985
+So when is divergence worth acting on?
+
+171
+00:08:25,985 --> 00:08:29,116
+When it forms at a level that matters: yesterday's high
+
+172
+00:08:29,116 --> 00:08:31,985
+or low, the edge of value, a major reference.
+
+173
+00:08:31,985 --> 00:08:35,985
+When price confirms it, for example by breaking its own last swing.
+
+174
+00:08:35,985 --> 00:08:38,450
+And not on a strong trend day, or
+
+175
+00:08:38,450 --> 00:08:40,608
+around big news, where divergences fail constantly.
+
+176
+00:08:41,708 --> 00:08:42,948
+Practice round.
+
+177
+00:08:42,948 --> 00:08:44,808
+Three quick situations.
+
+178
+00:08:44,808 --> 00:08:48,108
+Pause the video, answer, then check.
+
+179
+00:08:48,108 --> 00:08:49,428
+Scenario one.
+
+180
+00:08:49,428 --> 00:08:51,408
+A footprint candle.
+
+181
+00:08:51,408 --> 00:08:54,308
+Add up the ask column and you get 420.
+
+182
+00:08:54,308 --> 00:08:56,808
+The bid column adds up to 180.
+
+183
+00:08:56,808 --> 00:08:59,758
+What's the candle's delta?
+
+184
+00:09:02,010 --> 00:09:04,308
+Plus 240.
+
+185
+00:09:04,308 --> 00:09:06,008
+Ask minus bid:
+
+186
+00:09:06,008 --> 00:09:07,708
+420 minus 180.
+
+187
+00:09:07,708 --> 00:09:10,408
+Aggressive buyers led this candle.
+
+188
+00:09:10,408 --> 00:09:10,408
+Scenario two.
+
+189
+00:09:10,408 --> 00:09:17,208
+Price makes a high at 4,020, then a higher high at 4,030.
+
+190
+00:09:17,208 --> 00:09:20,008
+CVD was plus 900 at the first high,
+
+191
+00:09:20,008 --> 00:09:22,508
+and only plus 500 at the second.
+
+192
+00:09:22,508 --> 00:09:24,058
+What is this?
+
+193
+00:09:26,797 --> 00:09:28,908
+Bearish divergence.
+
+194
+00:09:28,908 --> 00:09:31,708
+Price went higher with fewer aggressive buyers.
+
+195
+00:09:31,708 --> 00:09:33,708
+It's a warning, not an entry.
+
+196
+00:09:33,708 --> 00:09:36,508
+Wait for a level and confirmation.
+
+197
+00:09:36,508 --> 00:09:36,508
+Scenario three.
+
+198
+00:09:36,508 --> 00:09:42,308
+Candle A traded 2,000 contracts with a delta of plus 40.
+
+199
+00:09:42,308 --> 00:09:47,308
+Candle B traded only 500 contracts with a delta of plus 350.
+
+200
+00:09:47,308 --> 00:09:50,158
+Which one shows more buying pressure?
+
+201
+00:09:52,755 --> 00:09:54,708
+Candle B.
+
+202
+00:09:54,708 --> 00:09:56,908
+More volume doesn't mean more force.
+
+203
+00:09:56,908 --> 00:09:59,608
+Delta shows the direction of the force.
+
+204
+00:09:59,608 --> 00:10:02,583
+If you got all three, you can already read inside a
+
+205
+00:10:02,583 --> 00:10:05,608
+candle better than most people who only look at its colour.
+
+206
+00:10:05,608 --> 00:10:09,301
+Everything in this episode needs real trade data: every trade, its
+
+207
+00:10:09,301 --> 00:10:12,708
+size, and whether it hit the bid or the ask.
+
+208
+00:10:12,708 --> 00:10:14,508
+That comes from an exchange.
+
+209
+00:10:14,508 --> 00:10:18,583
+Spot gold and spot forex don't have one central exchange, so
+
+210
+00:10:18,583 --> 00:10:22,708
+there's no true tape, no true footprint and no true delta.
+
+211
+00:10:22,708 --> 00:10:26,333
+Tools on MT5 and similar platforms estimate it: if price
+
+212
+00:10:26,333 --> 00:10:30,008
+ticked up, they count it as buying; down, as selling.
+
+213
+00:10:30,008 --> 00:10:32,008
+That can be a useful approximation.
+
+214
+00:10:32,008 --> 00:10:35,297
+It is not the real thing, and a divergence built
+
+215
+00:10:35,297 --> 00:10:38,308
+on estimated delta is an estimate of an estimate.
+
+216
+00:10:38,308 --> 00:10:42,420
+For real footprint and delta on gold, use gold futures, GC or
+
+217
+00:10:42,420 --> 00:10:46,190
+MGC, and shift levels by the basis as in Episode 3.
+
+218
+00:10:47,290 --> 00:10:47,290
+Recap.
+
+219
+00:10:47,290 --> 00:10:50,223
+The tape lists every trade.
+
+220
+00:10:50,223 --> 00:10:56,090
+At the ask, an aggressive buyer; at the bid, an aggressive seller.
+
+221
+00:10:56,090 --> 00:10:59,744
+A footprint adds the tape up by price inside each
+
+222
+00:10:59,744 --> 00:11:03,083
+candle: bid on the left, ask on the right.
+
+223
+00:11:03,083 --> 00:11:05,790
+Read each footprint candle in three steps:
+
+224
+00:11:05,790 --> 00:11:07,780
+POC, delta, extremes.
+
+225
+00:11:07,780 --> 00:11:11,099
+Delta is ask minus bid.
+
+226
+00:11:11,099 --> 00:11:15,977
+It measures urgency, and high volume doesn't mean high pressure.
+
+227
+00:11:15,977 --> 00:11:18,040
+CVD is the running total.
+
+228
+00:11:18,040 --> 00:11:21,015
+Price and CVD together means a healthy move.
+
+229
+00:11:21,015 --> 00:11:24,990
+When they split, that's divergence: a warning that needs a level and confirmation.
+
+230
+00:11:24,990 --> 00:11:30,490
+Next episode: what happens when effort and result don't match.
+
+231
+00:11:30,490 --> 00:11:34,390
+Imbalances, stacked imbalances, absorption and exhaustion.
+
+232
+00:11:34,390 --> 00:11:37,641
+Education only, not financial advice.
+

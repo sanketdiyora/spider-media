@@ -1,0 +1,37 @@
+Two green candles. Same open, same close. In one, buyers smashed through every offer. In the other, sellers simply stepped away. On a normal chart they look identical. Today we open the candle up and read what's inside.
+
+Episode 6 of "Order Flow, Properly", a complete English course on reading order flow, explained with gold futures examples near 4000.
+
+In this episode:
+• Time and sales (the tape): every trade, at the bid or at the ask
+• Big prints, split orders and tape speed
+• The footprint: bid x ask, delta and volume views
+• Reading any footprint candle in three steps: POC, delta, extremes
+• Delta properly: why high volume is not high pressure
+• Cumulative delta (CVD), session and anchored
+• Delta divergence: bearish, bullish and hidden
+• Three cases, including the one that fails
+• Practice round: pause and answer 3 scenarios
+
+Chapters:
+0:00 Same candle, different story
+0:31 The tape: every trade, one line
+2:09 The footprint: the tape, stacked by price
+3:23 Reading a footprint in three steps
+4:20 Delta, properly
+5:33 Cumulative delta (CVD)
+6:26 Delta divergence
+7:35 Three cases, one that fails
+8:41 Practice round
+10:05 Honest data note and recap
+
+Previous: Episode 5, VWAP, Sessions & the First Hour: https://youtu.be/sWfnBrnLZRk
+Next: Episode 7, Imbalance, Absorption & Exhaustion.
+
+Instagram: https://www.instagram.com/spider.trades/
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+
+Charts and footprints are illustrative, not live market data. Spot gold "footprints" on MT5 are estimates from ticks.
+For educational purposes only. This is not financial advice. Trading involves risk of loss.
+
+#OrderFlow #Footprint #CumulativeDelta #GoldTrading #DayTrading
