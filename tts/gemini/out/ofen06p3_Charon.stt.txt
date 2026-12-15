@@ -1,26 +1,38 @@
-   0.0 Bearish Divergence Price makes a high at 4,010, then a higher
+   0.0 Barish Divergence Price makes a high at 4,010, then a higher
    5.2 high at 4,022, but CVD was plus 1,200 at the first high and only plus 800 at the second.
   14.5 Price went higher with fewer aggressive buyers.
-  18.0 Maybe sellers just stepped aside, maybe buyers are tiring, either way the push is weakening.
-  25.2 Bearish Divergence is the mirror. Price lows at 39,60, then 39,48.
-  31.6 CVD was minus 900, then only minus 500. Price went lower with fewer aggressive sellers.
-  39.6 And there's hidden divergence, which shows up inside a trend.
-  43.8 Uptrend, pullback. Price's first pullback low was 39,70.
-  49.0 The next one holds higher at 39,80, but CVD dropped from minus 300 to minus 700.
-  56.8 Sellers pushed harder and Price still made a higher low.
-  60.5 Somebody was quietly buying underneath. That's a sign the trend wants to continue.
-  65.4 The key point, a divergence is a warning, not an entry.
-  70.0 Three cases, two work, one doesn't. Honestly.
-  74.5 Case one, bearish divergence at yesterday's high, 4,022.
-  80.0 Nothing happens for a while. Then Price breaks its own last swing low at 4,008.
-  84.9 That's the confirmation. The drop starts there and runs to 39,90.
-  89.7 Case two, bullish divergence at the value area low, 39,48.
-  94.7 Price makes a new low, but aggressive sellers are fading.
-  97.7 Price climbs back into value and travels to the POC at 39,65.
- 102.8 Case three, a strong trend day. Three bearish divergences in a row.
- 107.3 Each one looking like this is the top. Price keeps going.
- 111.0 From 4,010 to 4,060. Anyone selling every divergence got stopped out three times.
- 117.4 So when is divergence worth acting on? When it forms at a level that matters.
- 121.6 Yesterday's high or low, the edge of value, a major reference.
- 125.4 When Price confirms it, for example, by breaking its own last swing.
- 129.3 And not on a strong trend day or around big news where divergences fail constantly.
+  18.0 Maybe sellers just stepped aside, maybe buyers are tiring.
+  22.0 Either way, the push is weakening.
+  25.1 Barish Divergence is the mirror.
+  27.1 Price lows at 39,60, then 39,48.
+  31.1 CVD was minus 900, then only minus 500.
+  35.1 Price went lower with fewer aggressive sellers.
+  39.1 And there's hidden divergence, which shows up inside a trend.
+  43.1 Uptrend, pullback.
+  45.1 Price's first pullback low was 39,70.
+  49.1 Next one holds higher at 39,80, but CVD dropped from minus 300 to minus 700.
+  56.1 Sellers pushed harder and price still made a higher low.
+  60.1 Somebody was quietly buying underneath.
+  62.1 That's a sign the trend wants to continue.
+  65.1 The key point, a divergence is a warning, not an entry.
+  69.1 Three cases, two work, one doesn't.
+  73.1 Honestly.
+  74.1 Case one, bearish divergence at yesterday's high, 4,022.
+  79.1 Nothing happens for a while.
+  81.1 Then price breaks its own last swing low at 4,008.
+  84.1 That's the confirmation.
+  86.1 The drop starts there and runs to 39,90.
+  89.1 Case two, bullish divergence at the value area low, 39,48.
+  94.1 Price makes a new low, but aggressive sellers are fading.
+  97.1 Price climbs back into value and travels to the POC at 39,65.
+ 102.1 Case three, a strong trend day.
+ 105.1 Three bearish divergences in a row.
+ 107.1 Each one looking like this is the top.
+ 109.1 Price keeps going from 4,010 to 4,060.
+ 113.1 Anyone selling every divergence got stopped out three times.
+ 117.1 So when is divergence worth acting on?
+ 119.1 When it forms at a level that matters.
+ 121.1 Yesterday's higher low, the edge of value, a major reference.
+ 125.1 When price confirms it, for example, by breaking its own last swing
+ 129.1 and not on a strong trend day or around big news
+ 132.1 where divergences fail constantly.

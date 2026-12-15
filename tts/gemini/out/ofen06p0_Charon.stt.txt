@@ -1,49 +1,42 @@
-   0.0 Two green candles.
-   1.7 Same open, same close.
+   0.0 Two green candles, same open, same close.
    4.4 In the first one, buyers smashed through every offer.
    8.0 In the second, buyers barely did anything.
   11.0 Sellers just stepped away.
   13.6 On a normal chart, these are the same candle.
   16.5 Today, we open the candle up and read what's inside.
-  20.2 The tape, the footprint,
-  22.3 and the one number that tells you who was in a hurry,
-  25.4 Delta.
-  27.2 Time and sales, also called the tape,
-  30.4 is a list of every trade that happened.
-  32.8 Each line has four things.
-  34.5 Time, price, size, and side.
-  38.8 Side is the important one.
-  40.8 If a trade happens at the ask,
-  42.6 a buyer used a market order.
-  44.4 They were in a hurry to buy.
-  46.0 We color it green.
-  48.0 If it happens at the bid,
-  49.4 a seller used a market order.
-  51.2 In a hurry to sell.
-  52.7 Red.
-  54.3 Remember episode two.
-  55.9 The order book shows who's waiting.
-  58.3 The tape shows what actually traded.
-  62.0 Most lines are small.
-  63.6 One, two, five contracts.
-  66.2 Occasionally, a line is 50 times bigger than normal.
-  69.4 That's a big print, and it gets attention.
-  71.9 But be careful.
-  73.2 Large players usually split their orders
-  75.3 into small pieces precisely so they don't print big.
-  79.0 So a stream of medium prints
-  80.8 hitting the same price again and again
-  83.0 often tells you more than one big print.
-  86.3 The speed of the tape matters too.
-  88.4 A slow tape, a line every few seconds, low interest.
-  92.2 A fast tape with price not moving,
-  94.6 one side is winning and eating through the book.
-  97.2 Moves like this often have some follow through.
- 100.7 A fast tape with price not moving.
- 102.7 Lots of buying say, but price stuck at 4,010.
- 106.7 Somebody limit orders up there are absorbing everything.
- 110.3 We'll dig into that in episode seven.
- 112.6 The problem?
- 113.5 In a fast market, thousands of lines a minute.
- 116.8 Nobody can read that.
- 118.3 So we organize it.
+  20.2 The tape, the footprint, and the one number
+  23.2 that tells you who was in a hurry, Delta.
+  27.0 Time and sales, also called the tape,
+  30.0 is a list of every trade that happened.
+  32.0 Each line has four things.
+  34.0 Time, price, size, and side.
+  38.0 Side is the important one.
+  40.0 If a trade happens at the ask, a buyer used a market order.
+  44.0 They were in a hurry to buy. We color it green.
+  47.0 If it happens at the bid, a seller used a market order.
+  51.0 In a hurry to sell. Red.
+  54.0 Remember episode two.
+  56.0 The order book shows who's waiting.
+  58.0 The tape shows what actually traded.
+  61.0 Most lines are small.
+  63.0 One, two, five contracts.
+  66.0 Occasionally, a line is 50 times bigger than normal.
+  69.0 That's a big print, and it gets attention.
+  72.0 But be careful.
+  73.0 Large players usually split their orders
+  75.0 into small pieces precisely so they don't print big.
+  79.0 So a stream of medium prints hitting the same price
+  82.0 again and again often tells you more than one big print.
+  86.0 The speed of the tape matters, too.
+  88.0 A slow tape, a line every few seconds, low interest.
+  92.0 A fast tape, and the price is moving fast, too.
+  95.0 One side is winning and eating through the book.
+  98.0 Moves like this often have some follow-through.
+ 101.0 A fast tape with price not moving.
+ 104.0 Lots of buying, say, but price stuck at 4,010.
+ 108.0 Somebody limit orders up there are absorbing everything.
+ 111.0 We'll dig into that in episode 7.
+ 113.0 The problem?
+ 114.0 In a fast market, thousands of lines a minute.
+ 117.0 Nobody can read that.
+ 119.0 So, we organize it.
