@@ -1,0 +1,47 @@
+   0.0 Practice round, three quick situations.
+   3.1 Pause the video, answer, then check.
+   6.4 Scenario one, a footprint candle.
+   9.7 Add up the ask column and you get 420.
+  12.6 The bid column adds up to 180.
+  15.1 What's the candle's delta?
+  18.1 Plus 240.
+  19.4 Ask minus bid, 420 minus 180.
+  22.8 Aggressive buyers led this candle.
+  25.5 Scenario two, price makes a high at 4,020.
+  29.7 Then a higher high at 4,030.
+  32.3 CVD was plus 900 at the first high
+  35.1 and only plus 500 at the second.
+  37.6 What is this?
+  39.2 Bearish divergence.
+  40.8 Price went higher with fewer aggressive buyers.
+  43.6 It's a warning, not an entry.
+  45.6 Wait for a level and confirmation.
+  48.4 Scenario three, candle A traded 2,000 contracts
+  52.1 with a delta of plus 40.
+  54.2 Candle B traded only 500 contracts
+  56.9 with a delta of plus 350.
+  59.2 Which one shows more buying pressure?
+  62.1 Candle B.
+  63.4 More volume doesn't mean more force.
+  65.6 Delta shows the direction of the force.
+  68.3 If you got all three,
+  69.5 you can already read inside a candle
+  71.3 better than most people who only look at its color.
+  74.3 Everything in this episode needs real trade data.
+  77.2 Every trade, its size,
+  79.0 and whether it hit the bid or the ask.
+  81.4 That comes from an exchange.
+  83.2 Spot gold and spot forex
+  84.8 don't have one central exchange.
+  86.9 So there's no true tape, no true footprint,
+  89.7 and no true delta.
+  91.4 Tools on MT5 and similar platforms estimate it.
+  94.7 If price ticked up, they count it as buying,
+  97.1 down as selling.
+  98.7 That can be a useful approximation.
+ 100.7 It is not the real thing.
+ 102.4 And the divergence built on estimated delta
+ 104.8 is an estimate of an estimate.
+ 107.0 For real footprint and delta on gold,
+ 109.1 use gold futures, GC or MGC,
+ 112.4 and shift levels by the basis as in episode three.

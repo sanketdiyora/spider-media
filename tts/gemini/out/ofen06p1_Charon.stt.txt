@@ -1,0 +1,45 @@
+   0.0 The footprint takes everything the tape printed during one candle and adds it up at each price.
+   6.5 Each row shows two numbers.
+   8.5 The left number is volume-traded at the bid, aggressive sellers.
+  12.8 The right number is volume-traded at the ask, aggressive buyers.
+  17.3 Left sells right buys.
+  20.3 Row 4002 reads 120 by 260.
+  24.8 At 4002, aggressive sellers did 120 contracts, and aggressive buyers did 260.
+  32.2 Buyers were heavier at that price.
+  34.5 One note on these rows.
+  36.4 Gold futures tick in 10 cent steps, so a real footprint has 10 rows per dollar.
+  42.6 Here, we've grouped them into $1 rows so you can read them.
+  46.5 Most platforms let you choose this grouping, and your choice changes how the numbers look, so keep it consistent.
+  53.1 There are three common ways to show the same data.
+  56.1 Bid by ask, like this.
+  58.4 Delta per row, ask minus bid.
+  61.0 Row 4002 is plus 140.
+  64.3 Volume per row, bid plus ask.
+  66.6 Row 4002 is 380.
+  69.2 Same information, three views.
+  71.4 Start with bid by ask, it hides the least.
+  74.5 Read every footprint candle in the same three steps.
+  78.0 Step one, where's the POC?
+  80.0 The row with the most total volume.
+  81.9 Here, it's 4002 with 380.
+  84.4 That's where this candle did most of its business.
+  86.5 Not at the top, not at the bottom, in the middle.
+  89.6 Step two, what's the candle's delta?
+  91.8 Add the right column.
+  93.1 30, 120, 260, 150, 95.
+  97.0 That's 655.
+  98.5 Add the left column.
+  99.8 80, 90, 120, 60, 40.
+ 103.0 That's 390.
+ 104.2 Delta 655 minus 390 plus 265.
+ 108.1 Aggressive buyers led this candle.
+ 110.2 Step three,
+ 111.2 who won the extremes?
+ 112.8 The top row, 4004, reads 80 by 30.
+ 115.7 Sellers were heavier right at the high.
+ 118.0 So even inside a green positive delta candle,
+ 120.8 buyers ran out of steam at the top.
+ 122.9 That's exactly what a normal candle hides.
+ 125.2 And never judge one footprint candle alone.
+ 128.0 Read it with the candles around it
+ 129.4 and the level it's at.

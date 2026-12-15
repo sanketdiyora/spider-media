@@ -1,0 +1,8 @@
+   0.0 Recap. The tape lists every trade. At the ask, an aggressive buyer, at the bid, an aggressive seller.
+   8.8 A footprint adds the tape up by price inside each candle.
+  12.7 Bid on the left, ask on the right. Read each footprint candle in three steps.
+  18.5 POC, Delta, extremes. Delta is ask minus bid. It measures urgency.
+  25.8 And high volume doesn't mean high pressure. CVD is the running total. Price and CVD together
+  32.4 means a healthy move. When they split, that's divergence. A warning that needs a level and
+  37.7 confirmation. Next episode, what happens when effort and result don't match?
+  43.2 Imbalances, stacked imbalances, absorption and exhaustion. Education only, not financial advice.

@@ -1,0 +1,44 @@
+   0.0 Delta is ask volume minus bid volume.
+   4.1 Aggressive buying minus aggressive selling.
+   7.5 It tells you who is more in a hurry.
+   9.9 Positive Delta, aggressive buyers dominated.
+  13.3 Negative, aggressive sellers.
+  15.9 Near zero, a fair fight.
+  19.1 Now, a mistake almost everyone makes,
+  21.6 confusing volume with pressure.
+  24.3 Candle P, a thousand contracts traded.
+  27.7 Ask 510, bid 490.
+  30.6 Delta plus 20.
+  32.3 Huge volume, almost no pressure.
+  35.9 Candle Q, only 400 contracts.
+  39.3 Ask 350, bid 50.
+  42.4 Delta plus 300.
+  44.6 Small volume, heavy pressure.
+  47.5 More volume does not mean more force.
+  49.9 Delta tells you the direction of the force.
+  53.3 And one more.
+  54.5 Positive Delta doesn't mean price must go up.
+  58.0 Aggressive buyers can be fully absorbed
+  59.9 by a big passive seller and price goes nowhere or down.
+  64.5 That gap between effort and result
+  66.3 is one of the most important things in order flow.
+  69.4 Hold on to it.
+  70.6 Episode seven is built on it.
+  73.0 One bar of Delta tells one candle's story.
+  76.1 To see the whole session, add them up as you go.
+  79.5 That running total is cumulative Delta or CVD.
+  83.7 Six candles with deltas, plus 265, plus 120,
+  87.9 minus 80, plus 150, minus 40, plus 200.
+  92.5 Running total, 265, 385, 305, 455, 415, 615.
+ 100.4 That's the CVD line.
+ 102.3 Most platforms reset CVD to zero
+ 104.6 at the start of each session or day.
+ 106.4 You can also anchor it from a specific point,
+ 108.3 like a major high or low,
+ 109.7 just like the anchored VWOP in episode five.
+ 112.6 Now put CVD under price.
+ 114.8 Price making higher highs and CVD making higher highs?
+ 118.1 Buyers are genuinely driving the move, healthy trend.
+ 121.4 Price and CVD going different directions,
+ 123.5 something is off.
+ 124.7 That's divergence.
