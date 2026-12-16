@@ -1,0 +1,197 @@
+[
+ {
+  "name": "ofen07p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "In three candles, aggressive sellers dump one thousand two hundred and fifty contracts at 4,000. And price doesn't drop one tick. Not one."
+   ],
+   [
+    "calm, clear teacher",
+    "Someone took the other side of every single one of those contracts. Today is about reading the moments when effort and result don't match, because that's where the market tells you who's really in control."
+   ],
+   [
+    "calm, clear teacher",
+    "An imbalance is a price where one side of the footprint is several times bigger than the other. One side was far more aggressive there. But here's the detail most people get wrong. You don't compare the two numbers on the same row. You compare diagonally."
+   ],
+   [
+    "calm, clear teacher",
+    "Why? At any moment, the best bid and the best ask are one tick apart. When a buyer lifts the offer at 4,003, the person they're up against is the seller sitting one tick below. So the fair comparison is: ask volume at a price against bid volume one row below."
+   ],
+   [
+    "calm, clear teacher",
+    "Let's do it. Ask at 4,003 is 150. Bid one row down, at 4,002, is 30. 150 divided by 30 is 5. Five times. That's a buy imbalance."
+   ],
+   [
+    "calm, clear teacher",
+    "Common thresholds are 300 percent, three times, or 400 percent. We'll use three times. Now check the whole candle, top to bottom. Ask 4,004 is 190 against bid 4,003, 55: about 3.5 times. Yes."
+   ],
+   [
+    "calm, clear teacher",
+    "Ask 4,003, 150, against bid 4,002, 30: 5 times. Yes. Ask 4,002, 140, against bid 4,001, 39: 3.6 times. Yes. Ask 4,001, 130, against bid 4,000, 140: less than one. No. Sell imbalances work the other way: bid at a price against ask one row above."
+   ]
+  ]
+ },
+ {
+  "name": "ofen07p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Three contracts against one is also 300 percent. It means nothing. So always add a minimum-volume filter. For example, only count an imbalance if the bigger side has at least fifty contracts. Set it for the instrument you trade: micro gold needs a different number from full-size gold. Without this filter, you'll see imbalances everywhere and trust none of them."
+   ],
+   [
+    "calm, clear teacher",
+    "A single imbalance can show up anywhere. Three or more in a row is different. That's a stacked imbalance: buyers were aggressive at one price, then the next, then the next. They weren't nibbling. They were pushing."
+   ],
+   [
+    "calm, clear teacher",
+    "In our candle, 4,002, 4,003 and 4,004 are all buy imbalances. That's a stacked buy imbalance, and the zone is 4,002 to 4,004. The sell side mirrors it. Here, bid at 4,011 is 210 and the ask one row above is only 30: seven times. 4,010: 4.2 times. 4,009: 4.3 times. Three in a row: a stacked sell imbalance from 4,009 to 4,011."
+   ],
+   [
+    "calm, clear teacher",
+    "The reason we care: a stacked zone marks where one side committed. When price comes back to it later, that side often defends it again."
+   ],
+   [
+    "calm, clear teacher",
+    "Day one. After the stack forms, price rallies to 4,020. Later it drops back into the zone, around 4,003. It holds there, and price climbs back to 4,018. The buyers who pushed hard there the first time were still there. The zone acted as support."
+   ],
+   [
+    "calm, clear teacher",
+    "Day two. Price comes back to the same zone, and this time goes straight through. On the way down, sell imbalances start printing. The buyers aren't defending anymore. Price falls to 3,994."
+   ],
+   [
+    "calm, clear teacher",
+    "So a stacked imbalance gives you a place to look, not a guarantee. And it gives you an obvious invalidation: if price closes through the far side of the zone, the idea is wrong. Your stop goes beyond the zone, not inside it."
+   ]
+  ]
+ },
+ {
+  "name": "ofen07p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Remember from Episode 2: market orders are aggressive; they're what the footprint counts. Limit orders are passive; they sit and wait. Absorption is when passive limit orders soak up wave after wave of aggressive orders, and price stops moving."
+   ],
+   [
+    "calm, clear teacher",
+    "Three candles. All three lows at 4,000. Bid volume at 4,000: 420, 380, 450. That's 1,250 contracts sold aggressively into one price. Deltas: minus 310, minus 280, minus 330. Total minus 920."
+   ],
+   [
+    "calm, clear teacher",
+    "Four signs at once. Very high volume. Very negative delta. Price stuck at one level. Wicks under the candles. That combination means a large buyer was sitting at 4,000 with limit orders, taking everything."
+   ],
+   [
+    "calm, clear teacher",
+    "Here, the sellers eventually gave up. Price climbed to 4,012. And the sellers who were trapped short at 4,000 had stops above; as those stops triggered, they became buy orders and helped push price higher."
+   ],
+   [
+    "calm, clear teacher",
+    "The idea comes straight from Episode 6: effort and result. Huge effort, no result, means the other side is stronger than it looks. Exhaustion is the opposite situation. Not huge effort with no result: the effort simply runs out."
+   ],
+   [
+    "calm, clear teacher",
+    "A rally climbs to 4,022. Look at the ask volume on the way up, the aggressive buyers at each new price: 190. 150. 35. 9. And at the very top: 4. Each new high attracted fewer buyers. At the top, almost nobody was willing to pay up. When there are no more buyers to lift the offer, price can't go higher, and it falls back to 4,010."
+   ],
+   [
+    "calm, clear teacher",
+    "So absorption is very high volume and price stops. Exhaustion is very low volume and price stops. Different cause, same message: the side that was pushing is no longer winning."
+   ]
+  ]
+ },
+ {
+  "name": "ofen07p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The most expensive mistake with this topic is calling every heavy selling at a level \"absorption\". Sometimes the wall breaks. Same 4,000 level, same heavy selling, and then price closes below and runs to 3,991. That wasn't absorption. That was the start of a breakout."
+   ],
+   [
+    "calm, clear teacher",
+    "So don't buy because you think you see absorption. Wait for proof. The level holds, and the next candle closes back up away from it. Delta flips: after all that negative delta, buyers start winning. And put the stop beyond the level, for example 3,997, not right at 4,000 where everyone else's is."
+   ],
+   [
+    "calm, clear teacher",
+    "And don't use it alone. Absorption and exhaustion mean the most at a level that already matters: the value area low, the POC, a previous stacked zone. Add a delta divergence from Episode 6, and now several independent things agree."
+   ],
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check. Scenario one. Ask volume at 4,006 is 240. Bid volume one row below, at 4,005, is 60. Your threshold is three times, with a minimum of fifty contracts. Is that a buy imbalance?"
+   ],
+   [
+    "calm, clear teacher",
+    "Buy imbalance, four times. 240 divided by 60 is 4, and the bigger side is well above fifty. Scenario two. Price drops to 3,980. Over three candles, nine hundred contracts are sold there, delta is deeply negative, and price doesn't go any lower. Do you buy right now?"
+   ],
+   [
+    "calm, clear teacher",
+    "Not yet. It looks like absorption, but it's not proven. Wait for the level to hold, a close away from it, and delta to flip. Then the stop goes below 3,980. Scenario three. A rally makes new highs. Ask volume at each new high: 210, 120, 20, 6, and 3. What is this?"
+   ],
+   [
+    "calm, clear teacher",
+    "Exhaustion. The buyers dried up at the top. Very low effort at the extreme, not very high. If you got all three, you can tell effort from result, which is what this whole episode is about."
+   ]
+  ]
+ },
+ {
+  "name": "ofen07p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Honest note. Imbalance, absorption and exhaustion all need true bid and ask volume at each price. That only comes from an exchange. On spot gold and forex, these tools are estimated from ticks. For gold, use COMEX gold futures for the real thing."
+   ],
+   [
+    "calm, clear teacher",
+    "Recap. An imbalance compares diagonally: ask against the bid one row below, bid against the ask one row above. Around three times or more, with a minimum-volume filter."
+   ],
+   [
+    "calm, clear teacher",
+    "Three or more in a row is a stacked imbalance, a zone where one side committed. It often holds on a retest; a close through it means you're wrong."
+   ],
+   [
+    "calm, clear teacher",
+    "Absorption: huge effort, no result. Exhaustion: effort dries up. Both say the pushing side is losing."
+   ],
+   [
+    "calm, clear teacher",
+    "And always wait for confirmation, with your stop beyond the level."
+   ],
+   [
+    "calm, clear teacher",
+    "Next episode: where stops pile up, why big players go looking for them, and the hidden and fake orders in the book: icebergs and spoofing."
+   ],
+   [
+    "calm, clear teacher",
+    "Education only, not financial advice."
+   ]
+  ]
+ }
+]
