@@ -1,0 +1,36 @@
+In three candles, aggressive sellers dump 1,250 contracts at 4,000, and price doesn't drop a single tick. Someone took the other side of every one. Today: reading the moments when effort and result don't match.
+
+Episode 7 of "Order Flow, Properly", a complete English course on reading order flow, explained with gold futures examples near 4000.
+
+In this episode:
+• Imbalance: why you compare diagonally, not across the row
+• Thresholds (3x / 300%) and the minimum-volume filter
+• Stacked imbalance zones: buy stacks and sell stacks
+• What happens on the retest: hold vs fail, and where the stop goes
+• Absorption: big effort, no result
+• Exhaustion: the effort simply runs out
+• The trap: when the wall breaks, and the confirmation rules
+• Practice round: pause and answer 3 scenarios
+
+Chapters:
+0:00 1,250 sold. Price did not move.
+0:27 Imbalance: compare diagonally
+2:05 The small-number trap
+2:30 Stacked imbalance: a zone, not a row
+3:27 When price returns: hold or fail
+4:08 Absorption: big effort, no result
+5:32 Exhaustion: the effort runs out
+6:17 The trap: when the wall breaks
+7:18 Practice round
+8:35 Honest data note and recap
+
+Previous: Episode 6, Footprint Charts, Delta & CVD: https://youtu.be/5n3jzyf4K6o
+Next: Episode 8, Liquidity Hunts, Traps & Fake Orders.
+
+Instagram: https://www.instagram.com/spider.trades/
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+
+Charts and footprints are illustrative, not live market data. On spot gold and forex these tools are estimated from ticks.
+For educational purposes only. This is not financial advice. Trading involves risk of loss.
+
+#OrderFlow #Footprint #Absorption #GoldTrading #DayTrading

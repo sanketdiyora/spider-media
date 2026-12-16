@@ -1,0 +1,768 @@
+1
+00:00:04,200 --> 00:00:08,877
+In three candles, aggressive sellers dump one thousand
+
+2
+00:00:08,877 --> 00:00:13,020
+two hundred and fifty contracts at 4,000.
+
+3
+00:00:13,020 --> 00:00:15,200
+And price doesn't drop one tick.
+
+4
+00:00:15,200 --> 00:00:16,577
+Not one.
+
+5
+00:00:16,577 --> 00:00:20,733
+Someone took the other side of every single one of those contracts.
+
+6
+00:00:20,733 --> 00:00:24,602
+Today is about reading the moments when effort and result don't match,
+
+7
+00:00:24,602 --> 00:00:28,150
+because that's where the market tells you who's really in control.
+
+8
+00:00:31,208 --> 00:00:34,379
+An imbalance is a price where one side of
+
+9
+00:00:34,379 --> 00:00:37,600
+the footprint is several times bigger than the other.
+
+10
+00:00:37,600 --> 00:00:40,600
+One side was far more aggressive there.
+
+11
+00:00:40,600 --> 00:00:43,600
+But here's the detail most people get wrong.
+
+12
+00:00:43,600 --> 00:00:46,600
+You don't compare the two numbers on the same row.
+
+13
+00:00:46,600 --> 00:00:49,600
+You compare diagonally.
+
+14
+00:00:49,600 --> 00:00:49,600
+Why?
+
+15
+00:00:49,600 --> 00:00:52,075
+At any moment, the best bid and
+
+16
+00:00:52,075 --> 00:00:54,600
+the best ask are one tick apart.
+
+17
+00:00:54,600 --> 00:00:57,563
+When a buyer lifts the offer at 4,003, the person
+
+18
+00:00:57,563 --> 00:01:00,600
+they're up against is the seller sitting one tick below.
+
+19
+00:01:00,600 --> 00:01:03,440
+So the fair comparison is: ask volume at
+
+20
+00:01:03,440 --> 00:01:06,600
+a price against bid volume one row below.
+
+21
+00:01:06,600 --> 00:01:07,958
+Let's do it.
+
+22
+00:01:08,600 --> 00:01:10,909
+Ask at 4,003 is 150.
+
+23
+00:01:11,600 --> 00:01:14,600
+Bid one row down, at 4,002, is 30.
+
+24
+00:01:14,600 --> 00:01:16,760
+150 divided by 30 is 5.
+
+25
+00:01:17,600 --> 00:01:17,600
+Five times.
+
+26
+00:01:17,600 --> 00:01:18,600
+That's a buy imbalance.
+
+27
+00:01:18,600 --> 00:01:24,798
+Common thresholds are 300 percent, three times, or 400 percent.
+
+28
+00:01:25,600 --> 00:01:26,600
+We'll use three times.
+
+29
+00:01:26,600 --> 00:01:28,949
+Now check the whole candle, top to bottom.
+
+30
+00:01:29,600 --> 00:01:36,600
+Ask 4,004 is 190 against bid 4,003, 55: about 3.5 times.
+
+31
+00:01:36,600 --> 00:01:36,600
+Yes.
+
+32
+00:01:36,600 --> 00:01:42,600
+Ask 4,003, 150, against bid 4,002, 30:
+
+33
+00:01:42,600 --> 00:01:43,600
+5 times.
+
+34
+00:01:43,600 --> 00:01:43,600
+Yes.
+
+35
+00:01:43,600 --> 00:01:49,600
+Ask 4,002, 140, against bid 4,001, 39:
+
+36
+00:01:49,600 --> 00:01:50,600
+3.6 times.
+
+37
+00:01:50,600 --> 00:01:51,600
+Yes.
+
+38
+00:01:51,600 --> 00:01:58,807
+Ask 4,001, 130, against bid 4,000, 140: less than one.
+
+39
+00:01:59,600 --> 00:01:59,600
+No.
+
+40
+00:01:59,600 --> 00:02:02,363
+Sell imbalances work the other way: bid at
+
+41
+00:02:02,363 --> 00:02:04,781
+a price against ask one row above.
+
+42
+00:02:05,881 --> 00:02:09,681
+Three contracts against one is also 300 percent.
+
+43
+00:02:09,681 --> 00:02:11,281
+It means nothing.
+
+44
+00:02:11,281 --> 00:02:14,281
+So always add a minimum-volume filter.
+
+45
+00:02:14,281 --> 00:02:17,348
+For example, only count an imbalance if the
+
+46
+00:02:17,348 --> 00:02:20,081
+bigger side has at least fifty contracts.
+
+47
+00:02:20,081 --> 00:02:22,706
+Set it for the instrument you trade: micro
+
+48
+00:02:22,706 --> 00:02:25,381
+gold needs a different number from full-size gold.
+
+49
+00:02:25,381 --> 00:02:30,881
+Without this filter, you'll see imbalances everywhere and trust none of them.
+
+50
+00:02:30,881 --> 00:02:33,281
+A single imbalance can show up anywhere.
+
+51
+00:02:33,281 --> 00:02:35,381
+Three or more in a row is different.
+
+52
+00:02:35,381 --> 00:02:38,606
+That's a stacked imbalance: buyers were aggressive at
+
+53
+00:02:38,606 --> 00:02:41,881
+one price, then the next, then the next.
+
+54
+00:02:41,881 --> 00:02:43,726
+They weren't nibbling.
+
+55
+00:02:44,881 --> 00:02:44,881
+They were pushing.
+
+56
+00:02:44,881 --> 00:02:51,881
+In our candle, 4,002, 4,003 and 4,004 are all buy imbalances.
+
+57
+00:02:51,881 --> 00:02:57,481
+That's a stacked buy imbalance, and the zone is 4,002 to 4,004.
+
+58
+00:02:57,481 --> 00:02:59,081
+The sell side mirrors it.
+
+59
+00:02:59,081 --> 00:03:03,555
+Here, bid at 4,011 is 210 and the ask
+
+60
+00:03:03,555 --> 00:03:07,581
+one row above is only 30: seven times.
+
+61
+00:03:07,581 --> 00:03:07,581
+4,010:
+
+62
+00:03:07,581 --> 00:03:10,581
+4.2 times.
+
+63
+00:03:10,581 --> 00:03:10,581
+4,009:
+
+64
+00:03:10,581 --> 00:03:13,481
+4.3 times.
+
+65
+00:03:13,481 --> 00:03:19,481
+Three in a row: a stacked sell imbalance from 4,009 to 4,011.
+
+66
+00:03:19,481 --> 00:03:23,981
+The reason we care: a stacked zone marks where one side committed.
+
+67
+00:03:23,981 --> 00:03:27,781
+When price comes back to it later, that side often defends it again.
+
+68
+00:03:27,781 --> 00:03:28,781
+Day one.
+
+69
+00:03:28,781 --> 00:03:32,481
+After the stack forms, price rallies to 4,020.
+
+70
+00:03:32,481 --> 00:03:35,581
+Later it drops back into the zone, around 4,003.
+
+71
+00:03:35,581 --> 00:03:39,281
+It holds there, and price climbs back to 4,018.
+
+72
+00:03:39,281 --> 00:03:42,281
+The buyers who pushed hard there the first time were still there.
+
+73
+00:03:42,281 --> 00:03:44,281
+The zone acted as support.
+
+74
+00:03:44,281 --> 00:03:45,381
+Day two.
+
+75
+00:03:45,381 --> 00:03:49,081
+Price comes back to the same zone, and this time goes straight through.
+
+76
+00:03:49,081 --> 00:03:51,781
+On the way down, sell imbalances start printing.
+
+77
+00:03:51,781 --> 00:03:53,681
+The buyers aren't defending anymore.
+
+78
+00:03:53,681 --> 00:03:56,781
+Price falls to 3,994.
+
+79
+00:03:56,781 --> 00:03:58,981
+So a stacked imbalance gives you a place to look, not a guarantee.
+
+80
+00:03:58,981 --> 00:04:02,465
+And it gives you an obvious invalidation: if price closes through
+
+81
+00:04:02,465 --> 00:04:05,681
+the far side of the zone, the idea is wrong.
+
+82
+00:04:05,681 --> 00:04:07,783
+Your stop goes beyond the zone, not inside it.
+
+83
+00:04:08,883 --> 00:04:14,983
+Remember from Episode 2: market orders are aggressive; they're what the footprint counts.
+
+84
+00:04:14,983 --> 00:04:18,483
+Limit orders are passive; they sit and wait.
+
+85
+00:04:18,483 --> 00:04:22,808
+Absorption is when passive limit orders soak up wave
+
+86
+00:04:22,808 --> 00:04:27,183
+after wave of aggressive orders, and price stops moving.
+
+87
+00:04:27,183 --> 00:04:28,683
+Three candles.
+
+88
+00:04:28,683 --> 00:04:31,383
+All three lows at 4,000.
+
+89
+00:04:31,383 --> 00:04:34,697
+Bid volume at 4,000:
+
+90
+00:04:34,697 --> 00:04:37,183
+420, 380, 450.
+
+91
+00:04:37,183 --> 00:04:42,783
+That's 1,250 contracts sold aggressively into one price.
+
+92
+00:04:42,783 --> 00:04:48,283
+Deltas: minus 310, minus 280, minus 330.
+
+93
+00:04:48,283 --> 00:04:51,383
+Total minus 920.
+
+94
+00:04:51,383 --> 00:04:53,583
+Four signs at once.
+
+95
+00:04:53,583 --> 00:04:55,533
+Very high volume.
+
+96
+00:04:55,533 --> 00:04:57,483
+Very negative delta.
+
+97
+00:04:57,483 --> 00:04:59,927
+Price stuck at one level.
+
+98
+00:04:59,927 --> 00:05:01,883
+Wicks under the candles.
+
+99
+00:05:01,883 --> 00:05:05,483
+That combination means a large buyer was sitting
+
+100
+00:05:05,483 --> 00:05:08,683
+at 4,000 with limit orders, taking everything.
+
+101
+00:05:08,683 --> 00:05:11,183
+Here, the sellers eventually gave up.
+
+102
+00:05:11,183 --> 00:05:12,669
+Price climbed to 4,012.
+
+103
+00:05:13,783 --> 00:05:18,385
+And the sellers who were trapped short at 4,000 had stops above; as
+
+104
+00:05:18,385 --> 00:05:22,683
+those stops triggered, they became buy orders and helped push price higher.
+
+105
+00:05:22,683 --> 00:05:26,883
+The idea comes straight from Episode 6: effort and result.
+
+106
+00:05:26,883 --> 00:05:32,083
+Huge effort, no result, means the other side is stronger than it looks.
+
+107
+00:05:32,083 --> 00:05:34,883
+Exhaustion is the opposite situation.
+
+108
+00:05:34,883 --> 00:05:39,383
+Not huge effort with no result: the effort simply runs out.
+
+109
+00:05:39,383 --> 00:05:42,183
+A rally climbs to 4,022.
+
+110
+00:05:42,183 --> 00:05:45,308
+Look at the ask volume on the way
+
+111
+00:05:45,308 --> 00:05:48,483
+up, the aggressive buyers at each new price:
+
+112
+00:05:48,483 --> 00:05:49,083
+190.
+
+113
+00:05:49,083 --> 00:05:49,683
+150.
+
+114
+00:05:49,683 --> 00:05:50,283
+35.
+
+115
+00:05:50,883 --> 00:05:50,883
+9.
+
+116
+00:05:50,883 --> 00:05:53,183
+And at the very top:
+
+117
+00:05:53,183 --> 00:05:53,183
+4.
+
+118
+00:05:53,183 --> 00:05:55,783
+Each new high attracted fewer buyers.
+
+119
+00:05:55,783 --> 00:05:59,083
+At the top, almost nobody was willing to pay up.
+
+120
+00:05:59,083 --> 00:06:02,158
+When there are no more buyers to lift the offer,
+
+121
+00:06:02,158 --> 00:06:05,283
+price can't go higher, and it falls back to 4,010.
+
+122
+00:06:05,283 --> 00:06:08,683
+So absorption is very high volume and price stops.
+
+123
+00:06:08,683 --> 00:06:12,183
+Exhaustion is very low volume and price stops.
+
+124
+00:06:12,183 --> 00:06:16,535
+Different cause, same message: the side that was pushing is no longer winning.
+
+125
+00:06:17,635 --> 00:06:20,110
+The most expensive mistake with this topic is
+
+126
+00:06:20,110 --> 00:06:22,635
+calling every heavy selling at a level "absorption".
+
+127
+00:06:22,635 --> 00:06:25,170
+Sometimes the wall breaks.
+
+128
+00:06:25,170 --> 00:06:29,318
+Same 4,000 level, same heavy selling, and then
+
+129
+00:06:29,318 --> 00:06:32,997
+price closes below and runs to 3,991.
+
+130
+00:06:32,997 --> 00:06:34,628
+That wasn't absorption.
+
+131
+00:06:34,628 --> 00:06:38,435
+That was the start of a breakout.
+
+132
+00:06:38,435 --> 00:06:41,717
+So don't buy because you think you see absorption.
+
+133
+00:06:41,717 --> 00:06:42,811
+Wait for proof.
+
+134
+00:06:42,811 --> 00:06:47,785
+The level holds, and the next candle closes back up away from it.
+
+135
+00:06:47,785 --> 00:06:50,935
+Delta flips: after all that negative delta, buyers start winning.
+
+136
+00:06:50,935 --> 00:06:55,960
+And put the stop beyond the level, for example
+
+137
+00:06:55,960 --> 00:07:01,035
+3,997, not right at 4,000 where everyone else's is.
+
+138
+00:07:01,035 --> 00:07:03,035
+And don't use it alone.
+
+139
+00:07:03,035 --> 00:07:07,210
+Absorption and exhaustion mean the most at a level that already
+
+140
+00:07:07,210 --> 00:07:11,435
+matters: the value area low, the POC, a previous stacked zone.
+
+141
+00:07:11,435 --> 00:07:18,835
+Add a delta divergence from Episode 6, and now several independent things agree.
+
+142
+00:07:18,835 --> 00:07:18,835
+Practice round.
+
+143
+00:07:18,835 --> 00:07:21,604
+Three quick situations.
+
+144
+00:07:21,604 --> 00:07:24,927
+Pause the video, answer, then check.
+
+145
+00:07:26,035 --> 00:07:26,035
+Scenario one.
+
+146
+00:07:26,035 --> 00:07:28,624
+Ask volume at 4,006 is 240.
+
+147
+00:07:28,624 --> 00:07:32,508
+Bid volume one row below, at 4,005, is 60.
+
+148
+00:07:32,508 --> 00:07:36,755
+Your threshold is three times, with a minimum of fifty contracts.
+
+149
+00:07:36,755 --> 00:07:38,555
+Is that a buy imbalance?
+
+150
+00:07:42,460 --> 00:07:42,835
+Buy imbalance, four times.
+
+151
+00:07:42,835 --> 00:07:45,691
+240 divided by 60 is 4, and
+
+152
+00:07:45,691 --> 00:07:48,598
+the bigger side is well above fifty.
+
+153
+00:07:48,598 --> 00:07:49,366
+Scenario two.
+
+154
+00:07:50,135 --> 00:07:50,135
+Price drops to 3,980.
+
+155
+00:07:50,135 --> 00:07:54,266
+Over three candles, nine hundred contracts are sold there, delta
+
+156
+00:07:54,266 --> 00:07:58,035
+is deeply negative, and price doesn't go any lower.
+
+157
+00:07:58,035 --> 00:07:59,735
+Do you buy right now?
+
+158
+00:08:03,318 --> 00:08:03,685
+Not yet.
+
+159
+00:08:04,735 --> 00:08:05,940
+It looks like absorption, but it's not proven.
+
+160
+00:08:05,940 --> 00:08:08,193
+Wait for the level to hold, a close
+
+161
+00:08:08,193 --> 00:08:10,215
+away from it, and delta to flip.
+
+162
+00:08:10,215 --> 00:08:12,975
+Then the stop goes below 3,980.
+
+163
+00:08:12,975 --> 00:08:13,895
+Scenario three.
+
+164
+00:08:13,895 --> 00:08:15,735
+A rally makes new highs.
+
+165
+00:08:15,735 --> 00:08:18,768
+Ask volume at each new high:
+
+166
+00:08:18,768 --> 00:08:21,368
+210, 120, 20, 6, and 3.
+
+167
+00:08:21,368 --> 00:08:22,668
+What is this?
+
+168
+00:08:26,253 --> 00:08:26,735
+Exhaustion.
+
+169
+00:08:26,735 --> 00:08:28,219
+The buyers dried up at the top.
+
+170
+00:08:28,219 --> 00:08:30,445
+Very low effort at the extreme, not very high.
+
+171
+00:08:31,435 --> 00:08:33,156
+If you got all three, you can tell effort from
+
+172
+00:08:33,156 --> 00:08:34,706
+result, which is what this whole episode is about.
+
+173
+00:08:35,806 --> 00:08:35,806
+Honest note.
+
+174
+00:08:35,806 --> 00:08:40,231
+Imbalance, absorption and exhaustion all need true
+
+175
+00:08:40,231 --> 00:08:44,706
+bid and ask volume at each price.
+
+176
+00:08:44,706 --> 00:08:46,806
+That only comes from an exchange.
+
+177
+00:08:46,806 --> 00:08:51,406
+On spot gold and forex, these tools are estimated from ticks.
+
+178
+00:08:51,406 --> 00:08:55,506
+For gold, use COMEX gold futures for the real thing.
+
+179
+00:08:55,506 --> 00:08:55,506
+Recap.
+
+180
+00:08:55,506 --> 00:09:00,131
+An imbalance compares diagonally: ask against the bid one
+
+181
+00:09:00,131 --> 00:09:04,806
+row below, bid against the ask one row above.
+
+182
+00:09:04,806 --> 00:09:08,806
+Around three times or more, with a minimum-volume filter.
+
+183
+00:09:08,806 --> 00:09:11,281
+Three or more in a row is a
+
+184
+00:09:11,281 --> 00:09:13,806
+stacked imbalance, a zone where one side committed.
+
+185
+00:09:13,806 --> 00:09:17,806
+It often holds on a retest; a close through it means you're wrong.
+
+186
+00:09:17,806 --> 00:09:21,806
+Absorption: huge effort, no result.
+
+187
+00:09:21,806 --> 00:09:24,806
+Exhaustion: effort dries up.
+
+188
+00:09:24,806 --> 00:09:27,806
+Both say the pushing side is losing.
+
+189
+00:09:27,806 --> 00:09:31,806
+And always wait for confirmation, with your stop beyond the level.
+
+190
+00:09:31,806 --> 00:09:36,980
+Next episode: where stops pile up, why big players go looking for them,
+
+191
+00:09:36,980 --> 00:09:41,806
+and the hidden and fake orders in the book: icebergs and spoofing.
+
+192
+00:09:41,806 --> 00:09:43,768
+Education only, not financial advice.
+
