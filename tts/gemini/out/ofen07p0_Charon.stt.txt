@@ -1,0 +1,36 @@
+   0.0 In three candles, aggressive sellers dump 1,250 contracts at 4,000 and price doesn't drop one tick, not one.
+  11.0 Someone took the other side of every single one of those contracts.
+  15.0 Today is about reading the moments when effort and result don't match,
+  20.0 because that's where the market tells you who's really in control.
+  24.0 An imbalance is a price where one side of the footprint is several times bigger than the other.
+  30.0 One side was far more aggressive there.
+  33.0 But here's the detail most people get wrong.
+  36.0 You don't compare the two numbers on the same row.
+  39.0 You compare diagonally.
+  41.0 Why?
+  42.0 At any moment, the best bid and the best ask are one tick apart.
+  47.0 When a buyer lifts the offer at 4,003, the person they're up against is the seller sitting one tick below.
+  53.0 So the fair comparison is ask volume at a price against bid volume one row below.
+  59.0 Let's do it.
+  61.0 Ask at 4,003 is 150.
+  64.0 Bid one row down at 4,002 is 30.
+  67.0 150 divided by 30 is 5.
+  70.0 5 times.
+  71.0 That's a buy-in balance.
+  73.0 Common thresholds are 300%, 3 times, or 400%.
+  78.0 We'll use 3 times.
+  79.0 Now check the whole candle top to bottom.
+  82.0 Ask 4,004 is 190 against bid 4,355.
+  87.0 About 3.5 times.
+  89.0 Yes.
+  90.0 Ask 4,003 150 against bid 4,230.
+  95.0 5 times.
+  96.0 Yes.
+  97.0 Ask 4,002 140 against bid 4,139.
+ 102.0 3.6 times.
+ 103.0 Yes.
+ 104.0 Ask 4,001 130 against bid 4,140.
+ 109.0 Less than one.
+ 110.0 No.
+ 112.0 Sell imbalances work the other way.
+ 114.0 Bid at a price against ask one row above.

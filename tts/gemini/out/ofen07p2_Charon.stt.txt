@@ -1,0 +1,42 @@
+   0.0 Remember from episode two, market orders are aggressive.
+   3.8 They're what the footprint counts.
+   6.1 Limit orders are passive, they sit and wait.
+   9.6 Absorption is when passive limit orders soak up wave
+  13.2 after wave of aggressive orders
+  15.2 and price stops moving.
+  18.3 Three candles.
+  19.8 All three lows at 4,000.
+  22.5 Bid volume at 4,000, 420, 380, 450.
+  28.3 That's 1,250 contracts sold aggressively into one price.
+  33.9 Deltas, minus 310, minus 280, minus 330.
+  39.4 Total, minus 920.
+  42.5 Four signs at once.
+  44.7 Very high volume, very negative delta.
+  48.6 Price stuck at one level, wicks under the candles.
+  53.0 That combination means a large buyer
+  55.0 was sitting at 4,000 with limit orders,
+  57.6 taking everything.
+  59.8 Here the sellers eventually gave up.
+  62.3 Price climbed to 412 and the sellers
+  64.9 who were trapped short at 4,000 had stops above.
+  68.4 As those stops triggered, they became buy orders
+  71.2 and helped push price higher.
+  73.8 The idea comes straight from episode six,
+  76.4 effort and result.
+  78.0 Huge effort, no result means the other side
+  81.1 is stronger than it looks.
+  83.2 Exhaustion is the opposite situation.
+  86.0 Not huge effort with no result.
+  88.4 The effort simply runs out.
+  90.5 A rally climbs to 4,022.
+  93.3 Look at the ask volume on the way up.
+  95.4 The aggressive buyers at each new price, 190, 150, 35, 9
+ 102.0 and at the very top, four.
+ 104.3 Each new high attracted fewer buyers.
+ 106.9 At the top, almost nobody was willing to pay up.
+ 110.2 When there are no more buyers to lift the offer,
+ 112.3 price can't go higher and it falls back to 4,010.
+ 116.4 So absorption is very high volume and price stops.
+ 119.8 Exhaustion is very low volume and price stops.
+ 123.3 Different cause, same message.
+ 125.8 The side that was pushing is no longer winning.

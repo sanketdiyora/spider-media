@@ -1,0 +1,18 @@
+   0.0 Honest note, imbalance, absorption, and exhaustion all need true bid and ask volume at each price.
+   8.9 That only comes from an exchange.
+  11.0 On spot gold and forex, these tools are estimated from ticks.
+  15.6 For gold, use Comex Gold Futures for the real thing.
+  19.7 Recap An imbalance compares diagonally.
+  24.0 Ask against the bid one row below, bid against the ask one row above.
+  29.0 Even three times or more, with a minimum volume filter.
+  33.0 Three or more in a row is a stacked imbalance, a zone where one side committed.
+  38.0 It often holds on a retest.
+  40.0 A close through it means you're wrong.
+  42.0 Absorption. Huge effort, no result.
+  46.0 Exhaustion. Effort dries up.
+  49.0 Both say the pushing side is losing.
+  52.0 And always wait for confirmation, with your stop beyond the level.
+  56.0 Next episode, where stops pile up, why big players go looking for them,
+  61.0 and the hidden and fake orders in the book.
+  64.0 Icebergs and spoofing.
+  66.0 Education only, not financial advice.
