@@ -1,0 +1,46 @@
+   0.0 Price breaks yesterday's low.
+   2.7 Every stop under that low gets hit.
+   5.6 And then, almost instantly, price turns and rallies,
+  10.0 as if someone was just waiting for those stops.
+  13.3 Coincidence?
+  14.9 Usually not.
+  16.5 Today, where stops pile up, why big players need them,
+  21.3 how to tell a sweep from a real breakout,
+  24.4 the orders in the book that lie,
+  26.6 and the traders who get trapped
+  28.0 and end up fueling the next move.
+  31.2 Where do most buyers put their stop loss?
+  34.4 Just under an obvious low.
+  36.3 Here, that's $39.90.
+  38.3 Yesterday's low tested twice.
+  41.0 Everyone can see it,
+  42.3 so everyone protects their longs just below it.
+  46.0 Say about 1,500 contracts of sell stops
+  48.9 are sitting under there.
+  50.6 That cluster is a liquidity pool.
+  53.3 Remember episode two,
+  54.8 a stop order becomes a market order when it's triggered.
+  58.2 So the moment $39.90 breaks,
+  60.8 1,500 contracts of market sell orders
+  63.4 hit the book at once.
+  65.4 The same is true above obvious highs,
+  67.6 where short sellers keep their buy stops.
+  70.4 Now think like a large buyer.
+  72.5 You need 1,300 contracts.
+  75.3 On a normal afternoon,
+  76.5 there are maybe 200 contracts offered at each price.
+  79.9 If you buy everything at once,
+  81.3 you push price up against yourself
+  83.0 and pay a terrible average.
+  85.3 What you need is a lot of sellers,
+  87.8 all in one place at one moment.
+  90.4 Where do you find that?
+  91.7 In the stops.
+  93.2 When $39.90 breaks,
+  94.7 1,500 contracts of sell orders arrive in a few seconds.
+  98.4 That's exactly the liquidity
+  99.9 a big buyer needs to fill quietly.
+ 102.5 This isn't about anyone hunting your stop personally.
+ 105.4 It's simpler.
+ 106.6 Large orders need large liquidity.
+ 108.6 And stops are where large liquidity sits.

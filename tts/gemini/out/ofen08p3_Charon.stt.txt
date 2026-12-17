@@ -1,0 +1,39 @@
+   0.0 Narrate in clear, warm, confident international English, like a calm senior trading educator
+   5.2 on a premium YouTube course.
+   7.7 Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer
+  12.7 pause between paragraphs, read numbers naturally, 4,000, 4,000, 39,92, 39,92, 4011, 4011, 4,006,
+  23.1 4006.
+  25.1 Questions to the viewer get a real pause after them.
+  28.0 This is one part of a longer episode.
+  30.6 Speak only the transcript lines below, each exactly once in order.
+  34.5 Do not add any words, greetings, intros, outros, or sign-offs.
+  38.4 Do not continue the story.
+  40.0 Do not repeat any line.
+  42.8 Volume that actually traded is more reliable than size that's displayed.
+  47.2 A big order that disappears whenever price gets close deserves no trust.
+  52.8 And with icebergs too, don't trade the guess.
+  56.4 Trade until price actually turns at that level and a candle closes away from it.
+  61.2 Then think about a trade, with your stop beyond the level.
+  65.3 Now let's connect everything.
+  67.0 A trapped trader is someone who entered at the wrong place and price immediately
+  71.2 went against them.
+  72.6 They have two choices, exit at a loss or wait for their stop.
+  77.2 Either way, they have to place the opposite order.
+  79.9 A trapped buyer has to sell.
+  82.2 That selling pushes price further against them.
+  85.0 The more people trapped, the more fuel.
+  87.8 Gold futures, three sessions in a range, 39.90 to 4,010.
+  93.0 Everyone is watching the top.
+  94.7 Break 4,010 and it's a breakout.
+  97.8 Price pushes to 4,014.
+ 100.4 That candle trades 4,200 contracts, 3,000 at the ask, 1,200 at the bid.
+ 106.1 Delta plus 1,800.
+ 108.7 Buyers piled in between 4,011 and 4,014.
+ 112.9 Average around 4,012.5.
+ 116.0 But no more buyers come.
+ 118.0 The next candle closes back inside the range at 4,007 with Delta minus 1,100.
+ 124.2 Those breakout buyers are now 5.5 points underwater on every contract.
+ 128.9 Their stops sit inside the range under 4,005.
+ 132.4 The stops trigger, more selling arrives and price drops to 39.98.
+ 137.1 That's the full cycle.
+ 138.5 They got in, got trapped, got out and their exits pushed price.

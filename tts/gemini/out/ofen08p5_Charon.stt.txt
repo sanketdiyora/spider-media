@@ -1,0 +1,15 @@
+   0.3 Honest notes. On spot gold and forex, there's no central order book and no real tape.
+   6.8 Your broker's depth of market is only that broker's own liquidity.
+  10.3 So icebergs and spoofing can't really be read there, and the delta is estimated.
+  15.8 For gold, read this on Comex Gold Futures. But one part works everywhere.
+  21.5 Obvious highs and lows are visible on any chart, and stops cluster behind them on every
+  26.6 market. Recap.
+  29.4 Stops cluster beyond obvious highs and lows. Liquidity pools.
+  34.1 Large players need that liquidity to fill. A sweep takes the stops and closes back inside.
+  40.6 A breakout closes beyond and stays there. Wait for the reclaim.
+  45.4 The book is intent. The tape is proof. Icebergs show small and fill big. Spoofes show big and
+  52.2 never fill. Trap traders must exit, and their exits are the fuel.
+  57.9 Stop beyond the trap, and if price reclaims the break, you're out.
+  62.3 Next episode, putting it in context. Top-down reading. Value migration.
+  68.2 Poor highs and unfinished auctions. And the most profitable skill of all,
+  73.4 knowing when not to trade. Education only, not financial advice.

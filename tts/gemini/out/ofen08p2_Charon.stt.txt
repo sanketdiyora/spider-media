@@ -1,0 +1,51 @@
+   0.0 Before the next part, one principle.
+   3.0 The order book shows what people intend to do.
+   6.3 The tape and the footprint show what actually happened.
+  10.1 Intent can be hidden and intent can be faked.
+  13.6 Only filled volume is proof.
+  16.4 Two examples.
+  18.2 An iceberg is a large limit order
+  20.7 that only shows a small piece of itself in the book.
+  24.0 When that piece fills,
+  25.2 the next piece appears automatically.
+  27.4 Like an iceberg.
+  28.6 A little above water, most of it below.
+  31.6 Why hide?
+  32.9 If everyone could see a 640 contract seller at 4,010,
+  37.2 buyers would back off or sell in front of it.
+  40.1 Hiding lets the big player fill the whole order
+  42.7 at a good price.
+  44.4 Here's how it looks.
+  46.0 Gold futures.
+  47.2 The ask at 4,010 shows just 20 contracts.
+  50.9 Buyers lift them.
+  52.3 Instantly, 20 more appear.
+  54.8 Again.
+  56.0 And again.
+  57.3 In five minutes, it refills 32 times.
+  61.0 32 times 20 is 640 contracts.
+  64.7 And price never trades 4,011, not once.
+  68.4 Buyers eventually give up and price drops to 4,002.
+  72.5 Three signs of an iceberg.
+  74.3 Repeated refills at the same price.
+  76.8 Traded volume at that price far larger
+  79.5 than the size ever shown.
+  81.2 And price can't get through.
+  82.9 Notice that's the absorption from episode seven.
+  85.7 An iceberg is one of the most common reasons
+  87.6 absorption happens.
+  89.8 Spoofing is the reverse.
+  91.3 A big order is shown with no intention of letting it fill.
+  94.5 It's placed to scare or lure other traders,
+  97.0 then pulled before price reaches it.
+  99.2 Spoofing is illegal in US futures markets
+ 101.2 and in many other markets.
+ 102.8 Regulators have fined and prosecuted traders for it.
+ 105.5 We're learning to recognize it, nothing more.
+ 108.2 Here, a 900 contract bid suddenly appears at 3,995.
+ 112.4 Every other row shows 40 to 80.
+ 114.8 Traders see big support and start buying.
+ 117.8 Price ticks down to 3,996 and the 900 disappears.
+ 122.0 Not one contract filled.
+ 123.4 Price falls to 398.
+ 125.4 So when can you trust the book?
