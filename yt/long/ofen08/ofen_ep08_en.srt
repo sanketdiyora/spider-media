@@ -1,0 +1,880 @@
+1
+00:00:04,200 --> 00:00:06,900
+Price breaks yesterday's low.
+
+2
+00:00:06,900 --> 00:00:09,800
+Every stop under that low gets hit.
+
+3
+00:00:09,800 --> 00:00:13,837
+And then, almost instantly, price turns and rallies, as
+
+4
+00:00:13,837 --> 00:00:17,500
+if someone was just waiting for those stops.
+
+5
+00:00:17,500 --> 00:00:19,100
+Coincidence?
+
+6
+00:00:19,100 --> 00:00:20,700
+Usually not.
+
+7
+00:00:20,700 --> 00:00:25,522
+Today: where stops pile up, why big players need them, how to tell
+
+8
+00:00:25,522 --> 00:00:30,345
+a sweep from a real breakout, the orders in the book that lie,
+
+9
+00:00:30,345 --> 00:00:35,168
+and the traders who get trapped and end up fuelling the next move.
+
+10
+00:00:38,159 --> 00:00:42,000
+Where do most buyers put their stop loss?
+
+11
+00:00:42,000 --> 00:00:43,900
+Just under an obvious low.
+
+12
+00:00:43,900 --> 00:00:47,484
+Here that's 3,990: yesterday's low, tested twice.
+
+13
+00:00:48,600 --> 00:00:52,795
+Everyone can see it, so everyone protects their longs just below it.
+
+14
+00:00:53,600 --> 00:00:58,200
+Say about fifteen hundred contracts of sell stops are sitting under there.
+
+15
+00:00:58,200 --> 00:01:00,900
+That cluster is a liquidity pool.
+
+16
+00:01:00,900 --> 00:01:05,800
+Remember Episode 2: a stop order becomes a market order when it's triggered.
+
+17
+00:01:05,800 --> 00:01:09,381
+So the moment 3,990 breaks, fifteen hundred contracts of
+
+18
+00:01:09,381 --> 00:01:13,000
+market sell orders hit the book at once.
+
+19
+00:01:13,000 --> 00:01:15,262
+The same is true above obvious highs,
+
+20
+00:01:15,262 --> 00:01:18,000
+where short sellers keep their buy stops.
+
+21
+00:01:18,000 --> 00:01:20,100
+Now think like a large buyer.
+
+22
+00:01:20,100 --> 00:01:22,900
+You need thirteen hundred contracts.
+
+23
+00:01:22,900 --> 00:01:25,175
+On a normal afternoon, there are maybe
+
+24
+00:01:25,175 --> 00:01:27,500
+two hundred contracts offered at each price.
+
+25
+00:01:27,500 --> 00:01:30,332
+If you buy everything at once, you push price
+
+26
+00:01:30,332 --> 00:01:32,900
+up against yourself and pay a terrible average.
+
+27
+00:01:32,900 --> 00:01:35,593
+What you need is a lot of sellers,
+
+28
+00:01:35,593 --> 00:01:38,000
+all in one place, at one moment.
+
+29
+00:01:38,000 --> 00:01:39,300
+Where do you find that?
+
+30
+00:01:39,300 --> 00:01:40,800
+In the stops.
+
+31
+00:01:40,800 --> 00:01:43,375
+When 3,990 breaks, fifteen hundred contracts of
+
+32
+00:01:43,375 --> 00:01:46,000
+sell orders arrive in a few seconds.
+
+33
+00:01:46,000 --> 00:01:50,100
+That's exactly the liquidity a big buyer needs to fill quietly.
+
+34
+00:01:50,100 --> 00:01:53,000
+This isn't about anyone "hunting your stop" personally.
+
+35
+00:01:53,000 --> 00:01:55,565
+It's simpler: large orders need large liquidity,
+
+36
+00:01:55,565 --> 00:01:58,131
+and stops are where large liquidity sits.
+
+37
+00:01:59,231 --> 00:02:03,231
+Price drops to 3,986.
+
+38
+00:02:03,231 --> 00:02:04,831
+The stops fire.
+
+39
+00:02:04,831 --> 00:02:07,731
+Look at the footprint on those bottom four rows.
+
+40
+00:02:07,731 --> 00:02:09,831
+Bid side, aggressive selling:
+
+41
+00:02:09,831 --> 00:02:14,231
+380, 520, 440, 160.
+
+42
+00:02:14,231 --> 00:02:16,490
+Fifteen hundred contracts.
+
+43
+00:02:17,631 --> 00:02:17,631
+That's the stops.
+
+44
+00:02:17,631 --> 00:02:22,441
+Ask side on the same rows:
+
+45
+00:02:22,441 --> 00:02:23,731
+300, 480, 410, 120.
+
+46
+00:02:23,731 --> 00:02:27,831
+Thirteen hundred and ten contracts.
+
+47
+00:02:27,831 --> 00:02:33,231
+Someone bought almost all of it, right there.
+
+48
+00:02:33,231 --> 00:02:38,042
+The candle's low is 3,986, but it closes at 3,993,
+
+49
+00:02:38,042 --> 00:02:42,423
+back above the level, with a long lower wick.
+
+50
+00:02:42,423 --> 00:02:45,828
+Delta for the whole candle: only minus 190.
+
+51
+00:02:45,828 --> 00:02:49,231
+Massive selling, and the candle still closes back up.
+
+52
+00:02:49,231 --> 00:02:51,003
+That's a sweep.
+
+53
+00:02:51,631 --> 00:02:57,331
+The stops were taken, absorbed, and price went on to 4,005.
+
+54
+00:02:57,331 --> 00:02:57,331
+Day two.
+
+55
+00:02:57,331 --> 00:02:59,461
+Same level.
+
+56
+00:02:59,461 --> 00:03:05,331
+This time the candle closes at 3,984.
+
+57
+00:03:05,331 --> 00:03:08,631
+Next candle, 3,978.
+
+58
+00:03:08,631 --> 00:03:10,539
+Then 3,975.
+
+59
+00:03:10,539 --> 00:03:13,404
+Delta minus 420, then minus 380.
+
+60
+00:03:14,131 --> 00:03:15,335
+No big buyer shows up.
+
+61
+00:03:16,331 --> 00:03:18,031
+The level is never reclaimed.
+
+62
+00:03:18,031 --> 00:03:19,475
+That's a real breakout.
+
+63
+00:03:20,331 --> 00:03:20,331
+Here's the difference.
+
+64
+00:03:20,331 --> 00:03:23,631
+Sweep: the level breaks, but the candle closes back inside.
+
+65
+00:03:23,631 --> 00:03:27,031
+Heavy volume at the lows, weak net delta.
+
+66
+00:03:27,031 --> 00:03:30,506
+Breakout: price closes beyond the level, keeps
+
+67
+00:03:30,506 --> 00:03:34,031
+closing beyond it, and delta stays one-sided.
+
+68
+00:03:34,031 --> 00:03:38,731
+The clearest single test: did price reclaim the level?
+
+69
+00:03:38,731 --> 00:03:41,731
+So don't jump in during a sweep on a guess.
+
+70
+00:03:41,731 --> 00:03:44,631
+Wait for the close back above 3,990.
+
+71
+00:03:44,631 --> 00:03:48,531
+Stop below the sweep low, say 3,984.
+
+72
+00:03:48,531 --> 00:03:51,531
+Target the previous high or the POC.
+
+73
+00:03:51,531 --> 00:03:55,067
+And one lesson for your own trading: don't put your stop
+
+74
+00:03:55,067 --> 00:03:58,331
+exactly where everyone else does, just under the obvious low.
+
+75
+00:03:58,331 --> 00:03:59,223
+That's the pool.
+
+76
+00:04:00,323 --> 00:04:03,323
+Before the next part, one principle.
+
+77
+00:04:03,323 --> 00:04:06,623
+The order book shows what people intend to do.
+
+78
+00:04:06,623 --> 00:04:10,423
+The tape and the footprint show what actually happened.
+
+79
+00:04:10,423 --> 00:04:13,923
+Intent can be hidden, and intent can be faked.
+
+80
+00:04:13,923 --> 00:04:16,723
+Only filled volume is proof.
+
+81
+00:04:16,723 --> 00:04:18,523
+Two examples.
+
+82
+00:04:18,523 --> 00:04:21,398
+An iceberg is a large limit order that only
+
+83
+00:04:21,398 --> 00:04:24,323
+shows a small piece of itself in the book.
+
+84
+00:04:24,323 --> 00:04:27,723
+When that piece fills, the next piece appears automatically.
+
+85
+00:04:27,723 --> 00:04:31,923
+Like an iceberg: a little above water, most of it below.
+
+86
+00:04:31,923 --> 00:04:33,223
+Why hide?
+
+87
+00:04:33,223 --> 00:04:36,986
+If everyone could see a 640-contract seller at 4,010, buyers
+
+88
+00:04:36,986 --> 00:04:40,423
+would back off, or sell in front of it.
+
+89
+00:04:40,423 --> 00:04:44,723
+Hiding lets the big player fill the whole order at a good price.
+
+90
+00:04:44,723 --> 00:04:46,323
+Here's how it looks.
+
+91
+00:04:46,323 --> 00:04:51,223
+Gold futures, the ask at 4,010 shows just 20 contracts.
+
+92
+00:04:51,223 --> 00:04:52,623
+Buyers lift them.
+
+93
+00:04:52,623 --> 00:04:55,123
+Instantly, 20 more appear.
+
+94
+00:04:55,123 --> 00:04:56,323
+Again.
+
+95
+00:04:56,323 --> 00:04:57,623
+And again.
+
+96
+00:04:57,623 --> 00:05:01,323
+In five minutes, it refills 32 times.
+
+97
+00:05:01,323 --> 00:05:05,023
+32 times 20 is 640 contracts.
+
+98
+00:05:05,023 --> 00:05:08,723
+And price never trades 4,011, not once.
+
+99
+00:05:08,723 --> 00:05:12,823
+Buyers eventually give up, and price drops to 4,002.
+
+100
+00:05:12,823 --> 00:05:14,623
+Three signs of an iceberg.
+
+101
+00:05:14,623 --> 00:05:17,123
+Repeated refills at the same price.
+
+102
+00:05:17,123 --> 00:05:21,523
+Traded volume at that price far larger than the size ever shown.
+
+103
+00:05:21,523 --> 00:05:23,223
+And price can't get through.
+
+104
+00:05:23,223 --> 00:05:26,023
+Notice that's the absorption from Episode 7.
+
+105
+00:05:26,023 --> 00:05:30,123
+An iceberg is one of the most common reasons absorption happens.
+
+106
+00:05:30,123 --> 00:05:31,623
+Spoofing is the reverse.
+
+107
+00:05:31,623 --> 00:05:34,823
+A big order is shown with no intention of letting it fill.
+
+108
+00:05:34,823 --> 00:05:37,148
+It's placed to scare or lure other
+
+109
+00:05:37,148 --> 00:05:39,523
+traders, then pulled before price reaches it.
+
+110
+00:05:39,523 --> 00:05:43,123
+Spoofing is illegal in US futures markets and in many other markets.
+
+111
+00:05:43,123 --> 00:05:45,823
+Regulators have fined and prosecuted traders for it.
+
+112
+00:05:45,823 --> 00:05:48,523
+We're learning to recognise it, nothing more.
+
+113
+00:05:48,523 --> 00:05:52,723
+Here, a 900-contract bid suddenly appears at 3,995.
+
+114
+00:05:52,723 --> 00:05:55,123
+Every other row shows forty to eighty.
+
+115
+00:05:55,123 --> 00:05:58,123
+Traders see "big support" and start buying.
+
+116
+00:05:58,123 --> 00:06:02,323
+Price ticks down to 3,996, and the 900 disappears.
+
+117
+00:06:02,323 --> 00:06:03,723
+Not one contract filled.
+
+118
+00:06:03,723 --> 00:06:05,723
+Price falls to 3,988.
+
+119
+00:06:05,723 --> 00:06:06,785
+So when can you trust the book?
+
+120
+00:06:07,885 --> 00:06:12,885
+Volume that actually traded is more reliable than size that's displayed.
+
+121
+00:06:12,885 --> 00:06:17,885
+A big order that disappears whenever price gets close deserves no trust.
+
+122
+00:06:17,885 --> 00:06:21,885
+And with icebergs too, don't trade the guess.
+
+123
+00:06:21,885 --> 00:06:24,525
+Wait until price actually turns at that level
+
+124
+00:06:24,525 --> 00:06:26,885
+and a candle closes away from it.
+
+125
+00:06:26,885 --> 00:06:30,885
+Then think about a trade, with your stop beyond the level.
+
+126
+00:06:30,885 --> 00:06:32,885
+Now let's connect everything.
+
+127
+00:06:32,885 --> 00:06:35,505
+A trapped trader is someone who entered at the
+
+128
+00:06:35,505 --> 00:06:37,885
+wrong place, and price immediately went against them.
+
+129
+00:06:37,885 --> 00:06:42,885
+They have two choices: exit at a loss, or wait for their stop.
+
+130
+00:06:42,885 --> 00:06:45,885
+Either way, they have to place the opposite order.
+
+131
+00:06:45,885 --> 00:06:47,885
+A trapped buyer has to sell.
+
+132
+00:06:47,885 --> 00:06:50,885
+That selling pushes price further against them.
+
+133
+00:06:50,885 --> 00:06:53,885
+The more people trapped, the more fuel.
+
+134
+00:06:53,885 --> 00:06:58,885
+Gold futures, three sessions in a range, 3,990 to 4,010.
+
+135
+00:06:58,885 --> 00:07:00,885
+Everyone is watching the top.
+
+136
+00:07:00,885 --> 00:07:02,885
+Break 4,010 and it's a breakout.
+
+137
+00:07:02,885 --> 00:07:05,885
+Price pushes to 4,014.
+
+138
+00:07:05,885 --> 00:07:08,885
+That candle trades 4,200 contracts:
+
+139
+00:07:08,885 --> 00:07:11,885
+3,000 at the ask, 1,200 at the bid.
+
+140
+00:07:11,885 --> 00:07:13,885
+Delta plus 1,800.
+
+141
+00:07:13,885 --> 00:07:21,885
+Buyers piled in between 4,011 and 4,014, average around 4,012.5.
+
+142
+00:07:21,885 --> 00:07:23,885
+But no more buyers come.
+
+143
+00:07:23,885 --> 00:07:26,860
+The next candle closes back inside the
+
+144
+00:07:26,860 --> 00:07:29,885
+range at 4,007, with delta minus 1,100.
+
+145
+00:07:29,885 --> 00:07:34,885
+Those breakout buyers are now 5.5 points underwater on every contract.
+
+146
+00:07:34,885 --> 00:07:37,885
+Their stops sit inside the range, under 4,005.
+
+147
+00:07:37,885 --> 00:07:42,885
+The stops trigger, more selling arrives, and price drops to 3,998.
+
+148
+00:07:42,885 --> 00:07:45,255
+That's the full cycle: they got in, got
+
+149
+00:07:45,255 --> 00:07:47,626
+trapped, got out, and their exits pushed price.
+
+150
+00:07:48,726 --> 00:07:51,385
+The face of a trap, three signs.
+
+151
+00:07:51,385 --> 00:07:53,663
+A big delta on the breakout.
+
+152
+00:07:53,663 --> 00:07:58,043
+No follow-through, and a quick close back inside the range.
+
+153
+00:07:58,043 --> 00:08:01,631
+The next candle's delta flips the other way.
+
+154
+00:08:01,631 --> 00:08:03,926
+The idea as a plan.
+
+155
+00:08:03,926 --> 00:08:08,605
+Wait for the close back inside the range; entry around 4,008.
+
+156
+00:08:08,605 --> 00:08:12,072
+Stop above the trap's high, 4,015.5.
+
+157
+00:08:12,072 --> 00:08:14,788
+Risk 7.5 points.
+
+158
+00:08:14,788 --> 00:08:17,505
+Target 3,998, 10 points.
+
+159
+00:08:17,505 --> 00:08:21,726
+About 1.3 times the risk.
+
+160
+00:08:21,726 --> 00:08:23,992
+When is the idea wrong?
+
+161
+00:08:23,992 --> 00:08:29,326
+If price closes back above 4,014, it wasn't a trap.
+
+162
+00:08:29,326 --> 00:08:29,326
+Out.
+
+163
+00:08:29,326 --> 00:08:30,851
+It works in reverse too.
+
+164
+00:08:30,851 --> 00:08:36,198
+The sweep from the start of this episode, price to 3,986 on
+
+165
+00:08:36,198 --> 00:08:41,726
+heavy selling, then a close back at 3,993: those were trapped sellers.
+
+166
+00:08:41,726 --> 00:08:43,383
+When they exit, they buy.
+
+167
+00:08:43,383 --> 00:08:45,880
+Not every failed breakout is a trap.
+
+168
+00:08:45,880 --> 00:08:49,345
+Without a big delta on the break, not many
+
+169
+00:08:49,345 --> 00:08:52,475
+people are trapped, so there's not much fuel.
+
+170
+00:08:52,475 --> 00:08:53,299
+Practice round.
+
+171
+00:08:53,299 --> 00:08:54,726
+Three quick situations.
+
+172
+00:08:54,726 --> 00:08:57,670
+Pause the video, answer, then check.
+
+173
+00:08:57,670 --> 00:08:58,734
+Scenario one.
+
+174
+00:08:58,734 --> 00:09:04,230
+Price drops under yesterday's low of 3,990, down to 3,987.
+
+175
+00:09:04,230 --> 00:09:11,474
+The candle closes at 3,994, with a delta of only minus 120.
+
+176
+00:09:11,474 --> 00:09:13,285
+Sweep or breakout?
+
+177
+00:09:16,590 --> 00:09:16,826
+It's a sweep.
+
+178
+00:09:16,826 --> 00:09:22,226
+The level broke, but the candle closed back inside on weak delta.
+
+179
+00:09:22,226 --> 00:09:26,801
+Wait for the reclaim, and the stop goes below 3,987.
+
+180
+00:09:26,801 --> 00:09:27,776
+Scenario two.
+
+181
+00:09:27,776 --> 00:09:31,026
+The ask at 4,020 shows just 15 contracts.
+
+182
+00:09:31,026 --> 00:09:37,505
+Over ten minutes it refills 40 times, and price never trades 4,021.
+
+183
+00:09:37,505 --> 00:09:38,776
+How much really traded there?
+
+184
+00:09:41,158 --> 00:09:44,659
+Six hundred contracts.
+
+185
+00:09:44,659 --> 00:09:46,652
+40 refills times 15.
+
+186
+00:09:46,652 --> 00:09:51,864
+Small on the screen, big in reality: that's an iceberg.
+
+187
+00:09:51,864 --> 00:09:53,002
+Scenario three.
+
+188
+00:09:53,002 --> 00:09:56,983
+A 1,000-contract bid appears at 3,980.
+
+189
+00:09:56,983 --> 00:10:01,490
+Price ticks down to 3,981, and the bid vanishes.
+
+190
+00:10:01,490 --> 00:10:02,335
+Nothing filled.
+
+191
+00:10:02,335 --> 00:10:04,396
+Do you trust that support?
+
+192
+00:10:07,287 --> 00:10:09,335
+No, don't trust it.
+
+193
+00:10:10,126 --> 00:10:12,462
+It disappeared before a single contract filled.
+
+194
+00:10:12,462 --> 00:10:13,829
+That's a spoof.
+
+195
+00:10:13,829 --> 00:10:16,526
+Trust what trades, not what's shown.
+
+196
+00:10:16,526 --> 00:10:19,997
+If you got all three, you can already see what most traders miss:
+
+197
+00:10:19,997 --> 00:10:23,468
+who is really buying, and who is about to be forced to sell.
+
+198
+00:10:24,868 --> 00:10:24,868
+Honest notes.
+
+199
+00:10:24,868 --> 00:10:28,093
+On spot gold and forex there's no
+
+200
+00:10:28,093 --> 00:10:31,368
+central order book and no real tape.
+
+201
+00:10:31,368 --> 00:10:36,022
+Your broker's depth of market is only that broker's own liquidity, so icebergs
+
+202
+00:10:36,022 --> 00:10:40,368
+and spoofing can't really be read there, and the delta is estimated.
+
+203
+00:10:40,368 --> 00:10:43,876
+For gold, read this on COMEX gold futures.
+
+204
+00:10:43,876 --> 00:10:48,197
+But one part works everywhere: obvious highs and lows are visible
+
+205
+00:10:48,197 --> 00:10:52,568
+on any chart, and stops cluster behind them on every market.
+
+206
+00:10:52,568 --> 00:10:53,968
+Recap.
+
+207
+00:10:53,968 --> 00:10:58,668
+Stops cluster beyond obvious highs and lows: liquidity pools.
+
+208
+00:10:58,668 --> 00:11:01,512
+Large players need that liquidity to fill.
+
+209
+00:11:01,512 --> 00:11:05,168
+A sweep takes the stops and closes back inside.
+
+210
+00:11:05,168 --> 00:11:08,222
+A breakout closes beyond and stays there.
+
+211
+00:11:08,222 --> 00:11:09,968
+Wait for the reclaim.
+
+212
+00:11:09,968 --> 00:11:12,990
+The book is intent; the tape is proof.
+
+213
+00:11:12,990 --> 00:11:15,257
+Icebergs show small and fill big.
+
+214
+00:11:15,257 --> 00:11:16,768
+Spoofs show big and never fill.
+
+215
+00:11:16,768 --> 00:11:22,468
+Trapped traders must exit, and their exits are the fuel.
+
+216
+00:11:22,468 --> 00:11:26,868
+Stop beyond the trap, and if price reclaims the break, you're out.
+
+217
+00:11:26,868 --> 00:11:30,086
+Next episode: putting it in context.
+
+218
+00:11:30,086 --> 00:11:35,449
+Top-down reading, value migration, poor highs and unfinished auctions, and the
+
+219
+00:11:35,449 --> 00:11:40,374
+most profitable skill of all: knowing when not to trade.
+
+220
+00:11:40,374 --> 00:11:42,780
+Education only, not financial advice.
+

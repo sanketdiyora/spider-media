@@ -1,0 +1,39 @@
+Price breaks yesterday's low, every stop under it gets hit, and then price rallies as if someone was waiting for those stops. Usually, someone was. Today: where stops pile up, why big players need them, how to tell a sweep from a real breakout, the orders in the book that lie, and the traders who get trapped and fuel the next move.
+
+Episode 8 of "Order Flow, Properly", a complete English course on reading order flow, explained with gold futures examples near 4000.
+
+In this episode:
+• Liquidity pools: where stops cluster
+• Why large orders need large liquidity
+• A sweep read through the footprint (1,500 sold, 1,310 bought)
+• Sweep vs real breakout: the reclaim test and the plan
+• The book is intent, the tape is proof
+• Icebergs: how to spot hidden size
+• Spoofing: large size that vanishes (and why it's illegal)
+• Trapped traders and the trap trade, with numbers
+• Practice round: pause and answer 3 scenarios
+
+Chapters:
+0:00 Stops hit. Then a rally.
+0:34 Liquidity pools: where stops live
+1:18 Why big players need that liquidity
+1:59 A sweep, read through the footprint
+2:57 Sweep vs real breakout
+4:00 The book is intent. The tape is proof.
+4:18 Icebergs: small on screen, huge in reality
+5:30 Spoofing: big on screen, never real
+6:30 Trapped traders: the fuel
+7:48 The trap trade, with numbers
+8:52 Practice round
+10:24 Honest notes and recap
+
+Previous: Episode 7, Imbalance, Absorption & Exhaustion: https://youtu.be/xALVdFzMGis
+Next: Episode 9, Context & When Not to Trade.
+
+Instagram: https://www.instagram.com/spider.trades/
+Telegram: https://t.me/+_8kWG6BbMltmMDQ1
+
+Charts, footprints and order books are illustrative, not live market data. On spot gold and forex, icebergs and spoofs can't really be read.
+For educational purposes only. This is not financial advice. Trading involves risk of loss.
+
+#OrderFlow #StopHunt #LiquiditySweep #GoldTrading #DayTrading
