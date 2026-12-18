@@ -1,0 +1,21 @@
+name: Gemini image gen
+on:
+  workflow_dispatch:
+    inputs:
+      req: {default: 'tts/gemini/img_req.json'}
+      model: {default: ''}
+permissions:
+  contents: write
+jobs:
+  img:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tts, sparse-checkout-cone-mode: true}
+      - run: python3 tts/gemini/img.py
+        env: {GEMINI_KEY: '${{ secrets.GEMINI_KEY }}', REQ: '${{ inputs.req }}', MODEL: '${{ inputs.model }}'}
+      - if: always()
+        run: |
+          git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
+          git add tts/gemini/img 2>/dev/null; git commit -m "gemini img [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
