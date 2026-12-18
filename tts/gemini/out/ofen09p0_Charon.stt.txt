@@ -20,16 +20,18 @@
   72.6 If you didn't have the level before price got there the order flow you see there doesn't mean much
   77.9 Here's one of the most useful context tools and it uses only what we learned in episode four
   83.2 Compare each day's value area with the day before
-  86.6 scenario a
-  87.8 Day one value three nine eight zero to three nine nine six day two three nine nine four to four zero zero eight
-  95.4 day three four zero zero six to four zero two zero
- 100.2 Value is migrating higher day after day
- 103.2 Buyers are accepting higher prices. That's a trend even if each day looks choppy inside
- 109.2 scenario be
- 110.6 Day one three nine nine zero to four zero one zero day two three nine nine two to four zero zero eight
- 118.0 day three
- 119.4 Three nine eight nine to four zero one one
- 122.8 The boxes sit on top of each other value isn't moving. That's balance a bracket
- 129.1 Expect rotation from edge to edge and be suspicious of breakouts until one gets accepted
- 134.9 Scenario C is the mirror value migrating lower
- 137.8 Overlap is the keyword heavy overlap means balance little or no overlap means a directional move
+  86.3 scenario a
+  87.6 day one value
+  89.7 3980 to 3996 day two
+  93.7 3994 to
+  95.0 4008 day three
+  97.6 4006 to 40020
+ 100.6 Value is migrating higher day after day buyers are accepting higher prices
+ 106.2 That's a trend even if each day looks choppy inside
+ 110.1 scenario B
+ 111.4 Day one thirty nine ninety to four thousand and ten day two thirty nine ninety two to four thousand and eight
+ 119.2 Day three thirty nine eighty nine to four thousand and eleven
+ 123.5 The boxes sit on top of each other value isn't moving. That's balance a bracket
+ 130.1 expect rotation from edge to edge and be suspicious of breakouts until one gets accepted
+ 135.6 Scenario C is the mirror value migrating lower
+ 138.6 Overlap is the keyword heavy overlap means balance little or no overlap means a directional move
