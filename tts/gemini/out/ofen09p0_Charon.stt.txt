@@ -1,87 +1,35 @@
-   0.0 An array in clear, warm, confident international English, like a calm, senior trading educator
-   6.0 on a premium YouTube course, natural pace, about 2.6 words per second, short pauses between
-  12.4 sentences, slightly longer pause between paragraphs, read numbers naturally, 4000 as 4000, 3992
-  21.3 as 3992, 4011 as 4011, 4006 as 4006.
-  29.3 Most of the viewer get a real pause after them.
-  32.4 This is one part of a longer episode.
-  34.6 Speak only the transcript lines below, each exactly once in order.
-  38.6 Do not add any words, greetings, intros, outros or sign-offs.
-  41.9 Do not continue the story.
-  43.4 Do not repeat any line.
-  45.9 Directors notes, performance guidance only, never speak these words.
-  50.0 Line 1, calm, clear teacher.
-  52.0 Line 2, calm, clear teacher.
-  54.2 Line 3, calm, clear teacher.
-  56.7 Line 4, calm, clear teacher.
-  59.2 Line 5, calm, clear teacher.
-  61.9 Now let's take a closer look at what we mean by a failed breakout.
-  66.3 This pattern where the market tries to push but just can't hold its ground.
-  71.5 If you've ever been caught out by a sudden reversal right when things looked most
-  75.1 promising, this is for you.
-  78.0 So why exactly do these failures actually happen?
-  81.0 To really understand that, we need to look at both the mechanics and the psychology.
-  85.8 In short, it's the result of a significant mismatch in the order flow and some strategic
-  90.2 profit taking by the larger players.
-  92.7 You see, for most traders, those who weren't involved in creating the initial spike to
-  96.7 4000 and 4011, the breakout attempt represents an opportunity.
- 102.0 Now if we look at the chart doing that second approach toward the 4011 high, you
- 106.0 might notice that the buying volume isn't quite as strong.
- 109.8 You may have spotted this yourself, that's often a telltale sign that some of the
- 113.0 earlier long positions are quietly starting to scale out, using the incoming breakout
- 117.4 buyer flow to exit their own positions.
- 120.6 So when the market briefly spikes above 4011, that's where things get really interesting.
- 126.0 Many traders who bought in during that first phase, they had their stops tucked just
- 129.2 below our low volume node around 3992.
- 133.0 Now when those stops start to get hit, it creates what we call sell-side liquidity,
- 137.5 a pool of automatic sell orders that must be filled at the next available price.
- 142.2 When we look back at the chart, we often see a very abrupt shift in direction.
- 146.2 That's because once the stops below the previous support level are taken out, that liquidity
- 149.6 is finished.
- 150.6 There's simply nothing left to support the current price, which often leads to that
- 154.1 rapid drop back down toward 3980.
- 157.0 Delta plus 900, a clean stack of buying balances, a textbook order flow signal.
- 163.1 Do you take it?
- 164.4 The honest answer?
- 165.6 It depends entirely on where it happened.
- 168.9 The same candle at the edge of value can be a great trade.
- 172.3 In the middle of nowhere, it's noise.
- 175.6 Order flow is confirmation, it is never the whole idea.
- 179.3 Today we learn the part that decides whether order flow even matters, context.
- 184.0 And we finish with the skill that saves more money than any setup, knowing when not
- 187.8 to trade.
- 189.7 Every decision in this series follows three steps in this order.
- 193.6 1.
- 194.6 Context.
- 195.6 Is the market in balance or is it trying to leave balance?
- 198.9 Which side is in control, if any?
- 201.4 2.
- 202.4 Level.
- 203.4 A price you decided on in advance before price got there.
- 207.0 A value area edge, a POC, VWAP, yesterday's high or low, a stacked zone.
- 213.7 3.
- 215.2 Confirmation.
- 216.2 What order flow says at that level, absorption, delta, imbalances, a trap?
- 222.6 The most common mistake is running these upside down.
- 225.5 Seeing a big delta first, then inventing a reason that's important.
- 229.6 If you didn't have the level before price got there, the order flow you see there doesn't
- 233.2 mean much.
- 234.2 Here's one of the most useful context tools, and it uses only what we learned in episode
- 238.8 4.
- 240.1 Compare each day's value area with the day before.
- 243.5 Scenario A.
- 244.5 Day 1 value, 3980 to 3996.
- 248.6 Day 2, 3994 to 4008.
- 252.2 Day 3, 4006 to 40020.
- 257.1 Value is migrating higher, day after day.
- 260.2 Buyers are accepting higher prices.
- 262.2 That's a trend, even if each day looks choppy inside.
- 266.1 Scenario B.
- 267.3 Day 1, 39090 to 40010.
- 271.1 Day 2, 3992 to 4008.
- 274.9 Day 3, 3989 to 40011.
- 279.6 The boxes sit on top of each other.
- 281.9 Value isn't moving, that's balance, a bracket.
- 286.0 Expect rotation from edge to edge, and be suspicious of breakouts until one gets accepted.
- 291.8 Scenario C is the mirror, value migrating lower.
- 295.6 Overlap is the keyword.
- 297.2 Heavy overlap means balance, little or no overlap means a directional move.
+   0.0 Delta plus 900 a clean stack of buy imbalances a textbook order flow signal
+   6.2 Do you take it?
+   7.5 The honest answer it depends entirely on where it happened
+  12.0 The same candle at the edge of value can be a great trade in the middle of nowhere. It's noise
+  18.8 Order flow is confirmation. It is never the whole idea
+  22.4 Today we learn the part that decides whether order flow even matters
+  26.2 Context and we finished with the skill that saves more money than any setup knowing when not to trade
+  32.8 Every decision in this series follows three steps in this order
+  36.7 one
+  37.8 Context is the market in balance or is it trying to leave balance which side is in control if any
+  44.6 to
+  45.6 level a
+  46.6 Price you decided on in advance before price got there a value area edge a POC
+  53.1 Vwap yesterday's high or low a stacked zone
+  57.1 three
+  58.4 confirmation
+  59.3 What order flow says at that level?
+  62.2 Absorption Delta imbalances a trap
+  65.8 The most common mistake is running these upside down seeing a big Delta first then inventing a reason. It's important
+  72.6 If you didn't have the level before price got there the order flow you see there doesn't mean much
+  77.9 Here's one of the most useful context tools and it uses only what we learned in episode four
+  83.2 Compare each day's value area with the day before
+  86.6 scenario a
+  87.8 Day one value three nine eight zero to three nine nine six day two three nine nine four to four zero zero eight
+  95.4 day three four zero zero six to four zero two zero
+ 100.2 Value is migrating higher day after day
+ 103.2 Buyers are accepting higher prices. That's a trend even if each day looks choppy inside
+ 109.2 scenario be
+ 110.6 Day one three nine nine zero to four zero one zero day two three nine nine two to four zero zero eight
+ 118.0 day three
+ 119.4 Three nine eight nine to four zero one one
+ 122.8 The boxes sit on top of each other value isn't moving. That's balance a bracket
+ 129.1 Expect rotation from edge to edge and be suspicious of breakouts until one gets accepted
+ 134.9 Scenario C is the mirror value migrating lower
+ 137.8 Overlap is the keyword heavy overlap means balance little or no overlap means a directional move

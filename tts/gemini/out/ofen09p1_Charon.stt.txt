@@ -1,38 +1,38 @@
-   0.0 Narrate in clear, warm, confident international English, like a calm senior trading educator
-   6.1 on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between
-  12.0 sentences, slightly longer pause between paragraphs. Read numbers naturally. 4,000 is 4,000. 39.92
-  20.3 is 39.92. 40.11 is 40.11. 40.06 is 40.06. Questions to the viewer get a real pause
-  29.4 after them. This is one part of a longer episode. Speak only the transcript lines below, each
-  35.4 exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not
-  41.8 continue the story. Do not repeat any line. Director's notes. Performance guidance only.
-  48.2 Never speak these words. Line 1, calm, clear teacher. Line 2, calm, clear teacher. Line 3,
-  59.1 calm, clear teacher. Line 4, calm, clear teacher. Line 5, calm, clear teacher. Line 6,
-  70.5 calm, clear teacher. Line 7, calm, clear teacher. Now, let's turn our attention to what many in
-  78.2 the trading community like to call the backbone of a solid trading strategy, which is market
-  83.0 structure. It's all about how the price moves through various stages. Usually, you'll see a
-  89.4 trending move, followed by a period where the market pauses to range before it eventually
-  94.0 makes its next significant move, or expansion, either up or down. Now, it's very important
- 100.0 to note that the range isn't just random noise. Think of it instead as a place where
- 104.7 institutional orders are being gathered and collected. And the direction that the market
- 109.1 chooses to exit that range really tends to determine the overall bias for your trades moving
- 113.5 forward. So, let me ask you this. How do you personally read the market right now to determine
- 119.8 your next move? The next context clue arrives at the open. Where is today open compared with
- 125.4 yesterday's value? Open inside value, say 4004. The market is still happy with yesterday's
- 131.8 prices. Expect balanced type behavior, rotations toward the edges, unless something changes.
- 137.9 Open above value, say 4018. The market is testing whether higher prices will be accepted. If price
- 144.7 stays above 4014, the value area high, and builds volume up there, that's acceptance and buyers
- 150.6 are in control. If it falls back into value and stays there, the attempt failed and a move back
- 155.8 through value toward the other edge becomes possible. Open below value is the mirror.
- 160.9 You may hear of the 80% rule. If price re-enters yesterday's value and stays there for
- 165.8 two 30-minute periods, it will cross to the other side. The idea behind it is sound. A
- 171.0 failed break often rotates across value, but treat the 80% as folklore, not a tested number.
- 177.0 Test it on your own market before you rely on it. Let's run all three steps on one morning.
- 182.6 Context. Yesterday's value 3990 to 4014, POC 4002. Today opens at 4018, above value.
- 192.4 The market is trying to leave balance to the upside, so we only look for buys,
- 196.6 and only if higher prices are being defended. Levels, written before the session gets going.
- 202.0 Yesterday's value area high 4014. Today's VWOP currently 4011. Yesterday's POC 4002.
- 210.2 The plan? If price comes back to 4014, watch whether buyers defend it. Price pulls back
- 216.0 to 4014. In two minutes, 1400 contracts sell aggressively at the bid, but price doesn't drop.
- 222.9 It holds 4013 to 4014. That's absorption from episode 7. Then the next candle prints Delta Plus 900,
- 230.4 with three stacked buy-in balances from 4014 to 4016. Context, level, and confirmation all agree.
- 237.7 This is a valid long idea. The stop, the size, and how to manage it will cover properly in episode 10.
+   0.0 The next context clue arrives at the open.
+   2.8 Where it is today open compared with yesterday's value?
+   6.0 Open inside value, say 4004.
+   9.2 The market is still happy with yesterday's prices.
+  11.8 Expect balanced type behavior, rotations toward the edges, unless something changes.
+  17.0 Open above value, say 40018.
+  20.2 The market is testing whether higher prices will be accepted.
+  23.3 If price stays above 40014, the value area high, and builds volume up there,
+  28.4 that's acceptance and buyers are in control.
+  30.9 If it falls back into value and stays there, the attempt failed
+  34.1 and a move back through value toward the other edge becomes possible.
+  37.7 Open below value is the mirror.
+  40.1 You may hear of the 80% rule.
+  42.3 If price re-enters yesterday's value and stays there for two 30-minute periods,
+  46.4 it will cross to the other side.
+  48.2 The idea behind it is sound.
+  49.9 A failed break often rotates across value, but treat the 80% as folklore, not a tested number.
+  56.3 Test it on your own market before you rely on it.
+  59.3 Let's run all three steps on one morning.
+  61.8 Context, yesterday's value 3990 to 40014, POC 4002.
+  68.3 Today opens at 40018 above value.
+  71.7 The market is trying to leave balance to the upside, so we only look for buys
+  75.9 and only if higher prices are being defended.
+  78.5 Levels, written before the session gets going.
+  81.2 Yesterday's value area high, 40014.
+  84.3 Today's VWOP currently 40011.
+  86.8 Yesterday's POC 4002.
+  89.4 The plan?
+  90.3 If price comes back to 40014, watch whether buyers defend it.
+  94.5 Price pulls back to 40014.
+  96.8 In two minutes, 1400 contracts sell aggressively at the bid, but price doesn't drop.
+ 102.1 It holds 40013 to 40014.
+ 104.9 That's absorption from episode 7.
+ 107.2 Then the next candle prints delta plus 900 with three stacked buy-in balances
+ 111.4 from 40014 to 40016.
+ 114.3 Context, level, and confirmation all agree.
+ 116.9 This is a valid long idea.
+ 118.8 The stop, the size, and how to manage it will cover properly in episode 10.
