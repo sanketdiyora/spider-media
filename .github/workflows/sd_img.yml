@@ -1,0 +1,24 @@
+name: SD image gen (free, CPU)
+on:
+  workflow_dispatch:
+    inputs:
+      req: {default: 'tts/sd/req.json'}
+      model: {default: ''}
+      steps: {default: '4'}
+permissions:
+  contents: write
+jobs:
+  img:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tts, sparse-checkout-cone-mode: true}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate safetensors
+      - run: python3 tts/sd/sd_img.py
+        env: {REQ: '${{ inputs.req }}', MODEL: '${{ inputs.model }}', STEPS: '${{ inputs.steps }}'}
+      - if: always()
+        run: |
+          git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
+          git add tts/gemini/img 2>/dev/null; git commit -m "sd img [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
