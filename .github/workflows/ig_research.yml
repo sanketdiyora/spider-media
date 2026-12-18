@@ -1,0 +1,20 @@
+name: IG research (read-only)
+on:
+  workflow_dispatch:
+  push:
+    paths: ['research/request.json']
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch research
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 tools/ig_research.py
+      - name: Commit
+        run: |
+          git config user.name "spider-bot"; git config user.email "bot@users.noreply.github.com"
+          git add research/ig_research_*.json && git commit -qm "ig research [skip ci]" && (git pull -q --rebase; git push -q) || true
