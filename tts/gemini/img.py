@@ -17,7 +17,7 @@ for r in RQ:
             req = urllib.request.Request(f'{B}/{model}:generateContent', data=json.dumps(body).encode(), headers={'x-goog-api-key': K, 'Content-Type': 'application/json'})
             d = json.load(urllib.request.urlopen(req, timeout=300)); break
         except urllib.error.HTTPError as e:
-            msg = e.read()[:300]; print('http', e.code, msg)
+            msg = e.read()[:1500]; print('http', e.code, msg)
             if e.code == 400 and b'imageConfig' in msg: body['generationConfig'].pop('imageConfig', None)
             time.sleep(15)
         except Exception as e: print('err', e); time.sleep(15)
