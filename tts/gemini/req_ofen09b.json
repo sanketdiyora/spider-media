@@ -1,0 +1,80 @@
+[
+ {
+  "name": "ofen09p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Next day, price returns and trades above the poor high, up to 4,021. The unfinished business gets done; stops above 4,018 are taken."
+   ],
+   [
+    "calm, clear teacher",
+    "But look at the volume. That thirty-minute period traded only 600 contracts, where a typical one trades around 2,000. No new buyers showed up above the old high. Price closes back at 4,016. That's a failed auction. Price explored higher, found no interest, and came back."
+   ],
+   [
+    "calm, clear teacher",
+    "The idea as a plan. After a close back below 4,017, entry around 4,016. Stop above the failure high, 4,022.5. Risk 6.5 points. Target the value area low, 4,002. 14 points, about 2.2 times the risk. The idea is wrong if price makes two thirty-minute closes above 4,018. That's acceptance higher. Out."
+   ],
+   [
+    "calm, clear teacher",
+    "And not every poor high becomes a failed auction. Very often the market goes back up, cleans it, and simply keeps building value higher. Now the part almost nobody teaches, and the part that protects your account most. When not to trade. Inside value with no level. If price is in the middle of yesterday's value and you're not at a planned level, there's nothing to do. Wait."
+   ],
+   [
+    "calm, clear teacher",
+    "Around major scheduled news. Things like US jobs data, CPI or a Fed decision. Around the release, spreads on spot gold can jump from a few tenths to a couple of dollars for a few seconds, and stops get filled far from where they were placed. The order flow before the release tells you very little about what happens after it."
+   ],
+   [
+    "calm, clear teacher",
+    "During thin liquidity: the daily futures maintenance break, the minutes around it, and holidays. Delta and footprints there are unreliable. On a trend day, against the trend. Episode 5: a narrow initial balance with one-sided extension means stop fading. When your three steps don't agree. A great footprint with no context is not a trade."
+   ],
+   [
+    "calm, clear teacher",
+    "And when you've hit your daily loss limit, the day is over. We'll set that number properly in the next episode. No trade is a position. It's often the best one."
+   ]
+  ]
+ },
+ {
+  "name": "ofen09p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check. Scenario one. Yesterday's value was 3,990 to 4,014. Today opens at 3,984, below value. Price climbs back to 4,000 and stays inside value for an hour. What does that suggest? A failed break lower. Price went outside value, wasn't accepted there, and came back inside. A rotation toward the other edge, 4,014, becomes possible."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario two. A session high at 4,030. At that top price, 290 contracts sold and 270 bought. Flat top, no tail. Poor high or excess? A poor high. Heavy two-way trade at the extreme, nobody ran out. Unfinished business, and the market often comes back to it."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario three. Price is at 4,003, right in the middle of yesterday's value, and you have no planned level there. A candle prints delta plus 1,000. Do you take it? Skip it. No level and no context. A big delta in the middle of value is noise, not a signal. If you got all three, you're already doing what most traders skip: deciding where before deciding what."
+   ],
+   [
+    "calm, clear teacher",
+    "Honest notes. Value areas, poor highs and failed auctions all come from volume and time profiles. On spot gold and forex, the volume behind them is tick volume, so treat the levels as estimates. Read them on futures and shift by the basis, as in Episode 3."
+   ],
+   [
+    "calm, clear teacher",
+    "Recap. Context, then level, then confirmation. Never start from the footprint. Value migration shows the real direction: moving value means acceptance, overlapping value means balance."
+   ],
+   [
+    "calm, clear teacher",
+    "Where today opens versus yesterday's value sets the first expectation. Poor highs and lows are unfinished business. Excess means finished. A failed auction is a new extreme with no new interest, and it's wrong the moment price gets accepted beyond it. And sometimes the right trade is no trade."
+   ],
+   [
+    "calm, clear teacher",
+    "Next episode, the finale: the playbook. Where the stop goes, how to size, a full trade from plan to exit, an honest losing trade, and how to keep a journal that actually makes you better. Education only, not financial advice."
+   ]
+  ]
+ }
+]
