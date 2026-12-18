@@ -1,0 +1,912 @@
+1
+00:00:04,200 --> 00:00:05,591
+Delta plus 900.
+
+2
+00:00:05,591 --> 00:00:08,373
+A clean stack of buy imbalances.
+
+3
+00:00:08,373 --> 00:00:10,400
+A textbook order flow signal.
+
+4
+00:00:10,400 --> 00:00:11,700
+Do you take it?
+
+5
+00:00:11,700 --> 00:00:16,200
+The honest answer: it depends entirely on where it happened.
+
+6
+00:00:16,200 --> 00:00:21,276
+The same candle at the edge of value can be a great trade.
+
+7
+00:00:21,276 --> 00:00:23,000
+In the middle of nowhere, it's noise.
+
+8
+00:00:23,000 --> 00:00:25,320
+Order flow is confirmation.
+
+9
+00:00:25,320 --> 00:00:26,599
+It is never the whole idea.
+
+10
+00:00:26,599 --> 00:00:31,907
+Today we learn the part that decides whether order flow even matters: context.
+
+11
+00:00:31,907 --> 00:00:35,171
+And we finish with the skill that saves more
+
+12
+00:00:35,171 --> 00:00:38,434
+money than any setup: knowing when not to trade.
+
+13
+00:00:43,101 --> 00:00:46,660
+Every decision in this series follows three steps, in this order.
+
+14
+00:00:46,660 --> 00:00:47,372
+One, context.
+
+15
+00:00:47,372 --> 00:00:52,200
+Is the market in balance, or is it trying to leave balance?
+
+16
+00:00:52,200 --> 00:00:54,200
+Which side is in control, if any?
+
+17
+00:00:54,200 --> 00:00:56,145
+Two, level.
+
+18
+00:00:56,145 --> 00:01:02,807
+A price you decided on in advance, before price got there: a value
+
+19
+00:01:02,807 --> 00:01:08,956
+area edge, a POC, VWAP, yesterday's high or low, a stacked zone.
+
+20
+00:01:09,800 --> 00:01:09,800
+Three, confirmation.
+
+21
+00:01:09,800 --> 00:01:15,992
+What order flow says at that level: absorption, delta, imbalances, a trap.
+
+22
+00:01:15,992 --> 00:01:19,196
+The most common mistake is running these upside down.
+
+23
+00:01:20,200 --> 00:01:22,589
+Seeing a big delta first, then inventing a reason it's important.
+
+24
+00:01:22,589 --> 00:01:25,560
+If you didn't have the level before price got there,
+
+25
+00:01:25,560 --> 00:01:28,285
+the order flow you see there doesn't mean much.
+
+26
+00:01:28,285 --> 00:01:31,516
+Here's one of the most useful context tools, and
+
+27
+00:01:31,516 --> 00:01:35,200
+it uses only what we learned in Episode 4.
+
+28
+00:01:35,200 --> 00:01:41,300
+Compare each day's value area with the day before.
+
+29
+00:01:41,300 --> 00:01:42,600
+Scenario A.
+
+30
+00:01:42,600 --> 00:01:45,200
+Day one value:
+
+31
+00:01:45,200 --> 00:01:48,200
+3,980 to 3,996.
+
+32
+00:01:48,200 --> 00:01:49,693
+Day two:
+
+33
+00:01:49,693 --> 00:01:51,159
+3,994 to 4,008.
+
+34
+00:01:51,159 --> 00:01:52,136
+Day three:
+
+35
+00:01:52,136 --> 00:01:53,800
+4,006 to 4,020.
+
+36
+00:01:53,800 --> 00:01:56,493
+Value is migrating higher, day after day.
+
+37
+00:01:56,493 --> 00:01:59,000
+Buyers are accepting higher prices.
+
+38
+00:01:59,000 --> 00:02:02,941
+That's a trend, even if each day looks choppy inside.
+
+39
+00:02:02,941 --> 00:02:03,719
+Scenario B.
+
+40
+00:02:03,719 --> 00:02:04,497
+Day one:
+
+41
+00:02:04,497 --> 00:02:05,663
+3,990 to 4,010.
+
+42
+00:02:06,800 --> 00:02:06,800
+Day two:
+
+43
+00:02:06,800 --> 00:02:06,800
+3,992 to 4,008.
+
+44
+00:02:06,800 --> 00:02:08,469
+Day three:
+
+45
+00:02:08,469 --> 00:02:09,697
+3,989 to 4,011.
+
+46
+00:02:09,697 --> 00:02:13,206
+The boxes sit on top of each other.
+
+47
+00:02:13,206 --> 00:02:14,588
+Value isn't moving.
+
+48
+00:02:14,588 --> 00:02:16,431
+That's balance, a bracket.
+
+49
+00:02:16,431 --> 00:02:19,615
+Expect rotation from edge to edge, and be
+
+50
+00:02:19,615 --> 00:02:22,401
+suspicious of breakouts until one gets accepted.
+
+51
+00:02:23,200 --> 00:02:25,525
+Scenario C is the mirror: value migrating lower.
+
+52
+00:02:26,200 --> 00:02:27,602
+Overlap is the key word.
+
+53
+00:02:27,602 --> 00:02:29,312
+Heavy overlap means balance.
+
+54
+00:02:29,312 --> 00:02:32,731
+Little or no overlap means a directional move.
+
+55
+00:02:33,831 --> 00:02:36,631
+The next context clue arrives at the open.
+
+56
+00:02:36,631 --> 00:02:39,831
+Where does today open compared with yesterday's value?
+
+57
+00:02:39,831 --> 00:02:42,391
+Open inside value, say 4,004.
+
+58
+00:02:43,031 --> 00:02:45,631
+The market is still happy with yesterday's prices.
+
+59
+00:02:45,631 --> 00:02:50,831
+Expect balance-type behaviour, rotations toward the edges, unless something changes.
+
+60
+00:02:50,831 --> 00:02:53,391
+Open above value, say 4,018.
+
+61
+00:02:54,031 --> 00:02:57,131
+The market is testing whether higher prices will be accepted.
+
+62
+00:02:57,131 --> 00:03:00,925
+If price stays above 4,014, the value area high, and builds
+
+63
+00:03:00,925 --> 00:03:04,731
+volume up there, that's acceptance and buyers are in control.
+
+64
+00:03:04,731 --> 00:03:07,981
+If it falls back into value and stays there, the attempt failed,
+
+65
+00:03:07,981 --> 00:03:11,531
+and a move back through value toward the other edge becomes possible.
+
+66
+00:03:11,531 --> 00:03:13,931
+Open below value is the mirror.
+
+67
+00:03:13,931 --> 00:03:16,615
+You may hear of the "80 percent rule": if
+
+68
+00:03:16,615 --> 00:03:19,298
+price re-enters yesterday's value and stays there for two
+
+69
+00:03:19,298 --> 00:03:22,031
+thirty-minute periods, it will cross to the other side.
+
+70
+00:03:22,031 --> 00:03:26,366
+The idea behind it is sound: a failed break often rotates across value.
+
+71
+00:03:26,366 --> 00:03:30,131
+But treat the "80 percent" as folklore, not a tested number.
+
+72
+00:03:30,131 --> 00:03:33,131
+Test it on your own market before you rely on it.
+
+73
+00:03:33,131 --> 00:03:35,631
+Let's run all three steps on one morning.
+
+74
+00:03:35,631 --> 00:03:37,256
+Context.
+
+75
+00:03:37,256 --> 00:03:38,881
+Yesterday's value:
+
+76
+00:03:38,881 --> 00:03:42,131
+3,990 to 4,014, POC 4,002.
+
+77
+00:03:42,131 --> 00:03:45,531
+Today opens at 4,018, above value.
+
+78
+00:03:45,531 --> 00:03:48,419
+The market is trying to leave balance to the upside.
+
+79
+00:03:48,419 --> 00:03:50,350
+So we only look for buys, and
+
+80
+00:03:50,350 --> 00:03:52,331
+only if higher prices are being defended.
+
+81
+00:03:52,331 --> 00:03:58,131
+Levels, written before the session gets going: yesterday's value area high, 4,014.
+
+82
+00:03:58,131 --> 00:04:00,631
+Today's VWAP, currently 4,011.
+
+83
+00:04:00,631 --> 00:04:03,231
+Yesterday's POC, 4,002.
+
+84
+00:04:03,231 --> 00:04:08,331
+The plan: if price comes back to 4,014, watch whether buyers defend it.
+
+85
+00:04:08,331 --> 00:04:10,631
+Price pulls back to 4,014.
+
+86
+00:04:10,631 --> 00:04:14,795
+In two minutes, 1,400 contracts sell aggressively at the bid.
+
+87
+00:04:15,931 --> 00:04:18,731
+But price doesn't drop; it holds 4,013 to 4,014.
+
+88
+00:04:18,731 --> 00:04:21,031
+That's absorption, from Episode 7.
+
+89
+00:04:21,031 --> 00:04:24,764
+Then the next candle prints delta plus 900, with
+
+90
+00:04:24,764 --> 00:04:28,131
+three stacked buy imbalances from 4,014 to 4,016.
+
+91
+00:04:28,131 --> 00:04:30,731
+Context, level and confirmation all agree.
+
+92
+00:04:30,731 --> 00:04:32,631
+This is a valid long idea.
+
+93
+00:04:32,631 --> 00:04:34,344
+The stop, the size, and how to manage
+
+94
+00:04:34,344 --> 00:04:35,843
+it, we'll cover properly in Episode 10.
+
+95
+00:04:36,943 --> 00:04:38,643
+Now the contrast.
+
+96
+00:04:38,643 --> 00:04:42,301
+The exact same delta of plus 900 shows up later
+
+97
+00:04:42,301 --> 00:04:45,643
+at 4,002, right in the middle of yesterday's value.
+
+98
+00:04:45,643 --> 00:04:46,943
+No pre-planned level.
+
+99
+00:04:46,943 --> 00:04:50,643
+No clear context; inside value, both sides are comfortable.
+
+100
+00:04:50,643 --> 00:04:51,643
+No trade.
+
+101
+00:04:51,643 --> 00:04:54,283
+And the idea becomes invalid if price closes
+
+102
+00:04:54,283 --> 00:04:56,643
+below VWAP and back into yesterday's value.
+
+103
+00:04:56,643 --> 00:04:58,243
+The context has changed.
+
+104
+00:04:58,243 --> 00:05:00,543
+You don't wait for the stop; you're out.
+
+105
+00:05:00,543 --> 00:05:04,543
+Remember from Episode 1: an auction ends when one side runs out.
+
+106
+00:05:04,543 --> 00:05:07,418
+When it ends cleanly, it leaves a mark: excess,
+
+107
+00:05:07,418 --> 00:05:10,343
+a thin tail of single prints at the extreme.
+
+108
+00:05:10,343 --> 00:05:12,343
+We saw tails in Episode 4.
+
+109
+00:05:12,343 --> 00:05:14,843
+But sometimes the high isn't clean.
+
+110
+00:05:14,843 --> 00:05:20,943
+This session's value area is 4,002 to 4,014, POC 4,008.
+
+111
+00:05:20,943 --> 00:05:22,943
+The high is 4,018.
+
+112
+00:05:22,943 --> 00:05:24,643
+Look at the very top price:
+
+113
+00:05:24,643 --> 00:05:28,343
+340 contracts sold, 310 bought.
+
+114
+00:05:28,343 --> 00:05:30,443
+Heavy two-way business right at the high.
+
+115
+00:05:30,443 --> 00:05:32,143
+Flat top, no tail.
+
+116
+00:05:32,143 --> 00:05:33,343
+That's a poor high.
+
+117
+00:05:33,343 --> 00:05:35,243
+It means the auction didn't finish.
+
+118
+00:05:35,243 --> 00:05:38,743
+Buyers and sellers were both still active up there when the session ended.
+
+119
+00:05:38,743 --> 00:05:40,143
+Nobody ran out.
+
+120
+00:05:40,143 --> 00:05:44,499
+Compare a different day, with a high from 4,022 to 4,026 on
+
+121
+00:05:44,499 --> 00:05:48,543
+a thin tail, only five to twenty contracts at each price.
+
+122
+00:05:48,543 --> 00:05:51,543
+Price went up, found nobody, and left fast.
+
+123
+00:05:51,543 --> 00:05:52,743
+That's excess.
+
+124
+00:05:52,743 --> 00:05:54,443
+That auction is finished.
+
+125
+00:05:54,443 --> 00:05:57,239
+Poor highs and poor lows are unfinished business,
+
+126
+00:05:57,239 --> 00:06:00,143
+and the market often comes back to them.
+
+127
+00:06:00,143 --> 00:06:00,143
+Why?
+
+128
+00:06:00,143 --> 00:06:04,243
+Orders are still sitting there: stops above a poor high, breakout orders waiting.
+
+129
+00:06:04,243 --> 00:06:07,043
+That's the liquidity pool idea from Episode 8.
+
+130
+00:06:07,043 --> 00:06:08,043
+Often comes back.
+
+131
+00:06:08,043 --> 00:06:08,275
+Not always.
+
+132
+00:06:09,375 --> 00:06:14,375
+Next day, price returns and trades above the poor high, up to 4,021.
+
+133
+00:06:14,375 --> 00:06:18,375
+The unfinished business gets done; stops above 4,018 are taken.
+
+134
+00:06:18,375 --> 00:06:20,375
+But look at the volume.
+
+135
+00:06:20,375 --> 00:06:22,850
+That thirty-minute period traded only 600 contracts,
+
+136
+00:06:22,850 --> 00:06:25,375
+where a typical one trades around 2,000.
+
+137
+00:06:25,375 --> 00:06:28,375
+No new buyers showed up above the old high.
+
+138
+00:06:28,375 --> 00:06:30,375
+Price closes back at 4,016.
+
+139
+00:06:30,375 --> 00:06:32,375
+That's a failed auction.
+
+140
+00:06:32,375 --> 00:06:35,375
+Price explored higher, found no interest, and came back.
+
+141
+00:06:35,375 --> 00:06:37,375
+The idea as a plan.
+
+142
+00:06:37,375 --> 00:06:41,375
+After a close back below 4,017, entry around 4,016.
+
+143
+00:06:41,375 --> 00:06:45,375
+Stop above the failure high, 4,022.5.
+
+144
+00:06:45,375 --> 00:06:47,375
+Risk 6.5 points.
+
+145
+00:06:47,375 --> 00:06:50,375
+Target the value area low, 4,002.
+
+146
+00:06:50,375 --> 00:06:53,375
+14 points, about 2.2 times the risk.
+
+147
+00:06:53,375 --> 00:06:57,375
+The idea is wrong if price makes two thirty-minute closes above 4,018.
+
+148
+00:06:57,375 --> 00:07:00,375
+That's acceptance higher.
+
+149
+00:07:00,375 --> 00:07:00,375
+Out.
+
+150
+00:07:00,375 --> 00:07:03,375
+And not every poor high becomes a failed auction.
+
+151
+00:07:03,375 --> 00:07:06,015
+Very often the market goes back up, cleans
+
+152
+00:07:06,015 --> 00:07:08,375
+it, and simply keeps building value higher.
+
+153
+00:07:08,375 --> 00:07:10,440
+Now the part almost nobody teaches, and
+
+154
+00:07:10,440 --> 00:07:12,505
+the part that protects your account most.
+
+155
+00:07:13,375 --> 00:07:13,375
+When not to trade.
+
+156
+00:07:13,375 --> 00:07:15,375
+Inside value with no level.
+
+157
+00:07:15,375 --> 00:07:17,850
+If price is in the middle of yesterday's value and
+
+158
+00:07:17,850 --> 00:07:20,375
+you're not at a planned level, there's nothing to do.
+
+159
+00:07:20,375 --> 00:07:21,375
+Wait.
+
+160
+00:07:21,375 --> 00:07:23,375
+Around major scheduled news.
+
+161
+00:07:23,375 --> 00:07:26,375
+Things like US jobs data, CPI or a Fed decision.
+
+162
+00:07:26,375 --> 00:07:28,764
+Around the release, spreads on spot gold can jump from a
+
+163
+00:07:28,764 --> 00:07:31,153
+few tenths to a couple of dollars for a few seconds,
+
+164
+00:07:31,153 --> 00:07:33,375
+and stops get filled far from where they were placed.
+
+165
+00:07:33,375 --> 00:07:35,481
+The order flow before the release tells you
+
+166
+00:07:35,481 --> 00:07:37,375
+very little about what happens after it.
+
+167
+00:07:37,375 --> 00:07:39,850
+During thin liquidity: the daily futures maintenance
+
+168
+00:07:39,850 --> 00:07:42,375
+break, the minutes around it, and holidays.
+
+169
+00:07:42,375 --> 00:07:45,375
+Delta and footprints there are unreliable.
+
+170
+00:07:45,375 --> 00:07:47,375
+On a trend day, against the trend.
+
+171
+00:07:47,375 --> 00:07:52,375
+Episode 5: a narrow initial balance with one-sided extension means stop fading.
+
+172
+00:07:52,375 --> 00:07:54,375
+When your three steps don't agree.
+
+173
+00:07:54,375 --> 00:07:58,375
+A great footprint with no context is not a trade.
+
+174
+00:07:58,375 --> 00:08:01,375
+And when you've hit your daily loss limit, the day is over.
+
+175
+00:08:01,375 --> 00:08:03,375
+We'll set that number properly in the next episode.
+
+176
+00:08:03,375 --> 00:08:05,375
+No trade is a position.
+
+177
+00:08:05,375 --> 00:08:06,216
+It's often the best one.
+
+178
+00:08:07,316 --> 00:08:07,316
+Practice round.
+
+179
+00:08:07,316 --> 00:08:09,792
+Three quick situations.
+
+180
+00:08:09,792 --> 00:08:12,716
+Pause the video, answer, then check.
+
+181
+00:08:12,716 --> 00:08:12,716
+Scenario one.
+
+182
+00:08:12,716 --> 00:08:16,187
+Yesterday's value was 3,990 to 4,014.
+
+183
+00:08:16,187 --> 00:08:18,760
+Today opens at 3,984, below value.
+
+184
+00:08:19,516 --> 00:08:23,525
+Price climbs back to 4,000 and stays inside value for an hour.
+
+185
+00:08:23,525 --> 00:08:25,092
+What does that suggest?
+
+186
+00:08:29,096 --> 00:08:29,316
+A failed break lower.
+
+187
+00:08:29,316 --> 00:08:33,814
+Price went outside value, wasn't accepted there, and came back inside.
+
+188
+00:08:34,716 --> 00:08:37,608
+A rotation toward the other edge, 4,014, becomes possible.
+
+189
+00:08:37,608 --> 00:08:38,496
+Scenario two.
+
+190
+00:08:39,116 --> 00:08:40,683
+A session high at 4,030.
+
+191
+00:08:40,683 --> 00:08:45,034
+At that top price, 290 contracts sold and 270 bought.
+
+192
+00:08:46,016 --> 00:08:46,016
+Flat top, no tail.
+
+193
+00:08:46,016 --> 00:08:48,191
+Poor high or excess?
+
+194
+00:08:51,554 --> 00:08:52,604
+A poor high.
+
+195
+00:08:52,604 --> 00:08:56,516
+Heavy two-way trade at the extreme, nobody ran out.
+
+196
+00:08:56,516 --> 00:09:00,053
+Unfinished business, and the market often comes back to it.
+
+197
+00:09:01,116 --> 00:09:01,116
+Scenario three.
+
+198
+00:09:01,116 --> 00:09:03,541
+Price is at 4,003, right in the middle of
+
+199
+00:09:03,541 --> 00:09:06,016
+yesterday's value, and you have no planned level there.
+
+200
+00:09:06,016 --> 00:09:08,178
+A candle prints delta plus 1,000.
+
+201
+00:09:08,178 --> 00:09:09,529
+Do you take it?
+
+202
+00:09:12,575 --> 00:09:13,480
+Skip it.
+
+203
+00:09:13,480 --> 00:09:15,816
+No level and no context.
+
+204
+00:09:15,816 --> 00:09:18,825
+A big delta in the middle of value is noise, not a signal.
+
+205
+00:09:18,825 --> 00:09:21,740
+If you got all three, you're already doing what
+
+206
+00:09:21,740 --> 00:09:24,330
+most traders skip: deciding where before deciding what.
+
+207
+00:09:25,216 --> 00:09:25,216
+Honest notes.
+
+208
+00:09:25,216 --> 00:09:27,549
+Value areas, poor highs and failed auctions
+
+209
+00:09:27,549 --> 00:09:30,316
+all come from volume and time profiles.
+
+210
+00:09:30,316 --> 00:09:32,841
+On spot gold and forex, the volume behind them
+
+211
+00:09:32,841 --> 00:09:35,416
+is tick volume, so treat the levels as estimates.
+
+212
+00:09:35,416 --> 00:09:39,749
+Read them on futures and shift by the basis, as in Episode 3.
+
+213
+00:09:40,416 --> 00:09:40,416
+Recap.
+
+214
+00:09:40,416 --> 00:09:42,331
+Context, then level, then confirmation.
+
+215
+00:09:42,331 --> 00:09:44,715
+Never start from the footprint.
+
+216
+00:09:45,616 --> 00:09:48,091
+Value migration shows the real direction: moving
+
+217
+00:09:48,091 --> 00:09:50,616
+value means acceptance, overlapping value means balance.
+
+218
+00:09:50,616 --> 00:09:55,573
+Where today opens versus yesterday's value sets the first expectation.
+
+219
+00:09:56,316 --> 00:09:58,339
+Poor highs and lows are unfinished business.
+
+220
+00:09:58,339 --> 00:09:59,480
+Excess means finished.
+
+221
+00:09:59,480 --> 00:10:02,801
+A failed auction is a new extreme with no new interest,
+
+222
+00:10:02,801 --> 00:10:06,216
+and it's wrong the moment price gets accepted beyond it.
+
+223
+00:10:06,216 --> 00:10:08,685
+And sometimes the right trade is no trade.
+
+224
+00:10:08,685 --> 00:10:11,416
+Next episode, the finale: the playbook.
+
+225
+00:10:11,416 --> 00:10:14,740
+Where the stop goes, how to size, a full trade
+
+226
+00:10:14,740 --> 00:10:18,064
+from plan to exit, an honest losing trade, and how
+
+227
+00:10:18,064 --> 00:10:21,105
+to keep a journal that actually makes you better.
+
+228
+00:10:21,105 --> 00:10:22,758
+Education only, not financial advice.
+
