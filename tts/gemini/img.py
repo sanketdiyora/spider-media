@@ -3,6 +3,22 @@
 import json, os, base64, urllib.request, time
 K = os.environ['GEMINI_KEY']; B = 'https://generativelanguage.googleapis.com/v1beta'
 def get(u): return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'x-goog-api-key': K}), timeout=60))
+POLL = os.environ.get('MODEL','').startswith('poll')
+if POLL:
+    import urllib.parse
+    RQ = json.load(open(os.environ['REQ'])); os.makedirs('tts/gemini/img', exist_ok=True)
+    for i, r in enumerate(RQ):
+        out = f"tts/gemini/img/{r['name']}.png"
+        if os.path.exists(out) and not r.get('force'): continue
+        for host in ['https://image.pollinations.ai/prompt/', 'https://gen.pollinations.ai/image/']:
+            u = host + urllib.parse.quote(r['prompt'][:1800]) + f"?width=768&height=1365&model=flux&nologo=true&seed={r.get('seed', 42)}"
+            try:
+                b = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=240).read()
+                if len(b) > 20000: open(out, 'wb').write(b); print('ok', r['name'], host, len(b), flush=True); break
+                print('small', host, b[:200])
+            except Exception as e: print('err', host, str(e)[:300], flush=True)
+        time.sleep(6)
+    raise SystemExit
 names = [m['name'] for m in get(B + '/models?pageSize=200')['models'] if 'image' in m['name'] and 'generateContent' in m.get('supportedGenerationMethods', [])]
 print('image models:', names)
 pref = [n for n in names if 'flash' in n and 'image' in n] or names; model = os.environ.get('MODEL') or sorted(pref)[-1]
