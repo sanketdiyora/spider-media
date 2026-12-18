@@ -1,0 +1,21 @@
+[
+ {
+  "name": "ofen09fx",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Scenario A. Day one value: thirty-nine eighty to thirty-nine ninety-six. Day two: thirty-nine ninety-four to four thousand and eight. Day three: four thousand and six to four thousand and twenty. Value is migrating higher, day after day. Buyers are accepting higher prices. That's a trend, even if each day looks choppy inside."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario B. Day one: thirty-nine ninety to four thousand and ten. Day two: thirty-nine ninety-two to four thousand and eight. Day three: thirty-nine eighty-nine to four thousand and eleven. The boxes sit on top of each other. Value isn't moving. That's balance, a bracket. Expect rotation from edge to edge, and be suspicious of breakouts until one gets accepted."
+   ]
+  ]
+ }
+]
