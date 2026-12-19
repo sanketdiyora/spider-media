@@ -1,62 +1,44 @@
-   0.0 Narrate in clear, warm, confident, international English, like a calm, senior trading educator
-   7.7 on a premium YouTube course.
-  10.3 Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer
-  15.8 pause between paragraphs.
-  17.8 Read numbers naturally.
-  19.9 4000, 39.92, 40.11, 40.06.
-  24.9 Questions to the viewer get a real pause after them.
-  27.4 This is one part of a longer episode.
-  29.8 Speak only the transcript lines below, each exactly once in order.
-  34.1 Do not add any words, greetings, intros, outros, or sign-offs.
-  38.7 Do not continue the story.
-  40.3 Do not repeat any line.
-  42.5 Directors notes, performance guidance only, never speak these words.
-  46.6 Line 1, calm, clear teacher.
-  49.3 Line 2, calm, clear teacher.
-  52.1 Line 3, calm, clear teacher.
-  54.9 Line 4, calm, clear teacher.
-  57.7 Line 5, calm, clear teacher.
-  60.7 Set up 3, failed breakout trap.
-  63.6 Neutral or range day.
-  65.0 Trigger, a breakout with a big delta, no follow-through, a close back inside, then a delta flips.
-  71.6 Enter on the close back inside.
-  73.5 Stop beyond the trap's extreme.
-  75.3 Target the other side of the range or the POC.
-  78.4 Skip breakouts without a big delta.
-  80.6 Nobody's trapped.
-  82.1 Episode 8, sell 4008, stop 40015.5, target 3998, about 1.3R.
-  89.3 Again below 1.5R, a skip, unless the range's other side is further.
-  93.7 Set up 4, poor high failed auction.
-  96.6 Neutral or bearish.
-  97.9 Price takes yesterday's poor high, but on far below normal volume and closes back
- 101.9 under.
- 102.9 Stop above the failure high.
- 104.5 Target the value area low.
- 106.2 Wrong if two 30-minute closes hold above.
- 108.7 Skip on trend days.
- 110.4 Episode 9, sell 40016, stop 40022.5, target 4002, about 2.2R.
- 118.1 Set up 5, stacked imbalance retest.
- 121.1 Trending in the direction that created the zone.
- 123.5 First return into the zone, it holds, delta turns back with the trend.
- 127.7 Stop just beyond the far side of the zone.
- 129.8 Wrong if price trades through printing opposite imbalances.
- 133.0 Skip zones built on tiny numbers.
- 135.2 Episode 7, zone 4002 to 4004.
- 138.8 Trend to 4003, hold, rally to 40018.
- 142.9 Set up 6, hidden divergence pullback.
- 145.7 Trend continuation.
- 146.7 A pullback into VWAP, the POC or a level makes a higher low, while CVD makes a lower low.
- 153.1 Sellers pushed and price wouldn't fall.
- 155.1 Enter when price confirms, like breaking the pullback's minor high.
- 158.5 Stop below the higher low.
- 160.1 Skip big news days.
- 161.8 Episode 6, lows 3970, then 3980, while CVD went from minus 300 to minus 700.
- 168.5 Set up 7, value rotation.
- 171.1 Balance day, open inside value.
- 173.3 Price fails outside value, comes back in with absorption or a bullish divergence at the edge.
- 178.3 Enter on the close back inside.
- 180.1 Target the POC.
- 181.5 Wrong if price gets accepted outside value.
- 183.9 Never on trend days.
- 185.5 Episode 6, new low at the value area low, 3948 with fading cell delta.
- 190.6 Back to the POC at 3965.
+   0.2 Set up 3, failed breakout trap.
+   3.1 Neutral or range day.
+   4.5 Trigger, a breakout with a big delta, no follow-through, a close back inside, then a delta flips.
+  11.1 Enter on the close back inside.
+  13.0 Stop beyond the trap's extreme.
+  14.8 Target the other side of the range or the POC.
+  18.0 Skip breakouts without a big delta.
+  20.1 Nobody's trapped.
+  21.6 Episode 8, sell 4008, stop 40015.5, target 3998, about 1.3R.
+  28.8 Again below 1.5R, a skip, unless the range's other side is further.
+  33.2 Set up 4, poor high failed auction.
+  36.1 Neutral or bearish.
+  37.5 Price takes yesterday's poor high, but on far below normal volume and closes back
+  41.5 under.
+  42.5 Stop above the failure high.
+  44.0 Target the value area low.
+  45.8 Wrong if two 30-minute closes hold above.
+  48.2 Skip on trend days.
+  50.0 Episode 9, sell 40016, stop 40022.5, target 4002, about 2.2R.
+  57.6 Set up 5, stacked imbalance retest.
+  60.6 Trending in the direction that created the zone.
+  63.0 First return into the zone, it holds, delta turns back with the trend.
+  67.2 Stop just beyond the far side of the zone.
+  69.4 Wrong if price trades through printing opposite imbalances.
+  72.5 Skip zones built on tiny numbers.
+  74.7 Episode 7, zone 4002 to 4004.
+  78.4 Trend to 4003, hold, rally to 40018.
+  82.5 Set up 6, hidden divergence pullback.
+  85.2 Trend continuation.
+  86.2 A pullback into VWAP, the POC or a level makes a higher low, while CVD makes a lower low.
+  92.6 Sellers pushed and price wouldn't fall.
+  94.6 Enter when price confirms, like breaking the pullback's minor high.
+  98.0 Stop below the higher low.
+  99.6 Skip big news days.
+ 101.4 Episode 6, lows 3970, then 3980, while CVD went from minus 300 to minus 700.
+ 108.0 Set up 7, value rotation.
+ 110.6 Balance day, open inside value.
+ 112.9 Price fails outside value, comes back in with absorption or a bullish divergence at the edge.
+ 117.9 Enter on the close back inside.
+ 119.6 Target the POC.
+ 121.0 Wrong if price gets accepted outside value.
+ 123.5 Never on trend days.
+ 125.0 Episode 6, new low at the value area low, 3948 with fading cell delta.
+ 130.1 Back to the POC at 3965.

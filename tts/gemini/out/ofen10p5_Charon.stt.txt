@@ -1,40 +1,21 @@
-   0.0 And the rates in clear, warm, confident international English, like a calm, senior trading educator
-   6.8 on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between
-  12.6 sentences, slightly longer pause between paragraphs. Read numbers naturally. 4,000, 4,000, 3992,
-  20.6 3992, 4011, 4011, 4006, 4006. Questions to the viewer get a real pause after them.
-  29.7 This is one part of a longer episode. Speak only the transcript lines below, each exactly
-  34.3 once in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue
-  40.0 the story. Do not repeat any line. Directors notes. Performance guidance
-  44.8 only. Never speak these words. Line 1, calm, clear teacher. Line 2, calm, clear teacher.
-  52.4 Line 3, calm, clear teacher. Line 4, calm, clear teacher. Line 5, calm, clear teacher.
-  61.2 Alright. Notice how those prices you just wrote down.
-  65.1 The pivot 4,000, the 3992, those targets at 3970 and 4011, and that stop at 4006 are
-  73.5 the only numbers that actually matter today. By plotting them before you even think about
-  79.0 buying or selling, you've already established your logical boundaries for the entire session.
-  84.5 And that brings us to the first pillar of any solid plan. It's what we call market context.
-  91.0 You're simply looking at who's currently in control, the buyers or the sellers. Are
-  95.5 we in an uptrend, making higher lows and higher highs, or are we in a downtrend showing
- 100.1 the opposite? You can also use tools like a 50-period moving average as a rough guide,
- 105.8 but the core idea is to know who has the momentum on their side before you even think about putting
- 111.0 on a trade. Transcript. Speak only these lines exactly in order.
- 116.2 Price rallies to 4,000. 1,200 contracts are bought aggressively at the ask. But price
- 120.8 stays stuck between 4,000 and 4,002. Sellers are absorbing. Then the next candle prints
- 126.6 delta minus 800, with stack-sell imbalances from 3999 down to 3997. Context, level and
- 134.1 confirmation agree. Entry, 3998. After that candle closes. Stop above both the absorbed
- 140.7 high and the value area low. 4,003.5. Risk, 5.5 points. Size, 1%. $50, so .09 lots. Target,
- 151.2 yesterday's low, 3984. 14 points, about 2.5R. Price drops to 3992.5. That's plus
- 159.5 1R. Stop moves to entry. The trade can no longer lose. Price reaches 3984. Target filled. Plus
- 166.5 14 points. Plus 2.5R. Next day. Same checklist. Same kind of setup at the same level. Short
- 173.7 at 3999. Stop, 4,004.5. This time price closes back above 4,000 for two 30-minute periods.
- 181.8 It's back inside yesterday's value. The context we traded on is gone. The stop
- 185.8 fills. Minus 1R. That's all. One unit of risk. Not two, not five. The plan kept the loss small.
- 192.8 Same method, two different results. You can't judge a method by one trade. You judge it over
- 197.4 100. And only if every loss stays at 1R. Here's the routine that holds it all together.
- 203.0 Before the session, measure the basis. Mark yesterday's POC. Value area high and low,
- 208.2 high and low. Mark any poor highs or lows in single prints. Note the previous sessions
- 212.8 closed levels. Check the news calendar and mark the minutes you won't trade.
- 216.6 Write your bias. Before every entry, does the context agree? Is price at a level you marked
- 222.0 earlier? Does order flow confirm? Is the stop beyond the noise? Is the size calculated
- 227.2 from the stop? Is the next level at least 1.5R away? After every trade, the same day,
- 233.4 one journal line. Date, bias, level, setup number, what confirmed it, entry and stop,
- 239.7 result in R and one lesson.
+   0.3 Price rallies to 4,000. 1,200 contracts are bought aggressively at the ask. But price
+   4.9 stays stuck between 4,000 and 4,002. Sellers are absorbing. Then the next candle prints
+  10.7 delta minus 800, with stack-sell imbalances from 3999 down to 3997. Context, level and
+  18.2 confirmation agree. Entry, 3998. After that candle closes. Stop above both the absorbed
+  24.8 high and the value area low. 4,003.5. Risk, 5.5 points. Size, 1%. $50, so .09 lots. Target,
+  35.3 yesterday's low, 3984. 14 points, about 2.5R. Price drops to 3992.5. That's plus
+  43.6 1R. Stop moves to entry. The trade can no longer lose. Price reaches 3984. Target filled. Plus
+  50.6 14 points. Plus 2.5R. Next day. Same checklist. Same kind of setup at the same level. Short
+  57.8 at 3999. Stop, 4,004.5. This time price closes back above 4,000 for two 30-minute periods.
+  65.9 It's back inside yesterday's value. The context we traded on is gone. The stop
+  69.9 fills. Minus 1R. That's all. One unit of risk. Not two, not five. The plan kept the loss small.
+  76.9 Same method, two different results. You can't judge a method by one trade. You judge it over
+  81.5 100. And only if every loss stays at 1R. Here's the routine that holds it all together.
+  87.1 Before the session, measure the basis. Mark yesterday's POC. Value area high and low,
+  92.3 high and low. Mark any poor highs or lows in single prints. Note the previous sessions
+  96.9 closed levels. Check the news calendar and mark the minutes you won't trade.
+ 100.7 Write your bias. Before every entry, does the context agree? Is price at a level you marked
+ 106.1 earlier? Does order flow confirm? Is the stop beyond the noise? Is the size calculated
+ 111.3 from the stop? Is the next level at least 1.5R away? After every trade, the same day,
+ 117.5 one journal line. Date, bias, level, setup number, what confirmed it, entry and stop,
+ 123.8 result in R and one lesson.

@@ -1,75 +1,36 @@
-   0.0 Narrate in clear, warm, confident international English, like a calm, senior trading educator
-   6.3 on a premium U2 course.
-   8.6 Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer
-  13.3 pause between paragraphs.
-  15.0 Read numbers naturally.
-  16.0 4000 equals 4000, 3992 equals 3992, 4011 equals 4011, 4006 equals 4006.
-  25.3 Questions to the viewer get a real pause after them.
-  27.8 This is one part of a longer episode.
-  30.1 Speak only the transcript lines below each exactly once in order.
-  33.8 Do not add any words, greetings, intros, outros, or sign-offs.
-  37.3 Do not continue the story.
-  38.6 Do not repeat any line.
-  41.5 Directors' notes, performance, guidance only.
-  43.4 Never speak these words.
-  44.9 Line 1, calm, clear teacher.
-  47.4 Line 2, calm, clear teacher.
-  49.7 Line 3, calm, clear teacher.
-  52.5 Line 4, calm, clear teacher.
-  55.5 Line 5, calm, clear teacher.
-  58.4 Line 6, calm, clear teacher.
-  61.4 So when we're talking about market reversals, it's so important that you can spot both the
-  66.2 continuation and the potential end of a trend.
-  69.8 One of our main tools for this is the trendline channel, where we add a parallel line along
-  74.0 the opposite side of the price action.
-  76.5 Now look closely at this chart right here.
-  78.7 You can see how the price has tested that upper boundary three separate times without
-  82.4 breaking through.
-  84.2 The first is at about 4,000 even.
-  86.7 The second came down at 39.92 and that last peak happened right at 40.11.
-  92.6 Now what's crucial is that recent breach at 40.06.
-  96.8 See even though we closed above that trendline, this next session right here is looking
- 101.0 very different.
- 102.8 It can be a false breakout of course, but when you consider that strong momentum we've
- 106.8 had and that high volume, we need to think about a possible failed continuation, or
- 111.6 what we in the industry call an overthrow.
- 114.1 So ask yourself, is this a signal that the bulls are finally and truly just losing their
- 118.6 steam?
- 119.8 As we navigate today's market, just watch if that price holds below that broken line for
- 123.6 a clear picture of what's ahead.
- 125.4 The rule.
- 126.4 Choose the stop from the market.
- 128.2 Then calculate the size from the stop, never the other way around.
- 132.2 That $50 is now your unit of risk, called 1R.
- 135.5 A trade that makes 120 is plus 2.4R.
- 139.0 A loss that hits the stop is minus 1R.
- 141.9 Building an R makes every trade comparable whatever the size.
- 145.7 Target.
- 146.7 The next real level.
- 147.8 For this long, the week's high at 4028.
- 150.9 13 points of reward against 5.5 of risk, about 2.4R.
- 155.7 If the next level is less than about 1.5R away, there's no room for a trade.
- 160.1 Skip it.
- 161.8 Managing it.
- 162.8 When price reaches plus 1R, 4020.5, move the stop to entry.
- 167.8 Now the trade can't lose.
- 168.9 At worst, it's flat.
- 170.6 If order flow clearly turns against you on the way, for example, heavy opposite absorption,
- 175.1 exiting early is fine.
- 177.1 Three things you never do.
- 179.0 Move the stop further away mid-trade.
- 181.4 Add to a losing position.
- 183.1 Take a revenge trade to win it back.
- 185.8 Any one of these can undo everything the order flow told you.
- 189.0 And set a daily limit.
- 190.2 For example, three losses in a day and you're done.
- 192.8 The market will be there tomorrow.
- 195.1 Here's why a loss can still be a good trade.
- 197.4 Say you win 40% of your trades.
- 199.4 Each win makes 2R, each loss costs 1R.
- 202.7 Over 100 trades, 40 wins plus 80R, 60 losses minus 60R, net plus 20R.
- 210.2 You lost most of your trades and still made money.
- 213.1 But this only works if every loss really stops at 1R.
- 216.6 Widen a few stops, let a few losers run to minus 2.5R and the whole edge disappears.
- 222.1 Your job isn't to avoid losses.
- 224.0 It's to keep them the same small size every time.
+   0.2 The rule.
+   1.2 Choose the stop from the market.
+   3.0 Then calculate the size from the stop, never the other way around.
+   7.0 That $50 is now your unit of risk, called 1R.
+  10.3 A trade that makes 120 is plus 2.4R.
+  13.8 A loss that hits the stop is minus 1R.
+  16.7 Building an R makes every trade comparable whatever the size.
+  20.5 Target.
+  21.5 The next real level.
+  22.6 For this long, the week's high at 4028.
+  25.7 13 points of reward against 5.5 of risk, about 2.4R.
+  30.5 If the next level is less than about 1.5R away, there's no room for a trade.
+  34.9 Skip it.
+  36.6 Managing it.
+  37.6 When price reaches plus 1R, 4020.5, move the stop to entry.
+  42.6 Now the trade can't lose.
+  43.7 At worst, it's flat.
+  45.4 If order flow clearly turns against you on the way, for example, heavy opposite absorption,
+  49.9 exiting early is fine.
+  51.9 Three things you never do.
+  53.8 Move the stop further away mid-trade.
+  56.2 Add to a losing position.
+  57.9 Take a revenge trade to win it back.
+  60.6 Any one of these can undo everything the order flow told you.
+  63.8 And set a daily limit.
+  65.0 For example, three losses in a day and you're done.
+  67.6 The market will be there tomorrow.
+  69.9 Here's why a loss can still be a good trade.
+  72.2 Say you win 40% of your trades.
+  74.2 Each win makes 2R, each loss costs 1R.
+  77.5 Over 100 trades, 40 wins plus 80R, 60 losses minus 60R, net plus 20R.
+  85.0 You lost most of your trades and still made money.
+  87.9 But this only works if every loss really stops at 1R.
+  91.4 Widen a few stops, let a few losers run to minus 2.5R and the whole edge disappears.
+  96.9 Your job isn't to avoid losses.
+  98.8 It's to keep them the same small size every time.

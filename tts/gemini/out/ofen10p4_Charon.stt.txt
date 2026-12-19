@@ -1,65 +1,52 @@
-   0.0 Narrate in clear, warm, confident, international English, like a calm senior trading educator
-   5.8 on a premium YouTube course.
-   8.1 Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer
-  13.2 pause between paragraphs.
-  15.2 Read numbers naturally.
-  16.7 4,000 is 4,000, 3992 is 3992, 4011 is 4011, 4006 is 4006.
-  28.0 Words to the viewer get a real pause after them.
-  30.8 This is one part of a longer episode.
-  33.0 Speak only the transcript lines below, each exactly once in order.
-  37.0 Do not add any words, greetings, intros, outros, or sign-offs.
-  40.8 Do not continue the story.
-  42.3 Do not repeat any line.
-  45.6 4,006.
-  47.4 Setup 8.
-  48.6 Session acceptance break.
-  49.9 London or New York breaks the previous session's closed value, holds, and builds volume beyond
-  54.7 it.
-  55.7 Stop on the first retest of the edge with positive delta or absorption.
-  59.7 Stop back inside the previous session's value.
-  62.4 Wrong if price falls quickly back in, then think rotation instead.
-  66.0 Never use a developing POC as the level.
-  69.0 Episode 5.
-  70.0 London holds above Asia's value area high at 4,000, then the retest.
-  74.4 Setup 9.
-  75.4 Iceberg defense.
-  76.4 At a marked level, the same price refills again and again, traded size far larger
-  81.4 than shown.
-  82.5 Price can't pass.
-  84.0 When a candle closes away from it, enter after that close.
-  87.7 Stop just beyond the iceberg's price.
-  89.8 Wrong if the iceberg is cleared and price trades through.
-  92.8 Episode 8.
-  93.8 4,010 refilled 32 times, 640 contracts.
-  97.9 Price never printed 4,011 and dropped to 4,002.
- 101.6 Setup 10.
- 102.8 Exhaustion at the band.
- 104.4 Normal or balanced day only, never a trend day.
- 107.6 Price pushes into the second BWAP band or a previous session extreme, with aggressive
- 111.7 volume shrinking at each new price.
- 114.0 Enter on the closed back inside.
- 116.1 Stop beyond the exhaustion high.
- 117.9 Target VWAP.
- 119.2 Wrong if price starts hugging the band.
- 121.6 Episode 7.
- 122.6 The rally to 4,022 with ask volume 190, 150, 35, 9, 4, then back to 4,10.
- 130.1 Now one complete trade.
- 131.5 Every step.
- 132.5 Gold futures for reading, spot for execution.
- 135.5 Basis measured before the session as in episode 3.
- 138.9 Context.
- 139.9 Yesterday's value, 4,000 to 4,022.
- 142.7 Today opens at 39.95, below value.
- 145.7 The market is trying to leave balance to the downside.
- 148.2 Bias, bearish.
- 150.0 Shortside setups only.
- 151.8 Levels written in the morning.
- 153.5 Yesterday's value area low, 4,000.
- 155.9 Today's VWAP, 39.98.
- 158.4 Yesterday's low, 39.84.
- 160.7 No major news in the window.
- 162.7 The plan.
- 163.7 If price rallies back to 4,000, watch whether sellers defend it.
- 167.1 Setup 1.
- 168.1 Two edge defense.
- 169.1 Shortside.
+   0.4 Setup 8.
+   1.6 Session acceptance break.
+   2.9 London or New York breaks the previous session's closed value, holds, and builds volume beyond
+   7.8 it.
+   8.2 Enter on the first retest of the edge with positive delta or absorption.
+  13.6 Stop back inside the previous session's value.
+  16.2 Wrong if price falls quickly back in, then think rotation instead.
+  19.8 Never use a developing POC as the level.
+  22.8 Episode 5.
+  23.8 London holds above Asia's value area high at 4,000, then the retest.
+  28.3 Setup 9.
+  29.3 Iceberg defense.
+  30.3 At a marked level, the same price refills again and again, traded size far larger
+  35.3 than shown.
+  36.3 Price can't pass.
+  37.8 When a candle closes away from it, enter after that close.
+  41.6 Stop just beyond the iceberg's price.
+  43.6 Wrong if the iceberg is cleared and price trades through.
+  46.6 Episode 8.
+  47.6 4,010 refilled 32 times, 640 contracts.
+  51.8 Price never printed 4,011 and dropped to 4,002.
+  55.4 Setup 10.
+  56.6 Exhaustion at the band.
+  58.3 Normal or balanced day only, never a trend day.
+  61.4 Price pushes into the second BWAP band or a previous session extreme, with aggressive
+  65.6 volume shrinking at each new price.
+  67.8 Enter on the closed back inside.
+  69.9 Stop beyond the exhaustion high.
+  71.8 Target VWAP.
+  73.0 Wrong if price starts hugging the band.
+  75.4 Episode 7.
+  76.4 The rally to 4,022 with ask volume 190, 150, 35, 9, 4, then back to 4,10.
+  83.9 Now one complete trade.
+  85.3 Every step.
+  86.3 Gold futures for reading, spot for execution.
+  89.3 Basis measured before the session as in episode 3.
+  92.8 Context.
+  93.8 Yesterday's value, 4,000 to 4,022.
+  96.5 Today opens at 39.95, below value.
+  99.5 The market is trying to leave balance to the downside.
+ 102.0 Bias, bearish.
+ 103.8 Shortside setups only.
+ 105.7 Levels written in the morning.
+ 107.3 Yesterday's value area low, 4,000.
+ 109.8 Today's VWAP, 39.98.
+ 112.3 Yesterday's low, 39.84.
+ 114.5 No major news in the window.
+ 116.5 The plan.
+ 117.5 If price rallies back to 4,000, watch whether sellers defend it.
+ 120.9 Setup 1.
+ 121.9 Two edge defense.
+ 122.9 Shortside.

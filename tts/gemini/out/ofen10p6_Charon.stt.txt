@@ -1,115 +1,78 @@
-   0.0 Narrate in clear, warm, confident international English, like a calm senior trading educator
-   6.1 on a premium YouTube course.
-   8.6 Natural pace, about 2.6 words per second.
-  11.8 Short pauses between sentences, slightly longer pause between paragraphs.
-  16.4 Read numbers naturally, 4000 equals 4000, 39.92 equals 39.92, 40.11 equals 40.11, 40.06
-  27.6 equals 40.06.
-  30.0 Questions to the viewer get a real pause after them.
-  32.9 This is one part of a longer episode.
-  35.6 Speak only the transcript lines below, each exactly once in order.
-  40.6 Do not add any words, greetings, intros, outros or sign-offs.
-  45.2 Do not continue the story, do not repeat any line.
-  48.8 Director's notes, performance guidance only, never speak these words.
-  53.4 Line 1, calm, clear teacher.
-  56.4 Line 2, calm, clear teacher.
-  59.3 Line 3, calm, clear teacher.
-  62.4 Line 4, calm, clear teacher.
-  65.3 Line 5, calm, clear teacher.
-  68.1 Okay, so take a deep breath.
-  71.0 Let's look at this together.
-  72.7 You see that long upper wake on the current candle?
-  75.2 It poked right up through that major 4000 level, but it's pulling back already, alright?
-  80.4 That's called a bearish rejection.
-  82.8 And with the price sitting at 39.92 right now, it's clear the market is hesitating.
-  89.1 But what's really interesting here is the volume.
-  91.6 You see that volume spike?
-  93.4 It's showing very high on the chart, which means that that quick push was met with a lot of
-  97.7 selling pressure immediately.
-  98.7 Yeah, it's a massive power struggle.
- 100.8 And the fact that we've had four higher closes in a row just adds more tension to
- 104.7 the whole setup right here.
- 106.5 So what do we do?
- 107.5 Well, in a scenario like this, the absolute best tool we have in our ass now is patience.
- 112.8 Because we have two very clear and very specific levels to watch here.
- 116.2 On the upside, we have the high at 4000 and 11.
- 119.2 And on the downside, our pivot low down at 4006.
- 123.4 Until price decisively picks a lane and really breaks out of this range, well, it would really
- 128.1 just be reckless for you to force a trade.
- 130.2 So let's just stay disciplined and wait for the market to make its next move.
- 134.3 Practice in this order.
- 135.8 First bar replay on futures.
- 137.8 One setup at a time until you can spot it fast.
- 141.0 Then a demo account in real time.
- 143.5 After 50 journal trades, do the maths.
- 145.9 One rate, average our expectancy.
- 148.7 Keep what works, drop what doesn't.
- 151.5 Practice round.
- 152.5 Three quick situations.
- 153.5 Pause the video, answer, then check.
- 157.0 Scenario one.
- 158.0 Your account is $10,000 and you risk 1%.
- 160.9 On spot gold, the stop is 8 points away.
- 163.4 What size do you trade?
- 165.2 0.12 lots.
- 167.0 1% is $100.
- 168.7 8 points times $100 per lot is $800 per lot.
- 172.1 100 divided by 800 is 0.125.
- 175.5 And down, 0.12.
- 178.1 Scenario two.
- 179.1 Along at $4,010, stop at $4,004 and the next re-level is $4,016.
- 183.9 Do you take it?
- 185.4 Skip it.
- 186.4 6 points of reward against 6 points of risk is only one R. Below 1.5R, there's no room
- 190.7 for a trade.
- 192.4 Scenario three.
- 193.4 A trend day.
- 194.4 Narrow initial balance, price extending up and hugging the upper band.
- 197.9 Set up 10, exhaustion at the band, looks tempting.
- 200.6 Do you short?
- 201.6 No.
- 203.2 Trend fades are for normal or balanced days only.
- 205.6 On a trend day, only setups 1, 5 and 6.
- 208.5 Never fade.
- 209.9 If you got all three, you have what most traders never build.
- 212.9 Rules that decide before motions do.
- 215.4 The whole series.
- 216.9 Episode one.
- 217.9 Markets are auctions and candles hide the fight.
- 219.9 Two.
- 220.9 The order book and why price moves when liquidity runs out.
- 223.9 Three.
- 224.9 Which volume you can trust?
- 226.3 Futures vs.
- 227.3 Spot and the basis.
- 228.3 Four.
- 229.3 Volume profile and market profile.
- 230.7 Where the market did business.
- 232.5 Five.
- 233.5 VWAP.
- 234.5 The three sessions.
- 235.5 The first hour.
- 236.5 And day types.
- 237.5 Six.
- 238.5 Inside the candle.
- 239.5 Tape.
- 240.5 Footprint.
- 241.5 Delta.
- 242.5 CBD.
- 243.5 And divergence.
- 244.5 Seven.
- 245.5 Effort vs.
- 246.5 Result.
- 247.5 Invalence.
- 248.5 Absorption.
- 249.5 And exhaustion.
- 250.5 Eight.
- 251.5 Stops.
- 252.5 Sweeps.
- 253.5 Traps.
- 254.5 Icebergs.
- 255.5 And spoofing.
- 256.5 Nine.
- 257.5 Context first.
- 258.5 Value migration.
- 259.5 Unfinished business.
- 260.5 And when not to trade.
+   0.8 Practice in this order.
+   2.2 First bar replay on futures.
+   4.2 One setup at a time until you can spot it fast.
+   7.4 Then a demo account in real time.
+   9.9 After 50 journal trades, do the maths.
+  12.3 One rate, average our expectancy.
+  15.1 Keep what works, drop what doesn't.
+  17.9 Practice round.
+  18.9 Three quick situations.
+  19.9 Pause the video, answer, then check.
+  23.4 Scenario one.
+  24.4 Your account is $10,000 and you risk 1%.
+  27.3 On spot gold, the stop is 8 points away.
+  29.8 What size do you trade?
+  31.6 0.12 lots.
+  33.4 1% is $100.
+  35.1 8 points times $100 per lot is $800 per lot.
+  38.5 100 divided by 800 is 0.125.
+  41.9 And down, 0.12.
+  44.5 Scenario two.
+  45.5 Along at $4,010, stop at $4,004 and the next re-level is $4,016.
+  50.3 Do you take it?
+  51.8 Skip it.
+  52.8 6 points of reward against 6 points of risk is only one R. Below 1.5R, there's no room
+  57.1 for a trade.
+  58.8 Scenario three.
+  59.8 A trend day.
+  60.8 Narrow initial balance, price extending up and hugging the upper band.
+  64.3 Set up 10, exhaustion at the band, looks tempting.
+  67.0 Do you short?
+  68.0 No.
+  68.9 Exhaustion fades are for normal or balance days only.
+  72.2 On a trend day, only setups 1, 5 and 6.
+  75.1 Never fade.
+  76.5 If you got all three, you have what most traders never build.
+  79.5 Rules that decide before motions do.
+  82.0 The whole series.
+  83.5 Episode one.
+  84.5 Markets are auctions and candles hide the fight.
+  86.5 Two.
+  87.5 The order book and why price moves when liquidity runs out.
+  90.5 Three.
+  91.5 Which volume you can trust?
+  93.0 Futures vs.
+  94.0 Spot and the basis.
+  95.0 Four.
+  96.0 Volume profile and market profile.
+  97.3 Where the market did business.
+  99.1 Five.
+ 100.1 VWAP.
+ 101.1 The three sessions.
+ 102.1 The first hour.
+ 103.1 And day types.
+ 104.1 Six.
+ 105.1 Inside the candle.
+ 106.1 Tape.
+ 107.1 Footprint.
+ 108.1 Delta.
+ 109.1 CBD.
+ 110.1 And divergence.
+ 111.1 Seven.
+ 112.1 Effort vs.
+ 113.1 Result.
+ 114.1 Invalence.
+ 115.1 Absorption.
+ 116.1 And exhaustion.
+ 113.1 Eight.
+ 113.7 Stops.
+ 114.3 Sweeps.
+ 114.8 Traps.
+ 115.4 Icebergs.
+ 116.0 And spoofing.
+ 117.1 Nine.
+ 118.5 Context first.
+ 119.9 Value migration.
+ 121.2 Unfinished business.
+ 122.6 And when not to trade.
+ 125.6 And today: risk, the ten setups, one win and one honest loss.
