@@ -1,0 +1,1316 @@
+1
+00:00:04,400 --> 00:00:05,400
+Two trades.
+
+2
+00:00:05,400 --> 00:00:08,700
+Same market, same checklist, same kind of setup.
+
+3
+00:00:08,700 --> 00:00:11,200
+One makes two and a half times the risk.
+
+4
+00:00:11,200 --> 00:00:14,700
+The other loses exactly one unit of risk.
+
+5
+00:00:14,700 --> 00:00:16,400
+Both were good trades.
+
+6
+00:00:16,400 --> 00:00:19,600
+If that sounds wrong, this episode is for you.
+
+7
+00:00:19,600 --> 00:00:22,000
+Nine episodes taught you to read the market.
+
+8
+00:00:22,000 --> 00:00:25,556
+This one teaches you to survive it: where the stop goes,
+
+9
+00:00:25,556 --> 00:00:29,113
+how big to trade, ten setups that tie everything together, a
+
+10
+00:00:29,113 --> 00:00:32,347
+full trade from plan to exit, and an honest loss.
+
+11
+00:00:36,225 --> 00:00:37,879
+Remember the long from Episode 9.
+
+12
+00:00:38,700 --> 00:00:41,690
+Price came back to yesterday's value area high, 4,014.
+
+13
+00:00:41,690 --> 00:00:44,863
+Sellers were absorbed, delta flipped to plus 900,
+
+14
+00:00:44,863 --> 00:00:48,086
+and buy imbalances stacked from 4,014 to 4,016.
+
+15
+00:00:48,086 --> 00:00:49,600
+Entry 4,015.
+
+16
+00:00:49,600 --> 00:00:52,000
+Where does the stop go?
+
+17
+00:00:52,000 --> 00:00:56,200
+Order flow gives a clean answer: where the idea is proven wrong.
+
+18
+00:00:56,200 --> 00:01:01,104
+The idea was: buyers are defending 4,014, above VWAP.
+
+19
+00:01:01,104 --> 00:01:03,577
+The lowest print of the absorbed zone
+
+20
+00:01:03,577 --> 00:01:06,100
+was 4,012.8, and VWAP sits at 4,011.
+
+21
+00:01:06,100 --> 00:01:10,600
+If price trades below both, the buyers lost and the context is broken.
+
+22
+00:01:10,600 --> 00:01:13,993
+So the stop goes beyond both, at 4,009.5.
+
+23
+00:01:13,993 --> 00:01:14,339
+Risk:
+
+24
+00:01:14,339 --> 00:01:15,700
+5.5 points.
+
+25
+00:01:15,700 --> 00:01:20,700
+The common mistake is a stop right next to entry, like 4,014.5.
+
+26
+00:01:20,700 --> 00:01:20,700
+Half a point.
+
+27
+00:01:20,700 --> 00:01:26,600
+Normal market noise takes that out in seconds, even when you were right.
+
+28
+00:01:26,600 --> 00:01:29,818
+If you want to risk less money, trade a smaller size.
+
+29
+00:01:29,818 --> 00:01:33,000
+Never move the stop into the noise to make the risk look smaller.
+
+30
+00:01:33,000 --> 00:01:33,000
+Now size.
+
+31
+00:01:33,000 --> 00:01:36,624
+Say the account is five thousand dollars and
+
+32
+00:01:36,624 --> 00:01:40,299
+you risk one percent per trade: fifty dollars.
+
+33
+00:01:40,299 --> 00:01:43,874
+On spot gold, one standard lot is a hundred ounces,
+
+34
+00:01:43,874 --> 00:01:47,500
+so each one-dollar move is a hundred dollars per lot.
+
+35
+00:01:47,500 --> 00:01:50,200
+Check your own broker's contract size; they differ.
+
+36
+00:01:50,200 --> 00:01:51,493
+Stop distance:
+
+37
+00:01:51,493 --> 00:01:53,000
+5.5 points.
+
+38
+00:01:53,000 --> 00:01:54,808
+Risk per lot:
+
+39
+00:01:54,808 --> 00:01:57,600
+5.5 times 100, 550 dollars.
+
+40
+00:01:57,600 --> 00:01:57,600
+Size:
+
+41
+00:01:57,600 --> 00:02:02,100
+50 divided by 550, 0.09 lots.
+
+42
+00:02:02,100 --> 00:02:04,000
+Round down, never up.
+
+43
+00:02:04,000 --> 00:02:05,975
+If the stop needed to be 11
+
+44
+00:02:05,975 --> 00:02:08,000
+points, the size would be 0.04 lots.
+
+45
+00:02:08,000 --> 00:02:09,437
+The dollar risk stays fifty.
+
+46
+00:02:09,437 --> 00:02:10,531
+Only the size changes.
+
+47
+00:02:11,831 --> 00:02:14,631
+The rule: choose the stop from the market.
+
+48
+00:02:14,631 --> 00:02:16,817
+Then calculate the size from the stop.
+
+49
+00:02:16,817 --> 00:02:18,631
+Never the other way around.
+
+50
+00:02:18,631 --> 00:02:21,931
+That fifty dollars is now your unit of risk, called 1R.
+
+51
+00:02:21,931 --> 00:02:25,431
+A trade that makes a hundred and twenty is plus 2.4R.
+
+52
+00:02:25,431 --> 00:02:28,331
+A loss that hits the stop is minus 1R.
+
+53
+00:02:28,331 --> 00:02:33,131
+Thinking in R makes every trade comparable, whatever the size.
+
+54
+00:02:33,131 --> 00:02:34,231
+Target: the next real level.
+
+55
+00:02:34,231 --> 00:02:37,331
+For this long, the week's high at 4,028.
+
+56
+00:02:37,331 --> 00:02:42,131
+13 points of reward against 5.5 of risk, about 2.4R.
+
+57
+00:02:42,131 --> 00:02:45,642
+If the next level is less than about one and
+
+58
+00:02:45,642 --> 00:02:49,231
+a half R away, there's no room for a trade.
+
+59
+00:02:49,231 --> 00:02:49,231
+Skip it.
+
+60
+00:02:49,231 --> 00:02:50,783
+Managing it.
+
+61
+00:02:50,783 --> 00:02:55,331
+When price reaches plus 1R, 4,020.5, move the stop to entry.
+
+62
+00:02:55,331 --> 00:02:57,031
+Now the trade can't lose; at worst it's flat.
+
+63
+00:02:57,031 --> 00:03:00,961
+If order flow clearly turns against you on the way,
+
+64
+00:03:00,961 --> 00:03:04,498
+for example heavy opposite absorption, exiting early is fine.
+
+65
+00:03:05,431 --> 00:03:05,431
+Three things you never do.
+
+66
+00:03:05,431 --> 00:03:07,831
+Move the stop further away mid-trade.
+
+67
+00:03:07,831 --> 00:03:09,531
+Add to a losing position.
+
+68
+00:03:09,531 --> 00:03:12,231
+Take a revenge trade to "win it back".
+
+69
+00:03:12,231 --> 00:03:15,431
+Any one of these can undo everything the order flow told you.
+
+70
+00:03:15,431 --> 00:03:16,631
+And set a daily limit.
+
+71
+00:03:16,631 --> 00:03:19,231
+For example: three losses in a day, and you're done.
+
+72
+00:03:19,231 --> 00:03:21,531
+The market will be there tomorrow.
+
+73
+00:03:21,531 --> 00:03:23,831
+Here's why a loss can still be a good trade.
+
+74
+00:03:23,831 --> 00:03:25,831
+Say you win 40 percent of your trades.
+
+75
+00:03:25,831 --> 00:03:29,131
+Each win makes 2R, each loss costs 1R.
+
+76
+00:03:29,131 --> 00:03:31,782
+Over a hundred trades:
+
+77
+00:03:31,782 --> 00:03:33,861
+40 wins, plus 80R.
+
+78
+00:03:33,861 --> 00:03:35,941
+60 losses, minus 60R.
+
+79
+00:03:36,631 --> 00:03:36,631
+Net: plus 20R.
+
+80
+00:03:36,631 --> 00:03:39,531
+You lost most of your trades and still made money.
+
+81
+00:03:39,531 --> 00:03:43,031
+But this only works if every loss really stops at 1R.
+
+82
+00:03:43,031 --> 00:03:45,916
+Widen a few stops, let a few losers run
+
+83
+00:03:45,916 --> 00:03:48,531
+to minus 2.5R, and the whole edge disappears.
+
+84
+00:03:48,531 --> 00:03:50,431
+Your job isn't to avoid losses.
+
+85
+00:03:50,431 --> 00:03:52,603
+It's to keep them the same small size every time.
+
+86
+00:03:53,903 --> 00:03:55,703
+The playbook has two steps.
+
+87
+00:03:55,703 --> 00:04:00,103
+First, decide the bias from context, using Episodes 5 and 9.
+
+88
+00:04:00,103 --> 00:04:02,503
+Then only take setups that fit that bias.
+
+89
+00:04:02,503 --> 00:04:05,478
+Bullish: opened above yesterday's value, price above
+
+90
+00:04:05,478 --> 00:04:08,503
+VWAP, acceptance higher, CVD rising with price.
+
+91
+00:04:08,503 --> 00:04:10,803
+Long-side setups only.
+
+92
+00:04:10,803 --> 00:04:12,088
+Bearish: the mirror.
+
+93
+00:04:12,088 --> 00:04:13,503
+Short-side only.
+
+94
+00:04:13,503 --> 00:04:19,303
+Neutral or balance: opened inside value, a D-shaped profile, price chopping across VWAP.
+
+95
+00:04:19,303 --> 00:04:22,303
+Fading the edges and rotating toward the POC.
+
+96
+00:04:22,303 --> 00:04:26,756
+Trend day: narrow initial balance, extension in one direction.
+
+97
+00:04:27,903 --> 00:04:27,903
+Continuation setups only.
+
+98
+00:04:27,903 --> 00:04:29,103
+Never fade.
+
+99
+00:04:29,103 --> 00:04:31,603
+And if there's no clear bias, trade less.
+
+100
+00:04:31,603 --> 00:04:33,103
+Skip is a position.
+
+101
+00:04:33,103 --> 00:04:36,803
+These ten setups are general, educational frameworks built from this series.
+
+102
+00:04:36,803 --> 00:04:39,703
+They're not signals, and they're not our own trading system.
+
+103
+00:04:39,703 --> 00:04:42,403
+Every example uses numbers you've already seen.
+
+104
+00:04:42,403 --> 00:04:44,703
+Setup one: value-edge defense.
+
+105
+00:04:44,703 --> 00:04:48,803
+Bias directional: today opened outside yesterday's value in your direction.
+
+106
+00:04:48,803 --> 00:04:52,903
+Location: yesterday's value edge, ideally with VWAP close by.
+
+107
+00:04:52,903 --> 00:04:56,078
+Trigger: price pulls back to the edge, opposite aggression
+
+108
+00:04:56,078 --> 00:04:59,303
+gets absorbed, delta flips your way with stacked imbalances.
+
+109
+00:04:59,303 --> 00:05:02,103
+Stop beyond the absorbed zone and the level.
+
+110
+00:05:02,103 --> 00:05:05,503
+Target the next marked level, at least 1.5R.
+
+111
+00:05:05,503 --> 00:05:08,703
+Wrong if price closes back inside yesterday's value.
+
+112
+00:05:08,703 --> 00:05:15,703
+Example: the Episode 9 long, 4,015, stop 4,009.5, target 4,028.
+
+113
+00:05:15,703 --> 00:05:18,103
+Setup two: stop-run reclaim.
+
+114
+00:05:18,103 --> 00:05:22,103
+Location: a clean low touched more than once, with stops behind it.
+
+115
+00:05:22,103 --> 00:05:24,723
+Trigger: the level breaks on heavy volume, but delta
+
+116
+00:05:24,723 --> 00:05:27,103
+is weak and the candle closes back above.
+
+117
+00:05:27,103 --> 00:05:28,903
+Enter only after that close.
+
+118
+00:05:28,903 --> 00:05:31,103
+Stop beyond the sweep's extreme.
+
+119
+00:05:31,103 --> 00:05:33,303
+Target the prior high or POC.
+
+120
+00:05:33,303 --> 00:05:35,578
+Wrong if the next candles close beyond the
+
+121
+00:05:35,578 --> 00:05:37,903
+level with delta confirming: that was a breakout.
+
+122
+00:05:37,903 --> 00:05:43,378
+Example from Episode 8: sweep to 3,986, close
+
+123
+00:05:43,378 --> 00:05:48,903
+3,993, delta minus 190, stop 3,984, target 4,005.
+
+124
+00:05:48,903 --> 00:05:52,003
+That's 12 points against 9, about 1.3R.
+
+125
+00:05:52,003 --> 00:05:54,290
+Below our 1.5R minimum, so with this playbook you'd only
+
+126
+00:05:54,290 --> 00:05:56,348
+take it if the next level is further away.
+
+127
+00:05:57,648 --> 00:06:00,548
+Setup three: failed-breakout trap.
+
+128
+00:06:00,548 --> 00:06:01,948
+Neutral or range day.
+
+129
+00:06:01,948 --> 00:06:05,326
+Trigger: a breakout with a big delta, no follow-through,
+
+130
+00:06:05,326 --> 00:06:08,548
+a close back inside, then the delta flips.
+
+131
+00:06:08,548 --> 00:06:10,448
+Enter on the close back inside.
+
+132
+00:06:10,448 --> 00:06:12,248
+Stop beyond the trap's extreme.
+
+133
+00:06:12,248 --> 00:06:15,448
+Target the other side of the range or the POC.
+
+134
+00:06:15,448 --> 00:06:19,048
+Skip breakouts without a big delta; nobody's trapped.
+
+135
+00:06:19,048 --> 00:06:26,248
+Episode 8: sell 4,008, stop 4,015.5, target 3,998, about 1.3R.
+
+136
+00:06:26,248 --> 00:06:30,648
+Again below 1.5R: a skip, unless the range's other side is further.
+
+137
+00:06:30,648 --> 00:06:33,548
+Setup four: poor-high failed auction.
+
+138
+00:06:33,548 --> 00:06:34,948
+Neutral or bearish.
+
+139
+00:06:34,948 --> 00:06:37,391
+Price takes yesterday's poor high, but on far
+
+140
+00:06:37,391 --> 00:06:39,948
+below normal volume, and closes back under.
+
+141
+00:06:39,948 --> 00:06:41,448
+Stop above the failure high.
+
+142
+00:06:41,448 --> 00:06:43,248
+Target the value area low.
+
+143
+00:06:43,248 --> 00:06:45,648
+Wrong if two thirty-minute closes hold above.
+
+144
+00:06:45,648 --> 00:06:47,448
+Skip on trend days.
+
+145
+00:06:47,448 --> 00:06:55,048
+Episode 9: sell 4,016, stop 4,022.5, target 4,002, about 2.2R.
+
+146
+00:06:55,048 --> 00:06:58,048
+Setup five: stacked-imbalance retest.
+
+147
+00:06:58,048 --> 00:07:00,448
+Trending, in the direction that created the zone.
+
+148
+00:07:00,448 --> 00:07:04,648
+First return into the zone, it holds, delta turns back with the trend.
+
+149
+00:07:04,648 --> 00:07:06,848
+Stop just beyond the far side of the zone.
+
+150
+00:07:06,848 --> 00:07:09,948
+Wrong if price trades through printing opposite imbalances.
+
+151
+00:07:09,948 --> 00:07:12,148
+Skip zones built on tiny numbers.
+
+152
+00:07:12,148 --> 00:07:19,948
+Episode 7: zone 4,002 to 4,004, return to 4,003, hold, rally to 4,018.
+
+153
+00:07:19,948 --> 00:07:22,648
+Setup six: hidden-divergence pullback.
+
+154
+00:07:22,648 --> 00:07:23,648
+Trend continuation.
+
+155
+00:07:23,648 --> 00:07:27,930
+A pullback into VWAP, the POC or a level makes a higher low,
+
+156
+00:07:27,930 --> 00:07:32,048
+while CVD makes a lower low: sellers pushed and price wouldn't fall.
+
+157
+00:07:32,048 --> 00:07:35,448
+Enter when price confirms, like breaking the pullback's minor high.
+
+158
+00:07:35,448 --> 00:07:37,048
+Stop below the higher low.
+
+159
+00:07:37,048 --> 00:07:38,848
+Skip big-news days.
+
+160
+00:07:38,848 --> 00:07:42,341
+Episode 6: lows 3,970 then 3,980, while CVD
+
+161
+00:07:42,341 --> 00:07:45,448
+went from minus 300 to minus 700.
+
+162
+00:07:45,448 --> 00:07:48,048
+Setup seven: value rotation.
+
+163
+00:07:48,048 --> 00:07:50,348
+Balance day, open inside value.
+
+164
+00:07:50,348 --> 00:07:52,753
+Price fails outside value, comes back in with
+
+165
+00:07:52,753 --> 00:07:55,348
+absorption or a bullish divergence at the edge.
+
+166
+00:07:55,348 --> 00:07:57,048
+Enter on the close back inside.
+
+167
+00:07:57,048 --> 00:07:58,448
+Target the POC.
+
+168
+00:07:58,448 --> 00:08:00,948
+Wrong if price gets accepted outside value.
+
+169
+00:08:00,948 --> 00:08:02,448
+Never on trend days.
+
+170
+00:08:02,448 --> 00:08:05,873
+Episode 6: new low at the value area low, 3,948,
+
+171
+00:08:05,873 --> 00:08:09,299
+with fading sell delta, back to the POC at 3,965.
+
+172
+00:08:10,799 --> 00:08:13,299
+Setup eight: session acceptance break.
+
+173
+00:08:13,299 --> 00:08:15,924
+London or New York breaks the previous session's
+
+174
+00:08:15,924 --> 00:08:18,599
+closed value, holds, and builds volume beyond it.
+
+175
+00:08:18,599 --> 00:08:23,999
+Enter on the first retest of the edge with positive delta or absorption.
+
+176
+00:08:23,999 --> 00:08:26,599
+Stop back inside the previous session's value.
+
+177
+00:08:26,599 --> 00:08:30,199
+Wrong if price falls quickly back in: then think rotation instead.
+
+178
+00:08:30,199 --> 00:08:33,199
+Never use a developing POC as the level.
+
+179
+00:08:33,199 --> 00:08:34,199
+Episode 5:
+
+180
+00:08:34,199 --> 00:08:38,699
+London holds above Asia's value area high at 4,000, then the retest.
+
+181
+00:08:38,699 --> 00:08:40,699
+Setup nine: iceberg defense.
+
+182
+00:08:40,699 --> 00:08:44,028
+At a marked level, the same price refills again
+
+183
+00:08:44,028 --> 00:08:47,357
+and again, traded size far larger than shown, price
+
+184
+00:08:47,357 --> 00:08:50,736
+can't pass, then a candle closes away from it.
+
+185
+00:08:50,736 --> 00:08:51,999
+Enter after that close.
+
+186
+00:08:51,999 --> 00:08:53,999
+Stop just beyond the iceberg's price.
+
+187
+00:08:53,999 --> 00:08:56,999
+Wrong if the iceberg is cleared and price trades through.
+
+188
+00:08:56,999 --> 00:08:57,999
+Episode 8:
+
+189
+00:08:57,999 --> 00:09:01,874
+4,010 refilled 32 times, 640 contracts, price
+
+190
+00:09:01,874 --> 00:09:05,799
+never printed 4,011 and dropped to 4,002.
+
+191
+00:09:05,799 --> 00:09:08,699
+Setup ten: exhaustion at the band.
+
+192
+00:09:08,699 --> 00:09:11,799
+Normal or balance day only, never a trend day.
+
+193
+00:09:11,799 --> 00:09:14,974
+Price pushes into the second VWAP band or a previous
+
+194
+00:09:14,974 --> 00:09:18,199
+session extreme, with aggressive volume shrinking at each new price.
+
+195
+00:09:18,199 --> 00:09:20,299
+Enter on the close back inside.
+
+196
+00:09:20,299 --> 00:09:22,199
+Stop beyond the exhaustion high.
+
+197
+00:09:22,199 --> 00:09:23,399
+Target VWAP.
+
+198
+00:09:23,399 --> 00:09:25,799
+Wrong if price starts hugging the band.
+
+199
+00:09:25,799 --> 00:09:30,024
+Episode 7: the rally to 4,022 with ask volume
+
+200
+00:09:30,024 --> 00:09:34,299
+190, 150, 35, 9, 4, then back to 4,010.
+
+201
+00:09:34,299 --> 00:09:36,699
+Now one complete trade, every step.
+
+202
+00:09:36,699 --> 00:09:40,335
+Gold futures for reading, spot for execution, basis
+
+203
+00:09:40,335 --> 00:09:44,199
+measured before the session, as in Episode 3.
+
+204
+00:09:44,199 --> 00:09:44,199
+Context.
+
+205
+00:09:44,199 --> 00:09:45,701
+Yesterday's value:
+
+206
+00:09:46,899 --> 00:09:46,899
+4,000 to 4,022.
+
+207
+00:09:46,899 --> 00:09:49,899
+Today opens at 3,995, below value.
+
+208
+00:09:49,899 --> 00:09:52,399
+The market is trying to leave balance to the downside.
+
+209
+00:09:52,399 --> 00:09:54,199
+Bias: bearish.
+
+210
+00:09:54,199 --> 00:09:56,099
+Short-side setups only.
+
+211
+00:09:56,099 --> 00:10:00,199
+Levels, written in the morning: yesterday's value area low, 4,000.
+
+212
+00:10:00,199 --> 00:10:02,699
+Today's VWAP, 3,998.
+
+213
+00:10:02,699 --> 00:10:04,899
+Yesterday's low, 3,984.
+
+214
+00:10:04,899 --> 00:10:06,899
+No major news in the window.
+
+215
+00:10:06,899 --> 00:10:11,299
+The plan: if price rallies back to 4,000, watch whether sellers defend it.
+
+216
+00:10:11,299 --> 00:10:13,521
+Setup one, value-edge defense, short side.
+
+217
+00:10:14,921 --> 00:10:16,215
+Price rallies to 4,000.
+
+218
+00:10:16,215 --> 00:10:19,521
+Twelve hundred contracts are bought aggressively at the ask.
+
+219
+00:10:19,521 --> 00:10:22,288
+But price stays stuck between 4,000 and 4,002.
+
+220
+00:10:22,288 --> 00:10:23,512
+Sellers are absorbing.
+
+221
+00:10:23,512 --> 00:10:27,718
+Then the next candle prints delta minus 800, with
+
+222
+00:10:27,718 --> 00:10:31,507
+stacked sell imbalances from 3,999 down to 3,997.
+
+223
+00:10:31,507 --> 00:10:32,821
+Context, level and confirmation agree.
+
+224
+00:10:32,821 --> 00:10:34,487
+Entry:
+
+225
+00:10:34,487 --> 00:10:36,986
+3,998, after that candle closes.
+
+226
+00:10:36,986 --> 00:10:42,757
+Stop above both the absorbed high and the value area low:
+
+227
+00:10:42,757 --> 00:10:43,845
+4,003.5.
+
+228
+00:10:43,845 --> 00:10:46,022
+Risk 5.5 points.
+
+229
+00:10:46,022 --> 00:10:49,921
+Size: one percent, fifty dollars, so 0.09 lots.
+
+230
+00:10:49,921 --> 00:10:53,100
+Target: yesterday's low, 3,984.
+
+231
+00:10:53,100 --> 00:10:55,825
+14 points, about 2.5R.
+
+232
+00:10:55,825 --> 00:10:58,221
+Price drops to 3,992.5.
+
+233
+00:10:58,221 --> 00:10:59,682
+That's plus 1R.
+
+234
+00:10:59,682 --> 00:11:01,303
+Stop moves to entry.
+
+235
+00:11:01,303 --> 00:11:03,736
+The trade can no longer lose.
+
+236
+00:11:03,736 --> 00:11:05,221
+Price reaches 3,984.
+
+237
+00:11:05,221 --> 00:11:05,221
+Target filled.
+
+238
+00:11:05,221 --> 00:11:06,930
+Plus 14 points.
+
+239
+00:11:06,930 --> 00:11:08,111
+Plus 2.5R.
+
+240
+00:11:08,111 --> 00:11:08,899
+Next day.
+
+241
+00:11:08,899 --> 00:11:09,687
+Same checklist.
+
+242
+00:11:09,687 --> 00:11:12,421
+Same kind of setup at the same level.
+
+243
+00:11:12,421 --> 00:11:15,733
+Short at 3,999, stop 4,004.5.
+
+244
+00:11:15,733 --> 00:11:20,521
+This time, price closes back above 4,000 for two thirty-minute periods.
+
+245
+00:11:20,521 --> 00:11:22,433
+It's back inside yesterday's value.
+
+246
+00:11:22,433 --> 00:11:24,521
+The context we traded on is gone.
+
+247
+00:11:24,521 --> 00:11:24,521
+The stop fills.
+
+248
+00:11:24,521 --> 00:11:26,182
+Minus 1R.
+
+249
+00:11:26,182 --> 00:11:26,907
+That's all.
+
+250
+00:11:26,907 --> 00:11:28,358
+One unit of risk.
+
+251
+00:11:28,358 --> 00:11:29,809
+Not two, not five.
+
+252
+00:11:29,809 --> 00:11:31,521
+The plan kept the loss small.
+
+253
+00:11:31,521 --> 00:11:33,195
+Same method, two different results.
+
+254
+00:11:33,195 --> 00:11:35,326
+You can't judge a method by one trade.
+
+255
+00:11:36,121 --> 00:11:37,883
+You judge it over a hundred, and
+
+256
+00:11:37,883 --> 00:11:39,695
+only if every loss stays at 1R.
+
+257
+00:11:39,695 --> 00:11:41,721
+Here's the routine that holds it all together.
+
+258
+00:11:41,721 --> 00:11:44,557
+Before the session: measure the basis.
+
+259
+00:11:44,557 --> 00:11:48,205
+Mark yesterday's POC, value area high and low, high and low.
+
+260
+00:11:48,205 --> 00:11:50,753
+Mark any poor highs or lows and single prints.
+
+261
+00:11:51,521 --> 00:11:51,521
+Note the previous session's closed levels.
+
+262
+00:11:51,521 --> 00:11:55,321
+Check the news calendar and mark the minutes you won't trade.
+
+263
+00:11:55,321 --> 00:11:56,599
+Write your bias.
+
+264
+00:11:56,599 --> 00:11:58,789
+Before every entry: does the context agree?
+
+265
+00:11:58,789 --> 00:12:00,721
+Is price at a level you marked earlier?
+
+266
+00:12:00,721 --> 00:12:02,709
+Does order flow confirm?
+
+267
+00:12:02,709 --> 00:12:04,757
+Is the stop beyond the noise?
+
+268
+00:12:05,921 --> 00:12:07,139
+Is the size calculated from the stop?
+
+269
+00:12:07,139 --> 00:12:10,191
+Is the next level at least 1.5R away?
+
+270
+00:12:10,191 --> 00:12:15,143
+After every trade, the same day, one journal line: date, bias, level, setup
+
+271
+00:12:15,143 --> 00:12:20,096
+number, what confirmed it, entry and stop, result in R, and one lesson.
+
+272
+00:12:21,996 --> 00:12:23,396
+Practise in this order.
+
+273
+00:12:23,396 --> 00:12:25,926
+First bar replay on futures, one setup at
+
+274
+00:12:25,926 --> 00:12:28,596
+a time, until you can spot it fast.
+
+275
+00:12:28,596 --> 00:12:31,096
+Then a demo account in real time.
+
+276
+00:12:31,096 --> 00:12:36,296
+After fifty journaled trades, do the maths: win rate, average R, expectancy.
+
+277
+00:12:36,296 --> 00:12:36,296
+Keep what works.
+
+278
+00:12:36,296 --> 00:12:39,096
+Drop what doesn't.
+
+279
+00:12:39,096 --> 00:12:39,096
+Practice round.
+
+280
+00:12:39,096 --> 00:12:41,096
+Three quick situations.
+
+281
+00:12:41,096 --> 00:12:43,813
+Pause the video, answer, then check.
+
+282
+00:12:44,596 --> 00:12:44,596
+Scenario one.
+
+283
+00:12:44,596 --> 00:12:48,496
+Your account is ten thousand dollars and you risk one percent.
+
+284
+00:12:48,496 --> 00:12:50,996
+On spot gold, the stop is 8 points away.
+
+285
+00:12:50,996 --> 00:12:52,746
+What size do you trade?
+
+286
+00:12:55,650 --> 00:12:57,796
+0.12 lots.
+
+287
+00:12:57,796 --> 00:13:00,786
+One percent is a hundred dollars.
+
+288
+00:13:00,786 --> 00:13:05,571
+8 points times 100 dollars per lot is 800 dollars per lot.
+
+289
+00:13:06,296 --> 00:13:09,896
+A hundred divided by 800 is 0.125.
+
+290
+00:13:09,896 --> 00:13:09,896
+Round down:
+
+291
+00:13:09,896 --> 00:13:11,454
+0.12.
+
+292
+00:13:11,454 --> 00:13:12,175
+Scenario two.
+
+293
+00:13:12,175 --> 00:13:14,660
+A long at 4,010, stop at 4,004,
+
+294
+00:13:14,660 --> 00:13:17,146
+and the next real level is 4,016.
+
+295
+00:13:20,396 --> 00:13:19,751
+Do you take it?
+
+296
+00:13:19,751 --> 00:13:21,911
+Skip it.
+
+297
+00:13:21,911 --> 00:13:24,696
+6 points of reward against 6 points of risk is only 1R.
+
+298
+00:13:24,696 --> 00:13:28,396
+Below 1.5R, there's no room for a trade.
+
+299
+00:13:28,396 --> 00:13:28,396
+Scenario three.
+
+300
+00:13:28,396 --> 00:13:30,009
+A trend day.
+
+301
+00:13:30,009 --> 00:13:33,338
+Narrow initial balance, price extending up and hugging the upper band.
+
+302
+00:13:33,338 --> 00:13:36,151
+Setup ten, exhaustion at the band, looks tempting.
+
+303
+00:13:39,696 --> 00:13:39,578
+Do you short?
+
+304
+00:13:39,578 --> 00:13:40,987
+No.
+
+305
+00:13:40,987 --> 00:13:42,996
+Exhaustion fades are for normal or balance days only.
+
+306
+00:13:42,996 --> 00:13:47,296
+On a trend day, only setups one, five and six.
+
+307
+00:13:47,296 --> 00:13:47,296
+Never fade.
+
+308
+00:13:47,296 --> 00:13:50,692
+If you got all three, you have what most
+
+309
+00:13:50,692 --> 00:13:54,296
+traders never build: rules that decide before emotions do.
+
+310
+00:13:54,296 --> 00:13:55,296
+The whole series.
+
+311
+00:13:55,296 --> 00:13:58,296
+Episode 1: markets are auctions, and candles hide the fight.
+
+312
+00:13:58,296 --> 00:14:02,296
+2: the order book, and why price moves when liquidity runs out.
+
+313
+00:14:02,296 --> 00:14:06,796
+3: which volume you can trust, futures versus spot, and the basis.
+
+314
+00:14:06,796 --> 00:14:10,896
+4: volume profile and Market Profile: where the market did business.
+
+315
+00:14:10,896 --> 00:14:11,896
+5:
+
+316
+00:14:11,896 --> 00:14:15,896
+VWAP, the three sessions, the first hour, and day types.
+
+317
+00:14:15,896 --> 00:14:22,896
+6: inside the candle: tape, footprint, delta, CVD and divergence.
+
+318
+00:14:22,896 --> 00:14:24,496
+7: effort versus result: imbalance, absorption and exhaustion.
+
+319
+00:14:24,496 --> 00:14:29,296
+8: stops, sweeps, traps, icebergs and spoofing.
+
+320
+00:14:29,296 --> 00:14:36,396
+9: context first, value migration, unfinished business, and when not to trade.
+
+321
+00:14:36,396 --> 00:14:40,477
+And today: risk, the ten setups, one win and one honest loss.
+
+322
+00:14:41,877 --> 00:14:43,977
+One last honest reminder.
+
+323
+00:14:43,977 --> 00:14:47,777
+On spot gold and forex, volume-based tools are estimates.
+
+324
+00:14:47,777 --> 00:14:50,524
+Read order flow on futures; execute where you
+
+325
+00:14:50,524 --> 00:14:52,977
+trade, and convert levels with the basis.
+
+326
+00:14:52,977 --> 00:14:55,177
+Thank you for watching the whole series.
+
+327
+00:14:55,177 --> 00:14:58,352
+If it helped, subscribe, and share the playlist with one
+
+328
+00:14:58,352 --> 00:15:01,577
+trader who still thinks a candle tells the whole story.
+
+329
+00:15:01,577 --> 00:15:03,353
+Education only, not financial advice.
+
