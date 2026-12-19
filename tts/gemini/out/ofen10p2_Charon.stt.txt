@@ -1,0 +1,62 @@
+   0.0 Narrate in clear, warm, confident international English, like a calm senior trading educator
+   6.1 on a premium YouTube course.
+   8.8 Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer
+  14.6 pause between paragraphs.
+  17.0 Read numbers naturally.
+  30.7 Questions to the viewer get a real pause after them.
+  34.2 This is one part of a longer episode.
+  36.5 Speak only the transcript lines below, each exactly once in order.
+  40.6 Do not add any words, greetings, intros, outros, or sign-offs.
+  45.0 Do not continue the story.
+  46.3 Do not repeat any line.
+  48.5 Line 1, calm, clear teacher.
+  51.4 Line 2, calm, clear teacher.
+  54.1 Line 3, calm, clear teacher.
+  57.0 Line 4, calm, clear teacher.
+  60.1 Line 5, calm, clear teacher.
+  63.3 Line 6, calm, clear teacher.
+  66.3 Line 7, calm, clear teacher.
+  69.0 The playbook has two steps.
+  70.8 First, decide the bias from context using episodes 5 and 9.
+  75.2 Then only take setups that fit that bias.
+  77.6 Bullish, opened above yesterday's value, price above VWAP, acceptance higher, CVD rising with
+  83.6 price, long side setups only.
+  85.9 Barish, the mirror, short side only.
+  88.6 Neutral or balance, opened inside value, a D-shaped profile, price chopping across VWAP,
+  94.4 fading the edges and rotating toward the POC.
+  97.4 Trendy, narrow initial balance, extension in one direction, continuation setups only,
+ 103.0 never fade.
+ 104.2 And if there's no clear bias, trade less.
+ 106.7 Skip is a position.
+ 108.2 These 10 setups are general educational frameworks built from this series.
+ 111.9 They're not signals and they're not our own trading system.
+ 114.8 Every example uses numbers you've already seen.
+ 117.5 Setup 1, value edge defense.
+ 119.8 Bias, directional, today opened outside yesterday's value in your direction.
+ 123.9 Location, yesterday's value edge, ideally with VWAP close by.
+ 128.0 Trigger, price pulls back to the edge, opposite aggression gets absorbed, delta flips your
+ 132.6 way with stacked imbalances.
+ 134.4 Stop beyond the absorbed zone and the level.
+ 137.2 Target the next marked level, at least 1.5R.
+ 140.6 Wrong if price closes back inside yesterday's value.
+ 143.8 Example, the episode 9 long, 4,015.
+ 146.9 Stop, 4,009.5.
+ 149.0 Target, 4,028.
+ 150.8 Setup 2, stop run reclaim.
+ 153.2 Location, a clean low touched more than once with stops behind it.
+ 157.2 Trigger, the level breaks on heavy volume but delta is weak and the candle closes
+ 161.0 back above.
+ 162.2 Enter only after that close.
+ 164.0 Stop beyond the sweeps extreme.
+ 166.2 Target the prior high or POC.
+ 168.4 Wrong if the next candles close beyond the level with delta confirming.
+ 171.4 That was a breakout.
+ 173.0 Example from episode 8.
+ 174.5 Sweep to 3,986.
+ 176.7 Close 3,993.
+ 178.8 Delta minus 190.
+ 180.3 Stop 3,984.
+ 182.5 Target 4,005.
+ 184.0 That's 12 points against 9, about 1.3R.
+ 187.1 Below our 1.5R minimum, so with this playbook you'd only take it if the next level
+ 190.8 is further away.

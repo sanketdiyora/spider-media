@@ -1,0 +1,83 @@
+   0.0 Narrate in clear, warm, confident, international English,
+   4.4 like a calm, senior trading educator
+   6.8 on a premium YouTube course.
+   9.2 Natural pace, about 2.6 words per second,
+  12.1 short pauses between sentences,
+  14.1 slightly longer pause between paragraphs.
+  16.8 Read numbers naturally.
+  18.4 4,000, 4,000, 39.92, 39.92,
+  23.5 4011, 4011, 40.06, 40.06.
+  29.4 Questions to the viewer get a real pause after them.
+  32.5 This is one part of a longer episode.
+  34.7 Speak only the transcript lines below,
+  37.1 each exactly once in order.
+  39.2 Do not add any words, greetings, intros,
+  41.5 outros, or sign-offs.
+  43.1 Do not continue the story.
+  44.6 Do not repeat any line.
+  46.6 Director's notes, performance guidance only,
+  49.6 never speak these words.
+  51.7 Line one, calm, clear teacher.
+  55.1 Line two, calm, clear teacher.
+  58.3 Line three, calm, clear teacher.
+  61.6 Line four, calm, clear teacher.
+  64.9 Line five, calm, clear teacher.
+  68.2 Now we should talk about the mechanics.
+  70.6 Specifically, we need to focus on support and resistance.
+  74.5 I want you to look at those two horizontal lines
+  76.6 on the chart, around 4,000.
+  78.9 See how the market found its low for the day at 39.92?
+  82.8 There's actually a good technical reason
+  84.4 why it stopped right there,
+  86.0 rather than just continuing downward.
+  88.3 You will notice later on, at 11 in the morning,
+  90.7 it reached 40.11 before that small 10-point correction
+  94.1 back toward 40.06.
+  96.2 And remember, this isn't just one line
+  98.2 or one specific price, two trades.
+ 100.7 Same market, same checklist, same kind of setup.
+ 104.1 One makes two and a half times the risk.
+ 106.5 The other loses exactly one unit of risk.
+ 110.0 Both were good trades.
+ 111.7 If that sounds wrong, this episode is for you.
+ 114.9 Nine episodes taught you to read the market.
+ 117.3 This one teaches you to survive it.
+ 119.5 Where the stop goes, how big to trade,
+ 122.0 10 setups that tie everything together,
+ 124.2 a full trade from plan to exit, and an honest loss.
+ 128.6 Remember the long from episode nine.
+ 130.7 Price came back to yesterday's value area high, 4,014.
+ 134.8 Sellers were absorbed, Delta flipped to plus 900,
+ 137.6 and buy imbalances stacked from 4,014 to 4,016.
+ 141.5 Entry, 4,015.
+ 143.9 Where does the stop go?
+ 146.1 Order flow gives a clean answer.
+ 148.2 Where the idea is proven wrong.
+ 150.4 The idea was buyers are defending 4,014 above VWOP.
+ 154.9 The lowest print of the absorbed zone was 4,012.8,
+ 158.1 and VWOP sits at 4,011.
+ 160.3 If price trades below both, the buyers lost
+ 162.6 and the context is broken.
+ 164.4 So the stop goes beyond both at 4,009.5.
+ 167.7 Risk, 5.5 points.
+ 170.1 The common mistake is a stop right next to entry,
+ 172.7 like 4,014.5.
+ 174.9 Half a point.
+ 176.4 Normal market noise takes that out in seconds,
+ 178.5 even when you were right.
+ 180.4 If you want to risk less money, trade a smaller size.
+ 183.3 Never move the stop into the noise
+ 184.9 to make the risk look smaller.
+ 186.9 Now, size.
+ 188.5 Say the account is $5,000,
+ 190.3 and you risk 1% per trade, $50.
+ 193.5 On spot gold, one standard lot is 100 ounces,
+ 196.4 so each $1 move is $100 per lot.
+ 199.4 Check your own broker's contract size, they differ.
+ 202.2 Stop distance, 5.5 points.
+ 204.9 Risk per lot, 5.5 times 100, $550.
+ 209.5 Size, 50 divided by 550, 0.09 lots.
+ 214.1 Round down, never up.
+ 215.9 If the stop needed to be 11 points,
+ 217.6 the size would be 0.04 lots.
+ 219.9 The dollar risk stays 50, only the size changes.
