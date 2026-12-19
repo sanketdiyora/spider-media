@@ -1,0 +1,290 @@
+[
+ {
+  "name": "ofen10p0",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Two trades. Same market, same checklist, same kind of setup. One makes two and a half times the risk. The other loses exactly one unit of risk. Both were good trades."
+   ],
+   [
+    "calm, clear teacher",
+    "If that sounds wrong, this episode is for you. Nine episodes taught you to read the market. This one teaches you to survive it: where the stop goes, how big to trade, ten setups that tie everything together, a full trade from plan to exit, and an honest loss."
+   ],
+   [
+    "calm, clear teacher",
+    "Remember the long from Episode 9. Price came back to yesterday's value area high, 4,014. Sellers were absorbed, delta flipped to plus 900, and buy imbalances stacked from 4,014 to 4,016. Entry 4,015. Where does the stop go? Order flow gives a clean answer: where the idea is proven wrong."
+   ],
+   [
+    "calm, clear teacher",
+    "The idea was: buyers are defending 4,014, above VWAP. The lowest print of the absorbed zone was 4,012.8, and VWAP sits at 4,011. If price trades below both, the buyers lost and the context is broken. So the stop goes beyond both, at 4,009.5. Risk: 5.5 points."
+   ],
+   [
+    "calm, clear teacher",
+    "The common mistake is a stop right next to entry, like 4,014.5. Half a point. Normal market noise takes that out in seconds, even when you were right. If you want to risk less money, trade a smaller size. Never move the stop into the noise to make the risk look smaller. Now size. Say the account is five thousand dollars and you risk one percent per trade: fifty dollars."
+   ],
+   [
+    "calm, clear teacher",
+    "On spot gold, one standard lot is a hundred ounces, so each one-dollar move is a hundred dollars per lot. Check your own broker's contract size; they differ."
+   ],
+   [
+    "calm, clear teacher",
+    "Stop distance: 5.5 points. Risk per lot: 5.5 times 100, 550 dollars. Size: 50 divided by 550, 0.09 lots. Round down, never up. If the stop needed to be 11 points, the size would be 0.04 lots. The dollar risk stays fifty. Only the size changes."
+   ]
+  ]
+ },
+ {
+  "name": "ofen10p1",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The rule: choose the stop from the market. Then calculate the size from the stop. Never the other way around. That fifty dollars is now your unit of risk, called 1R. A trade that makes a hundred and twenty is plus 2.4R. A loss that hits the stop is minus 1R. Thinking in R makes every trade comparable, whatever the size."
+   ],
+   [
+    "calm, clear teacher",
+    "Target: the next real level. For this long, the week's high at 4,028. 13 points of reward against 5.5 of risk, about 2.4R."
+   ],
+   [
+    "calm, clear teacher",
+    "If the next level is less than about one and a half R away, there's no room for a trade. Skip it. Managing it. When price reaches plus 1R, 4,020.5, move the stop to entry. Now the trade can't lose; at worst it's flat."
+   ],
+   [
+    "calm, clear teacher",
+    "If order flow clearly turns against you on the way, for example heavy opposite absorption, exiting early is fine. Three things you never do. Move the stop further away mid-trade. Add to a losing position. Take a revenge trade to \"win it back\". Any one of these can undo everything the order flow told you."
+   ],
+   [
+    "calm, clear teacher",
+    "And set a daily limit. For example: three losses in a day, and you're done. The market will be there tomorrow. Here's why a loss can still be a good trade."
+   ],
+   [
+    "calm, clear teacher",
+    "Say you win 40 percent of your trades. Each win makes 2R, each loss costs 1R. Over a hundred trades: 40 wins, plus 80R. 60 losses, minus 60R. Net: plus 20R. You lost most of your trades and still made money."
+   ],
+   [
+    "calm, clear teacher",
+    "But this only works if every loss really stops at 1R. Widen a few stops, let a few losers run to minus 2.5R, and the whole edge disappears. Your job isn't to avoid losses. It's to keep them the same small size every time."
+   ]
+  ]
+ },
+ {
+  "name": "ofen10p2",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "The playbook has two steps. First, decide the bias from context, using Episodes 5 and 9. Then only take setups that fit that bias."
+   ],
+   [
+    "calm, clear teacher",
+    "Bullish: opened above yesterday's value, price above VWAP, acceptance higher, CVD rising with price. Long-side setups only. Bearish: the mirror. Short-side only."
+   ],
+   [
+    "calm, clear teacher",
+    "Neutral or balance: opened inside value, a D-shaped profile, price chopping across VWAP. Fading the edges and rotating toward the POC."
+   ],
+   [
+    "calm, clear teacher",
+    "Trend day: narrow initial balance, extension in one direction. Continuation setups only. Never fade. And if there's no clear bias, trade less. Skip is a position."
+   ],
+   [
+    "calm, clear teacher",
+    "These ten setups are general, educational frameworks built from this series. They're not signals, and they're not our own trading system. Every example uses numbers you've already seen. "
+   ],
+   [
+    "calm, clear teacher",
+    "Setup one: value-edge defense. Bias directional: today opened outside yesterday's value in your direction. Location: yesterday's value edge, ideally with VWAP close by. Trigger: price pulls back to the edge, opposite aggression gets absorbed, delta flips your way with stacked imbalances. Stop beyond the absorbed zone and the level. Target the next marked level, at least 1.5R. Wrong if price closes back inside yesterday's value. Example: the Episode 9 long, 4,015, stop 4,009.5, target 4,028."
+   ],
+   [
+    "calm, clear teacher",
+    "Setup two: stop-run reclaim. Location: a clean low touched more than once, with stops behind it. Trigger: the level breaks on heavy volume, but delta is weak and the candle closes back above. Enter only after that close. Stop beyond the sweep's extreme. Target the prior high or POC. Wrong if the next candles close beyond the level with delta confirming: that was a breakout. Example from Episode 8: sweep to 3,986, close 3,993, delta minus 190, stop 3,984, target 4,005. That's 12 points against 9, about 1.3R. Below our 1.5R minimum, so with this playbook you'd only take it if the next level is further away."
+   ]
+  ]
+ },
+ {
+  "name": "ofen10p3",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Setup three: failed-breakout trap. Neutral or range day. Trigger: a breakout with a big delta, no follow-through, a close back inside, then the delta flips. Enter on the close back inside. Stop beyond the trap's extreme. Target the other side of the range or the POC. Skip breakouts without a big delta; nobody's trapped. Episode 8: sell 4,008, stop 4,015.5, target 3,998, about 1.3R. Again below 1.5R: a skip, unless the range's other side is further."
+   ],
+   [
+    "calm, clear teacher",
+    "Setup four: poor-high failed auction. Neutral or bearish. Price takes yesterday's poor high, but on far below normal volume, and closes back under. Stop above the failure high. Target the value area low. Wrong if two thirty-minute closes hold above. Skip on trend days. Episode 9: sell 4,016, stop 4,022.5, target 4,002, about 2.2R."
+   ],
+   [
+    "calm, clear teacher",
+    "Setup five: stacked-imbalance retest. Trending, in the direction that created the zone. First return into the zone, it holds, delta turns back with the trend. Stop just beyond the far side of the zone. Wrong if price trades through printing opposite imbalances. Skip zones built on tiny numbers. Episode 7: zone 4,002 to 4,004, return to 4,003, hold, rally to 4,018."
+   ],
+   [
+    "calm, clear teacher",
+    "Setup six: hidden-divergence pullback. Trend continuation. A pullback into VWAP, the POC or a level makes a higher low, while CVD makes a lower low: sellers pushed and price wouldn't fall. Enter when price confirms, like breaking the pullback's minor high. Stop below the higher low. Skip big-news days. Episode 6: lows 3,970 then 3,980, while CVD went from minus 300 to minus 700."
+   ],
+   [
+    "calm, clear teacher",
+    "Setup seven: value rotation. Balance day, open inside value. Price fails outside value, comes back in with absorption or a bullish divergence at the edge. Enter on the close back inside. Target the POC. Wrong if price gets accepted outside value. Never on trend days. Episode 6: new low at the value area low, 3,948, with fading sell delta, back to the POC at 3,965."
+   ]
+  ]
+ },
+ {
+  "name": "ofen10p4",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Setup eight: session acceptance break. London or New York breaks the previous session's closed value, holds, and builds volume beyond it. Enter on the first retest of the edge with positive delta or absorption. Stop back inside the previous session's value. Wrong if price falls quickly back in: then think rotation instead. Never use a developing POC as the level. Episode 5: London holds above Asia's value area high at 4,000, then the retest."
+   ],
+   [
+    "calm, clear teacher",
+    "Setup nine: iceberg defense. At a marked level, the same price refills again and again, traded size far larger than shown, price can't pass, then a candle closes away from it. Enter after that close. Stop just beyond the iceberg's price. Wrong if the iceberg is cleared and price trades through. Episode 8: 4,010 refilled 32 times, 640 contracts, price never printed 4,011 and dropped to 4,002."
+   ],
+   [
+    "calm, clear teacher",
+    "Setup ten: exhaustion at the band. Normal or balance day only, never a trend day. Price pushes into the second VWAP band or a previous session extreme, with aggressive volume shrinking at each new price. Enter on the close back inside. Stop beyond the exhaustion high. Target VWAP. Wrong if price starts hugging the band. Episode 7: the rally to 4,022 with ask volume 190, 150, 35, 9, 4, then back to 4,010."
+   ],
+   [
+    "calm, clear teacher",
+    "Now one complete trade, every step. Gold futures for reading, spot for execution, basis measured before the session, as in Episode 3."
+   ],
+   [
+    "calm, clear teacher",
+    "Context. Yesterday's value: 4,000 to 4,022. Today opens at 3,995, below value. The market is trying to leave balance to the downside. Bias: bearish. Short-side setups only."
+   ],
+   [
+    "calm, clear teacher",
+    "Levels, written in the morning: yesterday's value area low, 4,000. Today's VWAP, 3,998. Yesterday's low, 3,984. No major news in the window."
+   ],
+   [
+    "calm, clear teacher",
+    "The plan: if price rallies back to 4,000, watch whether sellers defend it. Setup one, value-edge defense, short side."
+   ]
+  ]
+ },
+ {
+  "name": "ofen10p5",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Price rallies to 4,000. Twelve hundred contracts are bought aggressively at the ask. But price stays stuck between 4,000 and 4,002. Sellers are absorbing. Then the next candle prints delta minus 800, with stacked sell imbalances from 3,999 down to 3,997. Context, level and confirmation agree."
+   ],
+   [
+    "calm, clear teacher",
+    "Entry: 3,998, after that candle closes. Stop above both the absorbed high and the value area low: 4,003.5. Risk 5.5 points. Size: one percent, fifty dollars, so 0.09 lots. Target: yesterday's low, 3,984. 14 points, about 2.5R."
+   ],
+   [
+    "calm, clear teacher",
+    "Price drops to 3,992.5. That's plus 1R. Stop moves to entry. The trade can no longer lose. Price reaches 3,984. Target filled. Plus 14 points. Plus 2.5R. Next day. Same checklist. Same kind of setup at the same level. Short at 3,999, stop 4,004.5."
+   ],
+   [
+    "calm, clear teacher",
+    "This time, price closes back above 4,000 for two thirty-minute periods. It's back inside yesterday's value. The context we traded on is gone. The stop fills. Minus 1R. That's all. One unit of risk. Not two, not five. The plan kept the loss small."
+   ],
+   [
+    "calm, clear teacher",
+    "Same method, two different results. You can't judge a method by one trade. You judge it over a hundred, and only if every loss stays at 1R. Here's the routine that holds it all together."
+   ],
+   [
+    "calm, clear teacher",
+    "Before the session: measure the basis. Mark yesterday's POC, value area high and low, high and low. Mark any poor highs or lows and single prints. Note the previous session's closed levels. Check the news calendar and mark the minutes you won't trade. Write your bias."
+   ],
+   [
+    "calm, clear teacher",
+    "Before every entry: does the context agree? Is price at a level you marked earlier? Does order flow confirm? Is the stop beyond the noise? Is the size calculated from the stop? Is the next level at least 1.5R away? After every trade, the same day, one journal line: date, bias, level, setup number, what confirmed it, entry and stop, result in R, and one lesson."
+   ]
+  ]
+ },
+ {
+  "name": "ofen10p6",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "Practise in this order. First bar replay on futures, one setup at a time, until you can spot it fast. Then a demo account in real time. After fifty journaled trades, do the maths: win rate, average R, expectancy. Keep what works. Drop what doesn't."
+   ],
+   [
+    "calm, clear teacher",
+    "Practice round. Three quick situations. Pause the video, answer, then check. Scenario one. Your account is ten thousand dollars and you risk one percent. On spot gold, the stop is 8 points away. What size do you trade?"
+   ],
+   [
+    "calm, clear teacher",
+    "0.12 lots. One percent is a hundred dollars. 8 points times 100 dollars per lot is 800 dollars per lot. A hundred divided by 800 is 0.125. Round down: 0.12. Scenario two. A long at 4,010, stop at 4,004, and the next real level is 4,016. Do you take it? Skip it. 6 points of reward against 6 points of risk is only 1R. Below 1.5R, there's no room for a trade."
+   ],
+   [
+    "calm, clear teacher",
+    "Scenario three. A trend day. Narrow initial balance, price extending up and hugging the upper band. Setup ten, exhaustion at the band, looks tempting. Do you short? No. Exhaustion fades are for normal or balance days only. On a trend day, only setups one, five and six. Never fade."
+   ],
+   [
+    "calm, clear teacher",
+    "If you got all three, you have what most traders never build: rules that decide before emotions do. The whole series. Episode 1: markets are auctions, and candles hide the fight. 2: the order book, and why price moves when liquidity runs out. 3: which volume you can trust, futures versus spot, and the basis."
+   ],
+   [
+    "calm, clear teacher",
+    "4: volume profile and Market Profile: where the market did business. 5: VWAP, the three sessions, the first hour, and day types. 6: inside the candle: tape, footprint, delta, CVD and divergence."
+   ],
+   [
+    "calm, clear teacher",
+    "7: effort versus result: imbalance, absorption and exhaustion. 8: stops, sweeps, traps, icebergs and spoofing. 9: context first, value migration, unfinished business, and when not to trade. And today: risk, the ten setups, one win and one honest loss."
+   ]
+  ]
+ },
+ {
+  "name": "ofen10p7",
+  "voices": [
+   "Charon"
+  ],
+  "style": "Narrate in clear, warm, confident international English, like a calm senior trading educator on a premium YouTube course. Natural pace, about 2.6 words per second, short pauses between sentences, slightly longer pause between paragraphs. Read numbers naturally: 4000 = 'four thousand', 3992 = 'thirty-nine ninety-two', 4011 = 'forty eleven', 4006 = 'forty oh six'. Questions to the viewer get a real pause after them. This is ONE PART of a longer episode: speak ONLY the transcript lines below, each exactly once, in order. Do not add any words, greetings, intros, outros or sign-offs. Do not continue the story. Do not repeat any line.",
+  "mode": "notes",
+  "force": true,
+  "lines": [
+   [
+    "calm, clear teacher",
+    "One last honest reminder. On spot gold and forex, volume-based tools are estimates. Read order flow on futures; execute where you trade, and convert levels with the basis."
+   ],
+   [
+    "calm, clear teacher",
+    "Thank you for watching the whole series. If it helped, subscribe, and share the playlist with one trader who still thinks a candle tells the whole story."
+   ],
+   [
+    "calm, clear teacher",
+    "Education only, not financial advice."
+   ]
+  ]
+ }
+]
