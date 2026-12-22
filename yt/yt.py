@@ -176,6 +176,9 @@ elif cmd == 'watch':      # watch START END -> WATCH <json>: channel watch minut
     j = api('GET','https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=' + sys.argv[2] + '&endDate=' + sys.argv[3] + '&metrics=estimatedMinutesWatched,views,subscribersGained,subscribersLost')
     j2 = api('GET','https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=' + sys.argv[2] + '&endDate=' + sys.argv[3] + '&metrics=estimatedMinutesWatched,views&dimensions=creatorContentType')
     print('WATCH', json.dumps({'total': j.get('rows'), 'cols': [c['name'] for c in j.get('columnHeaders', [])], 'by_type': j2.get('rows')}, separators=(',',':')))
+elif cmd == 'vavg':       # vavg START END -> VAVG <json>: per-video views, minutes, avg view duration/percentage, subs gained (read-only)
+    j = api('GET','https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=' + sys.argv[2] + '&endDate=' + sys.argv[3] + '&dimensions=video&metrics=views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained&sort=-estimatedMinutesWatched&maxResults=200')
+    print('VAVG', json.dumps(j.get('rows'), separators=(',',':')))
 elif cmd == 'vstatus':    # vstatus VIDEO
     at = access(); req = urllib.request.Request('https://www.googleapis.com/youtube/v3/videos?part=status,snippet,statistics&id=' + sys.argv[2], headers={'Authorization':'Bearer '+at})
     j = json.loads(urllib.request.urlopen(req, timeout=60).read()); i = j['items'][0]
