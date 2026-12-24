@@ -5,7 +5,8 @@ MODE=dry (default) only counts; MODE=live sends. ONLY=<comment text user> limits
 The repo and its logs are public: print counts only, never usernames, comment text or tokens. State = salted hashes."""
 import os, re, json, time, random, hashlib, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone
-IG='17841439656187228'; G='https://graph.facebook.com/v21.0'; T=os.environ.get('IG_DM_TOKEN',''); MODE=os.environ.get('MODE','dry'); ONLY=os.environ.get('ONLY','').strip().lstrip('@').lower()
+T=os.environ.get('IG_DM_TOKEN','').strip(); IGL=T.startswith('IG')   # IG... = Instagram-login token (no Page needed); EAA... = Facebook-login token
+IG='me' if IGL else '17841439656187228'; G='https://graph.instagram.com/v21.0' if IGL else 'https://graph.facebook.com/v21.0'; MODE=os.environ.get('MODE','dry'); ONLY=os.environ.get('ONLY','').strip().lstrip('@').lower()
 CAP=int(os.environ.get('CAP','60')); ST='autodm/state.json'; CFG=json.load(open('autodm/messages.json'))
 def call(path, p=None, post=False, tok=None):
     q=dict(p or {}); q['access_token']=tok or T; d=urllib.parse.urlencode(q)
@@ -30,8 +31,8 @@ def pages(path, p):
         r=call(path,{**p,'after':nx})
 def run():
     done=set(json.load(open(ST))) if os.path.exists(ST) else set(); start=len(done); stat=dict(reels=0,comments=0,matched=0,todo=0,sent=0,replied=0,failed=0); errs={}
-    pg=None
-    for acc in pages('me/accounts',{'fields':'id,access_token,instagram_business_account','limit':50}):
+    pg={'id':'me','access_token':T} if IGL else None
+    for acc in ([] if IGL else pages('me/accounts',{'fields':'id,access_token,instagram_business_account','limit':50})):
         if '_error' in acc: print('PAGE_ERR',acc['_error']); break
         if (acc.get('instagram_business_account') or {}).get('id')==IG: pg=acc
     if not pg: print('NO_PAGE: token cannot see the Page linked to the account'); return 2
