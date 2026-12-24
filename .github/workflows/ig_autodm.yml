@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools\nautodm" }
       - env:
-          IG_DM_TOKEN: ${{ secrets.IG_DM_TOKEN }}
+          IG_DM_TOKEN: ${{ secrets.IG_DM_TOKEN || secrets.IG_TOKEN }}
           MODE: ${{ inputs.mode }}
           ONLY: ${{ inputs.only }}
           CAP: ${{ inputs.cap }}

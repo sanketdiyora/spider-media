@@ -55,7 +55,7 @@ def run():
             stat['todo']+=1
             if MODE!='live' or fatal or stat['sent']>=CAP: continue
             txt=tpl.replace('{topic}', f'Day {day.group(1)}' if day else kw)
-            r=call(f"{pg['id']}/messages",{'recipient':json.dumps({'comment_id':c['id']}),'message':json.dumps({'text':txt})},True,pg['access_token'])
+            r=call(f"{IG}/messages",{'recipient':json.dumps({'comment_id':c['id']}),'message':json.dumps({'text':txt})},True,pg['access_token'])
             if 'error' in r:
                 e=r['error']; errs[str(e)]=errs.get(str(e),0)+1; stat['failed']+=1
                 if e['code'] in (3,4,10,17,32,190,200,230,613,-1) or stat['failed']>=5: fatal=True     # permission / rate limit: stop, retry next run
