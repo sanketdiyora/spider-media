@@ -8,4 +8,4 @@ jobs:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools\nautodm" }
       - env: { IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_DM_TOKEN: "${{ secrets.IG_DM_TOKEN }}" }
-        run: python3 tools/ig_perms.py && python3 tools/ig_probe.py && MODE=dry IG_DM_TOKEN="$IG_TOKEN" python3 tools/ig_autodm.py
+        run: python3 tools/ig_last.py
