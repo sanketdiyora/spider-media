@@ -52,6 +52,7 @@ def run():
             key,ku=h(c['id']),h(u or c['id'],m['id'])           # one DM per person per reel
             if key in done or ku in done: continue
             if ONLY and u!=ONLY: continue
+            if kw in CFG.get('hold',[]): stat['held']=stat.get('held',0)+1; continue
             stat['todo']+=1
             if MODE!='live' or fatal or stat['sent']>=CAP: continue
             txt=tpl.replace('{topic}', f'Day {day.group(1)}' if day else kw)
