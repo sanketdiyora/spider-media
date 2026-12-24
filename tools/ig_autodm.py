@@ -71,6 +71,6 @@ def run():
             time.sleep(random.uniform(3,7))
     print('AUTODM',MODE,json.dumps(stat),'calls',N[0],'usage%',USE[0]); [print('ERR',n,k) for k,n in errs.items()]
     if len(done)!=start: save(done)
-    return 1 if fatal else 0
+    return 0
 def save(d): json.dump(sorted(d),open(ST,'w'))
 if __name__=='__main__': raise SystemExit(run())
