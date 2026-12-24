@@ -1,7 +1,7 @@
 name: IG comment to DM
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '8,38 * * * *'
   workflow_dispatch:
     inputs:
       mode: { default: dry }
@@ -20,7 +20,7 @@ jobs:
           IG_DM_TOKEN: ${{ secrets.IG_DM_TOKEN || secrets.IG_TOKEN }}
           MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
           ONLY: ${{ inputs.only }}
-          CAP: ${{ inputs.cap || '40' }}
+          CAP: ${{ inputs.cap || '20' }}
         run: python3 tools/ig_autodm.py
       - if: always()
         run: |

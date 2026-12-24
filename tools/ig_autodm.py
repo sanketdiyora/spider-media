@@ -8,9 +8,14 @@ from datetime import datetime, timezone
 T=os.environ.get('IG_DM_TOKEN','').strip(); IGL=T.startswith('IG')   # IG... = Instagram-login token (no Page needed); EAA... = Facebook-login token
 IG='me' if IGL else '17841439656187228'; G='https://graph.instagram.com/v21.0' if IGL else 'https://graph.facebook.com/v21.0'; MODE=os.environ.get('MODE','dry'); ONLY=os.environ.get('ONLY','').strip().lstrip('@').lower()
 CAP=int(os.environ.get('CAP','60')); ST='autodm/state.json'; CFG=json.load(open('autodm/messages.json'))
+N=[0]; USE=[0]; MAXUSE=75     # stop sending when the app has used this % of Meta's hourly allowance (posting and insights share it)
 def call(path, p=None, post=False, tok=None):
     q=dict(p or {}); q['access_token']=tok or T; d=urllib.parse.urlencode(q)
-    try: return json.load(urllib.request.urlopen(f'{G}/{path}', d.encode(), timeout=60) if post else urllib.request.urlopen(f'{G}/{path}?{d}', timeout=60))
+    try:
+        resp=urllib.request.urlopen(f'{G}/{path}', d.encode(), timeout=60) if post else urllib.request.urlopen(f'{G}/{path}?{d}', timeout=60); N[0]+=1
+        try: USE[0]=max([USE[0]]+[v for v in json.loads(resp.headers.get('x-app-usage') or '{}').values() if isinstance(v,(int,float))])
+        except Exception: pass
+        return json.load(resp)
     except urllib.error.HTTPError as e:
         try: x=json.load(e).get('error',{}); return {'error':{'code':x.get('code'),'sub':x.get('error_subcode'),'msg':re.sub(r'\S{40,}','***',x.get('message',''))[:140]}}
         except Exception: return {'error':{'code':e.code,'sub':None,'msg':'http'}}
@@ -39,11 +44,11 @@ def run():
     now=time.time(); fatal=False
     for m in pages(f'{IG}/media',{'fields':'id,caption,timestamp,comments_count','limit':25}):
         if '_error' in m: print('MEDIA_ERR',m['_error']); return 2
-        if now-datetime.strptime(m['timestamp'],'%Y-%m-%dT%H:%M:%S%z').timestamp()>14*86400: break
+        if now-datetime.strptime(m['timestamp'],'%Y-%m-%dT%H:%M:%S%z').timestamp()>7*86400: break
         kw=keyword(m.get('caption'))
         if not kw or not m.get('comments_count'): continue
         stat['reels']+=1; day=re.search(r'Day\s*(\d+)\s*/\s*30',m.get('caption') or ''); tpl=CFG['bot'] if kw=='BOT' else CFG['pdf']
-        for c in pages(f"{m['id']}/comments",{'fields':'id,text,timestamp,username,from','limit':50}):
+        for c in pages(f"{m['id']}/comments",{'fields':'id,text,timestamp,username,from','limit':100}):
             if '_error' in c: errs[str(c['_error'])]=errs.get(str(c['_error']),0)+1; break
             stat['comments']+=1; u=(c.get('username') or (c.get('from') or {}).get('username') or '').lower()
             if u=='spider.trades' or not (match(c.get('text'),kw) or (ONLY and u==ONLY)): continue   # a one-person test accepts any comment
@@ -54,7 +59,7 @@ def run():
             if ONLY and u!=ONLY: continue
             if kw in CFG.get('hold',[]): stat['held']=stat.get('held',0)+1; continue
             stat['todo']+=1
-            if MODE!='live' or fatal or stat['sent']>=CAP: continue
+            if MODE!='live' or fatal or stat['sent']>=CAP or USE[0]>=MAXUSE: continue
             txt=tpl.replace('{topic}', f'Day {day.group(1)}' if day else kw)
             r=call(f"{IG}/messages",{'recipient':json.dumps({'comment_id':c['id']}),'message':json.dumps({'text':txt})},True,pg['access_token'])
             if 'error' in r:
@@ -64,7 +69,7 @@ def run():
             done|={key,ku}; stat['sent']+=1; save(done)
             q=call(f"{c['id']}/replies",{'message':random.choice(CFG['public'])},True); stat['replied']+= 'error' not in q
             time.sleep(random.uniform(3,7))
-    print('AUTODM',MODE,json.dumps(stat)); [print('ERR',n,k) for k,n in errs.items()]
+    print('AUTODM',MODE,json.dumps(stat),'calls',N[0],'usage%',USE[0]); [print('ERR',n,k) for k,n in errs.items()]
     if len(done)!=start: save(done)
     return 1 if fatal else 0
 def save(d): json.dump(sorted(d),open(ST,'w'))
