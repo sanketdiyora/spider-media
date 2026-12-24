@@ -1,18 +1,20 @@
 name: IG comment to DM
+# GitHub's timer is often late, so one run keeps going for ~5 h, a batch every 25 min; the hourly timer only queues the next run.
 on:
   schedule:
-    - cron: '8,38 * * * *'
+    - cron: '8 * * * *'
   workflow_dispatch:
     inputs:
       mode: { default: dry }
       only: { default: '' }
-      cap: { default: '60' }
+      cap: { default: '20' }
+      loops: { default: '1' }
 permissions: { contents: write }
 concurrency: { group: ig-autodm, cancel-in-progress: false }
 jobs:
   dm:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "tools\nautodm" }
@@ -21,9 +23,13 @@ jobs:
           MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
           ONLY: ${{ inputs.only }}
           CAP: ${{ inputs.cap || '20' }}
-        run: python3 tools/ig_autodm.py
-      - if: always()
+          LOOPS: ${{ inputs.loops || '12' }}
         run: |
           git config user.name spider-bot; git config user.email bot@users.noreply.github.com
-          [ -f autodm/state.json ] && git add autodm/state.json && git commit -qm "autodm state [skip ci]" || exit 0
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 4; done; exit 1
+          save() { [ -f autodm/state.json ] || return 0; git add autodm/state.json; git commit -qm "autodm state [skip ci]" || return 0; for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && return 0; sleep 5; done; echo SAVE_FAILED; exit 1; }
+          for n in $(seq 1 $LOOPS); do
+            git pull -q --rebase || true
+            python3 tools/ig_autodm.py || true
+            save
+            [ $n -lt $LOOPS ] && sleep 1500 || true
+          done
