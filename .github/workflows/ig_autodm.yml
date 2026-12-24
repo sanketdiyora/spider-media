@@ -9,7 +9,7 @@ on:
       only: { default: '' }
       cap: { default: '20' }
       loops: { default: '1' }
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 concurrency: { group: ig-autodm, cancel-in-progress: false }
 jobs:
   dm:
@@ -33,3 +33,7 @@ jobs:
             save
             [ $n -lt $LOOPS ] && sleep 1500 || true
           done
+      # GitHub's timer never fired here, so a finished long run starts the next one itself. To stop: disable this workflow and cancel the run.
+      - if: ${{ success() && (inputs.loops == '12' || github.event_name == 'schedule') }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/ig_autodm.yml/dispatches -f ref=main -f 'inputs[mode]=live' -f 'inputs[loops]=12'
