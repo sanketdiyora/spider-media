@@ -46,7 +46,7 @@ def run():
         for c in pages(f"{m['id']}/comments",{'fields':'id,text,timestamp,username,from','limit':50}):
             if '_error' in c: errs[str(c['_error'])]=errs.get(str(c['_error']),0)+1; break
             stat['comments']+=1; u=(c.get('username') or (c.get('from') or {}).get('username') or '').lower()
-            if u=='spider.trades' or not match(c.get('text'),kw): continue
+            if u=='spider.trades' or not (match(c.get('text'),kw) or (ONLY and u==ONLY)): continue   # a one-person test accepts any comment
             stat['matched']+=1
             if now-datetime.strptime(c['timestamp'],'%Y-%m-%dT%H:%M:%S%z').timestamp()>6.9*86400: continue
             key,ku=h(c['id']),h(u or c['id'],m['id'])           # one DM per person per reel
