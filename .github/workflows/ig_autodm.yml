@@ -1,0 +1,27 @@
+name: IG comment to DM
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { default: dry }
+      only: { default: '' }
+      cap: { default: '60' }
+permissions: { contents: write }
+concurrency: { group: ig-autodm, cancel-in-progress: false }
+jobs:
+  dm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "tools\nautodm" }
+      - env:
+          IG_DM_TOKEN: ${{ secrets.IG_DM_TOKEN }}
+          MODE: ${{ inputs.mode }}
+          ONLY: ${{ inputs.only }}
+          CAP: ${{ inputs.cap }}
+        run: python3 tools/ig_autodm.py
+      - if: always()
+        run: |
+          git config user.name spider-bot; git config user.email bot@users.noreply.github.com
+          [ -f autodm/state.json ] && git add autodm/state.json && git commit -qm "autodm state [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 4; done; exit 1
