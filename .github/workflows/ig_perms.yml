@@ -7,5 +7,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: tools }
-      - env: { IG_TOKEN: "${{ secrets.IG_TOKEN }}" }
+      - env: { IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_DM_TOKEN: "${{ secrets.IG_DM_TOKEN }}" }
         run: python3 tools/ig_perms.py
