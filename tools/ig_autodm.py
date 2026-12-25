@@ -22,6 +22,11 @@ def call(path, p=None, post=False, tok=None):
     except Exception as e: return {'error':{'code':-1,'sub':None,'msg':type(e).__name__}}
 def keyword(caption):
     m=re.search(r'comment\s*(?:karo|kare|kar)?\s*[:,]?\s*["“\'‘]\s*([A-Za-z0-9]{2,20})\s*["”\'’]', caption or '', re.I); return m.group(1).upper() if m else None
+def template(caption, kw):   # the reel's caption decides the file, so every reel can use its own keyword
+    c=caption or ''
+    if kw=='BOT': return CFG['bot']
+    if re.search(r'Day\s*\d+\s*/\s*30',c): return CFG['pdf']
+    return CFG['guide'] if re.search(r'order\s*flow',c,re.I) else CFG['pdf']
 def match(text, kw):
     words=re.findall(r'[a-z0-9]+',(text or '').lower()); k=kw.lower()
     return any(w==k or w==k+'s' or (len(k)>=4 and (w.startswith(k) or k.startswith(w) and len(w)>=len(k)-1)) for w in words)
@@ -47,7 +52,7 @@ def run():
         if now-datetime.strptime(m['timestamp'],'%Y-%m-%dT%H:%M:%S%z').timestamp()>7*86400: break
         kw=keyword(m.get('caption'))
         if not kw or not m.get('comments_count'): continue
-        stat['reels']+=1; day=re.search(r'Day\s*(\d+)\s*/\s*30',m.get('caption') or ''); tpl=CFG['bot'] if kw=='BOT' else CFG['pdf']
+        stat['reels']+=1; day=re.search(r'Day\s*(\d+)\s*/\s*30',m.get('caption') or ''); tpl=template(m.get('caption'),kw)
         for c in pages(f"{m['id']}/comments",{'fields':'id,text,timestamp,username,from','limit':100}):
             if '_error' in c: errs[str(c['_error'])]=errs.get(str(c['_error']),0)+1; break
             stat['comments']+=1; u=(c.get('username') or (c.get('from') or {}).get('username') or '').lower()
