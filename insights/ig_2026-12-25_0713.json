@@ -1,0 +1,611 @@
+{
+ "utc": 1798182782,
+ "account": {
+  "username": "spider.trades",
+  "followers_count": 2127,
+  "media_count": 10,
+  "error": null
+ },
+ "media": [
+  {
+   "id": "17871056583695845",
+   "timestamp": "2026-12-25T06:43:30+0000",
+   "permalink": "https://www.instagram.com/reel/DhXIgGZxdTr/",
+   "media_product_type": "REELS",
+   "like_count": 3,
+   "comments_count": 1,
+   "caption": "Breakout pe buy kiya, aur agli hi candle mein phans gaye? 😬\nIse bolte hain Trapped Traders",
+   "ins": {
+    "views": 116,
+    "reach": 88,
+    "likes": 3,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 10034,
+    "ig_reels_video_view_total_time": 852955
+   }
+  },
+  {
+   "id": "18045515393846264",
+   "timestamp": "2026-12-24T14:57:15+0000",
+   "permalink": "https://www.instagram.com/reel/DhVdvFcxyvk/",
+   "media_product_type": "REELS",
+   "like_count": 84,
+   "comments_count": 5,
+   "caption": "Day 7/30 | Support aur resistance ek mistri ne samjhaya 🧱\nFarsh = support, chhat = resista",
+   "ins": {
+    "views": 2310,
+    "reach": 1941,
+    "likes": 84,
+    "comments": 5,
+    "shares": 28,
+    "saved": 43,
+    "total_interactions": 163,
+    "ig_reels_avg_watch_time": 16025,
+    "ig_reels_video_view_total_time": 31506760
+   }
+  },
+  {
+   "id": "18408790855205181",
+   "timestamp": "2026-12-24T07:52:02+0000",
+   "permalink": "https://www.instagram.com/reel/DhUtPcvxPkj/",
+   "media_product_type": "REELS",
+   "like_count": 275,
+   "comments_count": 20,
+   "caption": "Day 6/30 | Lot size ek halwai ne samjhaya 🟠\nMaine 1 laddoo maanga, 100 aa gaye. Market mei",
+   "ins": {
+    "views": 5586,
+    "reach": 4616,
+    "likes": 275,
+    "comments": 20,
+    "shares": 118,
+    "saved": 202,
+    "total_interactions": 623,
+    "ig_reels_avg_watch_time": 22395,
+    "ig_reels_video_view_total_time": 103804674
+   }
+  },
+  {
+   "id": "18109833149364129",
+   "timestamp": "2026-12-24T07:10:06+0000",
+   "permalink": "https://www.instagram.com/reel/DhUogTMxpYH/",
+   "media_product_type": "REELS",
+   "like_count": 47,
+   "comments_count": 1,
+   "caption": "Trading ka kadwa sach ek nai ne samjhaya 💈\n10% loss ko wapas laane mein 11% chahiye, 20% m",
+   "ins": {
+    "views": 1798,
+    "reach": 1539,
+    "likes": 47,
+    "comments": 1,
+    "shares": 12,
+    "saved": 19,
+    "total_interactions": 81,
+    "ig_reels_avg_watch_time": 21667,
+    "ig_reels_video_view_total_time": 33628662
+   }
+  },
+  {
+   "id": "18135536323693093",
+   "timestamp": "2026-12-23T08:05:15+0000",
+   "permalink": "https://www.instagram.com/reel/DhSKBttRjd9/",
+   "media_product_type": "REELS",
+   "like_count": 3482,
+   "comments_count": 486,
+   "caption": "Day 5/30 | Timeframes ek dakiye ne samjhaye 📮\nGhar no. 5 har gali mein hai. Pehle shahar, ",
+   "ins": {
+    "views": 81248,
+    "reach": 68949,
+    "likes": 3482,
+    "comments": 486,
+    "shares": 1667,
+    "saved": 2819,
+    "total_interactions": 8657,
+    "ig_reels_avg_watch_time": 20676,
+    "ig_reels_video_view_total_time": 1416410998
+   }
+  },
+  {
+   "id": "17985053610131263",
+   "timestamp": "2026-12-22T16:04:21+0000",
+   "permalink": "https://www.instagram.com/reel/DhQWnpYxbuM/",
+   "media_product_type": "REELS",
+   "like_count": 1300,
+   "comments_count": 95,
+   "caption": "Day 4/30 | Candle patterns ek traffic police wale ne samjhaye 🚦\nDoji = ruko, Hammer = wapa",
+   "ins": {
+    "views": 20589,
+    "reach": 17153,
+    "likes": 1300,
+    "comments": 95,
+    "shares": 389,
+    "saved": 666,
+    "total_interactions": 2505,
+    "ig_reels_avg_watch_time": 26720,
+    "ig_reels_video_view_total_time": 465613324
+   }
+  },
+  {
+   "id": "18120045611172970",
+   "timestamp": "2026-12-22T09:00:31+0000",
+   "permalink": "https://www.instagram.com/reel/DhPrjmnR4UP/",
+   "media_product_type": "REELS",
+   "like_count": 22,
+   "comments_count": 4,
+   "caption": "Kaka ki tapri pe samajh aaya: udhaar kamai nahi, jo galle mein aaya wahi kamai ☕\n\nDay 29: ",
+   "ins": {
+    "views": 1225,
+    "reach": 1105,
+    "likes": 22,
+    "comments": 4,
+    "shares": 6,
+    "saved": 8,
+    "total_interactions": 40,
+    "ig_reels_avg_watch_time": 19054,
+    "ig_reels_video_view_total_time": 21093395
+   }
+  },
+  {
+   "id": "18136278010701493",
+   "timestamp": "2026-12-22T08:01:52+0000",
+   "permalink": "https://www.instagram.com/reel/DhPk1GqhtiH/",
+   "media_product_type": "REELS",
+   "like_count": 21,
+   "comments_count": 8,
+   "caption": "Profit ka asli matlab ek chaiwale ne samjhaya ☕ Udhaar kamai nahi, jo galle mein aaya wahi",
+   "ins": {
+    "views": 938,
+    "reach": 760,
+    "likes": 21,
+    "comments": 8,
+    "shares": 2,
+    "saved": 7,
+    "total_interactions": 41,
+    "ig_reels_avg_watch_time": 23982,
+    "ig_reels_video_view_total_time": 18106480
+   }
+  },
+  {
+   "id": "18124945318764135",
+   "timestamp": "2026-12-22T07:43:31+0000",
+   "permalink": "https://www.instagram.com/reel/DhPiq_kRLKK/",
+   "media_product_type": "REELS",
+   "like_count": 59,
+   "comments_count": 11,
+   "caption": "Day 3/30 | Candlestick ek liftman ne samjhayi 🛗\nJahan chadhe = OPEN, jahan utre = CLOSE. S",
+   "ins": {
+    "views": 1904,
+    "reach": 1663,
+    "likes": 59,
+    "comments": 11,
+    "shares": 14,
+    "saved": 36,
+    "total_interactions": 125,
+    "ig_reels_avg_watch_time": 22339,
+    "ig_reels_video_view_total_time": 36390259
+   }
+  },
+  {
+   "id": "18081721250755466",
+   "timestamp": "2026-12-21T08:46:11+0000",
+   "permalink": "https://www.instagram.com/reel/DhNEpPgxEYU/",
+   "media_product_type": "REELS",
+   "like_count": 59,
+   "comments_count": 8,
+   "caption": "Day 2/30 | Spread ek sabziwale ne samjhaya 🍅\nKaka ₹38 me leta hai, ₹40 me bechta hai. Beec",
+   "ins": {
+    "views": 2293,
+    "reach": 1870,
+    "likes": 59,
+    "comments": 8,
+    "shares": 19,
+    "saved": 44,
+    "total_interactions": 134,
+    "ig_reels_avg_watch_time": 30750,
+    "ig_reels_video_view_total_time": 57779273
+   }
+  },
+  {
+   "id": "18125414792062421",
+   "timestamp": "2026-12-20T11:14:12+0000",
+   "permalink": "https://www.instagram.com/reel/DhKvpIvxrUg/",
+   "media_product_type": "REELS",
+   "like_count": 42,
+   "comments_count": 22,
+   "caption": "Tamatar ka bhaav kaun tay karta hai? Na sarkaar, na dukaandaar. 🍅\n\nTrading Series DAY 1: m",
+   "ins": {
+    "views": 1610,
+    "reach": 1337,
+    "likes": 42,
+    "comments": 22,
+    "shares": 11,
+    "saved": 22,
+    "total_interactions": 98,
+    "ig_reels_avg_watch_time": 27046,
+    "ig_reels_video_view_total_time": 35837066
+   }
+  },
+  {
+   "id": "18513709771101120",
+   "timestamp": "2026-12-19T06:07:42+0000",
+   "permalink": "https://www.instagram.com/reel/DhHpXCwRXbR/",
+   "media_product_type": "REELS",
+   "like_count": 34,
+   "comments_count": 13,
+   "caption": "Makdi apne jaal me kabhi nahi phansti. Makkhi har baar phansti hai. 🕸️\n\nTrading Series DAY",
+   "ins": {
+    "views": 1214,
+    "reach": 1064,
+    "likes": 34,
+    "comments": 13,
+    "shares": 13,
+    "saved": 18,
+    "total_interactions": 79,
+    "ig_reels_avg_watch_time": 16228,
+    "ig_reels_video_view_total_time": 17591172
+   }
+  },
+  {
+   "id": "18117939356243883",
+   "timestamp": "2026-12-18T12:41:21+0000",
+   "permalink": "https://www.instagram.com/reel/DhFxoT-Adja/",
+   "media_product_type": "REELS",
+   "like_count": 1,
+   "comments_count": 4,
+   "caption": "Tum hote to loss book karke nikal jaate? Kal ye bot -1354 mein tha. Aaj floating sirf -58,",
+   "ins": {
+    "views": 456,
+    "reach": 379,
+    "likes": 1,
+    "comments": 4,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 10671,
+    "ig_reels_video_view_total_time": 4108368
+   }
+  },
+  {
+   "id": "17922884007254909",
+   "timestamp": "2026-12-18T12:37:18+0000",
+   "permalink": "https://www.instagram.com/reel/DhFxKMLNTCT/",
+   "media_product_type": "REELS",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption": "31 July 2013: NSEL ne trading roki, ~13,000 investors ke ~₹5,600 crore phanse. Nakli wareh",
+   "ins": {
+    "views": 457,
+    "reach": 383,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 14226,
+    "ig_reels_video_view_total_time": 5704706
+   }
+  },
+  {
+   "id": "18019435322978211",
+   "timestamp": "2026-12-17T08:41:37+0000",
+   "permalink": "https://www.instagram.com/reel/DhCxZbpBUxb/",
+   "media_product_type": "REELS",
+   "like_count": 2,
+   "comments_count": 2,
+   "caption": "Tumhara stop loss baar baar hit hota hai? Is bot ke trades bhi abhi -1354 mein hain, phir ",
+   "ins": {
+    "views": 238,
+    "reach": 212,
+    "likes": 2,
+    "comments": 2,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 9211,
+    "ig_reels_video_view_total_time": 1897549
+   }
+  },
+  {
+   "id": "18120656570024144",
+   "timestamp": "2026-12-17T07:50:56+0000",
+   "permalink": "https://www.instagram.com/reel/DhCrmFbBT-C/",
+   "media_product_type": "REELS",
+   "like_count": 12,
+   "comments_count": 0,
+   "caption": "Ek trader, ~€50 billion ka daav, bank ko pata hi nahi. Loss ~€4.9B. Court ne pehle €4.9B l",
+   "ins": {
+    "views": 614,
+    "reach": 561,
+    "likes": 12,
+    "comments": 0,
+    "shares": 0,
+    "saved": 5,
+    "total_interactions": 17,
+    "ig_reels_avg_watch_time": 22906,
+    "ig_reels_video_view_total_time": 12346447
+   }
+  },
+  {
+   "id": "17918150982595275",
+   "timestamp": "2026-12-16T15:11:23+0000",
+   "permalink": "https://www.instagram.com/reel/DhA5K2xhsqz/",
+   "media_product_type": "REELS",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption": "Tum manual trade mein loss kha rahe ho, aur ek bot 23 din mein 50000 ko 80396 bana chuka. ",
+   "ins": {
+    "views": 173,
+    "reach": 162,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 9064,
+    "ig_reels_video_view_total_time": 1432265
+   }
+  },
+  {
+   "id": "18120569378272407",
+   "timestamp": "2026-12-16T12:16:27+0000",
+   "permalink": "https://www.instagram.com/reel/DhAlL1fh2nl/",
+   "media_product_type": "REELS",
+   "like_count": 23,
+   "comments_count": 0,
+   "caption": "\"Copper ka king\" ~11 saal tak off-the-book deals karta raha. Loss ~$2.6 billion, forgery, ",
+   "ins": {
+    "views": 1452,
+    "reach": 1209,
+    "likes": 23,
+    "comments": 0,
+    "shares": 5,
+    "saved": 4,
+    "total_interactions": 32,
+    "ig_reels_avg_watch_time": 23638,
+    "ig_reels_video_view_total_time": 30020561
+   }
+  },
+  {
+   "id": "18086617514596483",
+   "timestamp": "2026-12-15T09:05:42+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9qlFXIT4B/",
+   "media_product_type": "REELS",
+   "like_count": 27,
+   "comments_count": 0,
+   "caption": "$400K ka ek loss chhupaya. 3 saal baad wo $2.3 billion ban gaya. UBS trader Kweku Adoboli ",
+   "ins": {
+    "views": 1378,
+    "reach": 1196,
+    "likes": 27,
+    "comments": 0,
+    "shares": 2,
+    "saved": 12,
+    "total_interactions": 41,
+    "ig_reels_avg_watch_time": 18543,
+    "ig_reels_video_view_total_time": 22381508
+   }
+  },
+  {
+   "id": "18089836193331724",
+   "timestamp": "2026-12-15T05:07:32+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9PUc3RTWM/",
+   "media_product_type": "REELS",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption": "Bot ne 22 din mein +28046 USC kamaye, par followers sirf 122. Bot 56% pe, followers 1% bhi",
+   "ins": {
+    "views": 183,
+    "reach": 162,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saved": 2,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7585,
+    "ig_reels_video_view_total_time": 1251641
+   }
+  },
+  {
+   "id": "18134778697937844",
+   "timestamp": "2026-12-14T14:35:53+0000",
+   "permalink": "https://www.instagram.com/reel/Dg7rkKyJ0l9/",
+   "media_product_type": "REELS",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption": "CEO ex-Goldman boss, ex-governor. Firm ne $6.3B Europe ke bonds pe lagaye, bankruptcy hui,",
+   "ins": {
+    "views": 190,
+    "reach": 166,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 8956,
+    "ig_reels_video_view_total_time": 1531479
+   }
+  },
+  {
+   "id": "17959120005319783",
+   "timestamp": "2026-12-14T12:05:07+0000",
+   "permalink": "https://www.instagram.com/reel/Dg7aTI6IchH/",
+   "media_product_type": "REELS",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption": "EMI ke liye trade kiya: Somvaar loss, Mangalvaar loss. Priya ne setup ka wait kiya aur Shu",
+   "ins": {
+    "views": 226,
+    "reach": 191,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 10731,
+    "ig_reels_video_view_total_time": 2092685
+   }
+  },
+  {
+   "id": "18417449434093073",
+   "timestamp": "2026-12-14T08:53:37+0000",
+   "permalink": "https://www.instagram.com/reel/Dg7EYkBBR_1/",
+   "media_product_type": "REELS",
+   "like_count": 4,
+   "comments_count": 0,
+   "caption": "1992: ek aadmi vs Bank of England. Rate 10% se 12%, phir 15% ka elaan, phir bhi pound ERM ",
+   "ins": {
+    "views": 234,
+    "reach": 207,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 11206,
+    "ig_reels_video_view_total_time": 2364553
+   }
+  },
+  {
+   "id": "18154925794477641",
+   "timestamp": "2026-12-13T04:49:51+0000",
+   "permalink": "https://www.instagram.com/reel/Dg4DtNDx62k/",
+   "media_product_type": "REELS",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption": "Tumhare demat ke shares, broker ne girvi rakh ke loan liya. SEBI interim order: ₹1,096 cro",
+   "ins": {
+    "views": 420,
+    "reach": 373,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 15351,
+    "ig_reels_video_view_total_time": 5895034
+   }
+  },
+  {
+   "id": "18134538772848795",
+   "timestamp": "2026-12-13T04:48:55+0000",
+   "permalink": "https://www.instagram.com/reel/Dg4DmlZxRJM/",
+   "media_product_type": "REELS",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption": "~10 lakh customers wala bitcoin exchange, aur ek din: 8.5 lakh BTC gayab. Withdrawals band",
+   "ins": {
+    "views": 110,
+    "reach": 101,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 13923,
+    "ig_reels_video_view_total_time": 1392391
+   }
+  },
+  {
+   "id": "18481683511138411",
+   "timestamp": "2026-12-13T04:44:56+0000",
+   "permalink": "https://www.instagram.com/reel/Dg4DJCTtASt/",
+   "media_product_type": "REELS",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption": "Har mahine steady profit, market gire ya uthe. ~$65 billion ki Ponzi scheme, SEC ko saalon",
+   "ins": {
+    "views": 244,
+    "reach": 206,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 12385,
+    "ig_reels_video_view_total_time": 2687668
+   }
+  },
+  {
+   "id": "17916769350571111",
+   "timestamp": "2026-12-12T19:33:32+0000",
+   "permalink": "https://www.instagram.com/reel/Dg3EDBpyQIg/",
+   "media_product_type": "REELS",
+   "like_count": 5,
+   "comments_count": 0,
+   "caption": "Bot ne 19 din mein +23321 USC kamaye, par followers sirf 121. Bot 47% pe, followers 1% bhi",
+   "ins": {
+    "views": 258,
+    "reach": 241,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 13601,
+    "ig_reels_video_view_total_time": 3332277
+   }
+  },
+  {
+   "id": "18135983059762226",
+   "timestamp": "2026-12-12T13:04:48+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2XisnOeRr/",
+   "media_product_type": "REELS",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption": "$12.5B ka hedge fund vs internet ke chhote traders. GameStop ~$19 se $483. Melvin ne sirf ",
+   "ins": {
+    "views": 358,
+    "reach": 309,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 14770,
+    "ig_reels_video_view_total_time": 4903782
+   }
+  },
+  {
+   "id": "18016706159767929",
+   "timestamp": "2026-12-12T07:49:57+0000",
+   "permalink": "https://www.instagram.com/reel/Dg1zgdQtspx/",
+   "media_product_type": "REELS",
+   "like_count": 28,
+   "comments_count": 0,
+   "caption": "Pathar dil ka matlab berehem nahi. Matlab: faisla emotion se nahi. Neha ne stop maana, Arj",
+   "ins": {
+    "views": 1349,
+    "reach": 1168,
+    "likes": 28,
+    "comments": 0,
+    "shares": 11,
+    "saved": 16,
+    "total_interactions": 55,
+    "ig_reels_avg_watch_time": 14838,
+    "ig_reels_video_view_total_time": 17643034
+   }
+  },
+  {
+   "id": "18105813530451877",
+   "timestamp": "2026-12-12T05:06:53+0000",
+   "permalink": "https://www.instagram.com/reel/Dg1g081sH_Q/",
+   "media_product_type": "REELS",
+   "like_count": 8,
+   "comments_count": 0,
+   "caption": "15 Jan 2015: SNB ne 1.20 ka floor hataya. Franc ek din mein ~30% uchhla. FXCM clients pe -",
+   "ins": {
+    "views": 1151,
+    "reach": 998,
+    "likes": 8,
+    "comments": 0,
+    "shares": 1,
+    "saved": 4,
+    "total_interactions": 13,
+    "ig_reels_avg_watch_time": 29537,
+    "ig_reels_video_view_total_time": 30246662
+   }
+  }
+ ]
+}
