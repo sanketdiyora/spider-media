@@ -1,0 +1,22 @@
+name: ElevenLabs voice
+on:
+  workflow_dispatch:
+    inputs:
+      name: {description: "check, or the name of tts_el/in/NAME.json", required: true, default: check}
+permissions: {contents: write}
+concurrency: {group: el-tts}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/el_job.py
+        env:
+          ELEVEN_KEY: ${{ secrets.ELEVEN_KEY }}
+          NAME: ${{ inputs.name }}
+      - if: inputs.name != 'check'
+        run: |
+          git config user.name spider-bot; git config user.email bot@users.noreply.github.com
+          git add tts_el/out; git commit -qm "voice [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git push -q && exit 0; git pull -q --rebase; done; exit 1
