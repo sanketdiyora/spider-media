@@ -17,7 +17,7 @@ for q in sorted(glob.glob(os.path.join(D,'queue','*.json')),key=lambda q:(_clip(
     desc=cap+'\n\n#Shorts'
     tmp=tempfile.mkdtemp(); f=os.path.join(tmp,'v.mp4'); df=os.path.join(tmp,'d.txt'); open(df,'w').write(desc)
     urllib.request.urlretrieve(j['media'],f)
-    r=subprocess.run([sys.executable,os.path.join(D,'yt.py'),'upload',f,title,df],capture_output=True,text=True)
+    r=subprocess.run([sys.executable,os.path.join(D,'yt.py'),'upload',f,title,df]+([j['publishAt']] if j.get('publishAt') else []),capture_output=True,text=True)
     print(r.stdout.strip(), r.stderr.strip()[-500:])
     if r.returncode!=0 or 'YT_UPLOADED' not in r.stdout:
         print('UPLOAD FAILED',name)

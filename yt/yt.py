@@ -51,7 +51,7 @@ elif cmd == 'upload':
     f, title, desc = sys.argv[2], sys.argv[3][:100], open(sys.argv[4]).read()[:4900]
     at = access()
     meta = {'snippet':{'title':title,'description':desc,'categoryId':'27','tags':['forex','trading','shorts']},
-            'status':{'privacyStatus':'public','selfDeclaredMadeForKids':False}}
+            'status':({'privacyStatus':'private','publishAt':sys.argv[5],'selfDeclaredMadeForKids':False} if len(sys.argv) > 5 and sys.argv[5] else {'privacyStatus':'public','selfDeclaredMadeForKids':False})}
     req = urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
         data=json.dumps(meta).encode(), headers={'Authorization':'Bearer '+at,'Content-Type':'application/json; charset=UTF-8',
         'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(os.path.getsize(f))})
