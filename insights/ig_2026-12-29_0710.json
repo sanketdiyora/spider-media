@@ -1,0 +1,611 @@
+{
+ "utc": 1798528202,
+ "account": {
+  "username": "spider.trades",
+  "followers_count": 2502,
+  "media_count": 26,
+  "error": null
+ },
+ "media": [
+  {
+   "id": "18108111440453351",
+   "timestamp": "2026-12-29T04:27:48+0000",
+   "permalink": "https://www.instagram.com/reel/DhhNinuRu_F/",
+   "media_product_type": "REELS",
+   "like_count": 41,
+   "comments_count": 0,
+   "caption": "Bagal wali train pehle chali, to maine apni chhod di 🚆\nPhir ticket dekha: jaana tha Mumbai",
+   "ins": {
+    "views": 1516,
+    "reach": 1343,
+    "likes": 41,
+    "comments": 0,
+    "shares": 1,
+    "saved": 8,
+    "total_interactions": 52,
+    "ig_reels_avg_watch_time": 20496,
+    "ig_reels_video_view_total_time": 28039765
+   }
+  },
+  {
+   "id": "18448724518197712",
+   "timestamp": "2026-12-28T14:14:03+0000",
+   "permalink": "https://www.instagram.com/reel/DhfsE0ExBPW/",
+   "media_product_type": "REELS",
+   "like_count": 43,
+   "comments_count": 1,
+   "caption": "Day 14/30 | Chor ne ek bhi taala nahi toda, phir bhi poora mohalla saaf 🥷\nSabne chaabi ek ",
+   "ins": {
+    "views": 1449,
+    "reach": 1299,
+    "likes": 43,
+    "comments": 1,
+    "shares": 13,
+    "saved": 6,
+    "total_interactions": 65,
+    "ig_reels_avg_watch_time": 18965,
+    "ig_reels_video_view_total_time": 24124093
+   }
+  },
+  {
+   "id": "18069287885795936",
+   "timestamp": "2026-12-28T14:06:57+0000",
+   "permalink": "https://www.instagram.com/reel/DhfrVYvRXHm/",
+   "media_product_type": "REELS",
+   "like_count": 52,
+   "comments_count": 4,
+   "caption": "Order Flow | POC: poora gaanv bakri ke peeche, kaka ne baithe baithe pakad li 🐐\nJis price ",
+   "ins": {
+    "views": 1524,
+    "reach": 1297,
+    "likes": 52,
+    "comments": 4,
+    "shares": 13,
+    "saved": 19,
+    "total_interactions": 89,
+    "ig_reels_avg_watch_time": 18945,
+    "ig_reels_video_view_total_time": 24591119
+   }
+  },
+  {
+   "id": "18021216551959655",
+   "timestamp": "2026-12-28T08:16:17+0000",
+   "permalink": "https://www.instagram.com/reel/DhfDOPiRO6_/",
+   "media_product_type": "REELS",
+   "like_count": 33,
+   "comments_count": 0,
+   "caption": "Price upar bhaaga, neeche bhaaga, phir usi line par waapas! 🐐\nOrder Flow mein us line ko P",
+   "ins": {
+    "views": 1328,
+    "reach": 1202,
+    "likes": 33,
+    "comments": 0,
+    "shares": 10,
+    "saved": 8,
+    "total_interactions": 51,
+    "ig_reels_avg_watch_time": 14421,
+    "ig_reels_video_view_total_time": 17175492
+   }
+  },
+  {
+   "id": "17962198344340095",
+   "timestamp": "2026-12-28T08:14:26+0000",
+   "permalink": "https://www.instagram.com/reel/DhfDAvXxozH/",
+   "media_product_type": "REELS",
+   "like_count": 32,
+   "comments_count": 2,
+   "caption": "Day 13/30 | Chhakka bhi laga, mithai bhi baant di... phir umpire bola OUT 😭\nResistance bhi",
+   "ins": {
+    "views": 1467,
+    "reach": 1288,
+    "likes": 32,
+    "comments": 2,
+    "shares": 11,
+    "saved": 11,
+    "total_interactions": 57,
+    "ig_reels_avg_watch_time": 13305,
+    "ig_reels_video_view_total_time": 17323911
+   }
+  },
+  {
+   "id": "18094504277702990",
+   "timestamp": "2026-12-28T07:49:43+0000",
+   "permalink": "https://www.instagram.com/reel/DhfAKtdx-gg/",
+   "media_product_type": "REELS",
+   "like_count": 21,
+   "comments_count": 2,
+   "caption": "Mahine ka paani ek hi din mein bharoge, to ghar doobega hi 🌊\nTanki = account, nal = lot si",
+   "ins": {
+    "views": 1337,
+    "reach": 1141,
+    "likes": 21,
+    "comments": 2,
+    "shares": 1,
+    "saved": 9,
+    "total_interactions": 34,
+    "ig_reels_avg_watch_time": 15360,
+    "ig_reels_video_view_total_time": 17786892
+   }
+  },
+  {
+   "id": "18123474608600351",
+   "timestamp": "2026-12-28T05:09:36+0000",
+   "permalink": "https://www.instagram.com/reel/DhetJAuxJEB/",
+   "media_product_type": "REELS",
+   "like_count": 110,
+   "comments_count": 0,
+   "caption": "9 baar gira, phir bhi dangal main hi jeeta 💪\nWo har daanv mein poori taakat laga raha tha.",
+   "ins": {
+    "views": 2744,
+    "reach": 2427,
+    "likes": 110,
+    "comments": 0,
+    "shares": 31,
+    "saved": 26,
+    "total_interactions": 169,
+    "ig_reels_avg_watch_time": 19718,
+    "ig_reels_video_view_total_time": 48409280
+   }
+  },
+  {
+   "id": "17899422804433000",
+   "timestamp": "2026-12-27T17:51:19+0000",
+   "permalink": "https://www.instagram.com/reel/DhdgLF9RZXA/",
+   "media_product_type": "REELS",
+   "like_count": 24,
+   "comments_count": 7,
+   "caption": "Day 12/30 | Double top ek billi ne samjhaya 🐱\n2 baar chhat tak koodi, 2 baar giri. Par tab",
+   "ins": {
+    "views": 1612,
+    "reach": 1394,
+    "likes": 24,
+    "comments": 7,
+    "shares": 16,
+    "saved": 10,
+    "total_interactions": 57,
+    "ig_reels_avg_watch_time": 10755,
+    "ig_reels_video_view_total_time": 15132413
+   }
+  },
+  {
+   "id": "18105966521552994",
+   "timestamp": "2026-12-27T17:49:57+0000",
+   "permalink": "https://www.instagram.com/reel/DhdgBE8RSfg/",
+   "media_product_type": "REELS",
+   "like_count": 25,
+   "comments_count": 1,
+   "caption": "Order Flow | Iceberg order: thele par 10 aam, bik gaye 500 🥭\nBada seller order book mein s",
+   "ins": {
+    "views": 1675,
+    "reach": 1428,
+    "likes": 25,
+    "comments": 1,
+    "shares": 3,
+    "saved": 15,
+    "total_interactions": 44,
+    "ig_reels_avg_watch_time": 15585,
+    "ig_reels_video_view_total_time": 22100879
+   }
+  },
+  {
+   "id": "17974876866250039",
+   "timestamp": "2026-12-27T09:14:20+0000",
+   "permalink": "https://www.instagram.com/reel/DhclCA1xwKz/",
+   "media_product_type": "REELS",
+   "like_count": 50,
+   "comments_count": 11,
+   "caption": "Screen par sirf 10 ka order tha. 500 bik gaye, phir bhi price hila nahi! 🧊\nOrder Flow mein",
+   "ins": {
+    "views": 1976,
+    "reach": 1723,
+    "likes": 50,
+    "comments": 11,
+    "shares": 8,
+    "saved": 16,
+    "total_interactions": 86,
+    "ig_reels_avg_watch_time": 18461,
+    "ig_reels_video_view_total_time": 32566197
+   }
+  },
+  {
+   "id": "17949270036091043",
+   "timestamp": "2026-12-27T09:12:13+0000",
+   "permalink": "https://www.instagram.com/reel/DhcjfheRY6W/",
+   "media_product_type": "REELS",
+   "like_count": 55,
+   "comments_count": 10,
+   "caption": "Day 11/30 | Moving average ek uncle aur kutte ne samjhaya 🐕\nKutta = price, uncle = average",
+   "ins": {
+    "views": 2096,
+    "reach": 1845,
+    "likes": 55,
+    "comments": 10,
+    "shares": 17,
+    "saved": 31,
+    "total_interactions": 115,
+    "ig_reels_avg_watch_time": 12889,
+    "ig_reels_video_view_total_time": 23973889
+   }
+  },
+  {
+   "id": "18183879085443749",
+   "timestamp": "2026-12-27T05:19:20+0000",
+   "permalink": "https://www.instagram.com/reel/DhcJuh9xR0m/",
+   "media_product_type": "REELS",
+   "like_count": 62,
+   "comments_count": 0,
+   "caption": "Beej same tha, khet same tha. Kaka ka ped phal se bhar gaya, mera kuchh nahi 🌱\nMain roz kh",
+   "ins": {
+    "views": 2169,
+    "reach": 1875,
+    "likes": 62,
+    "comments": 0,
+    "shares": 14,
+    "saved": 22,
+    "total_interactions": 100,
+    "ig_reels_avg_watch_time": 18351,
+    "ig_reels_video_view_total_time": 35969629
+   }
+  },
+  {
+   "id": "18124602047119292",
+   "timestamp": "2026-12-26T16:53:53+0000",
+   "permalink": "https://www.instagram.com/reel/Dha01bnRc-v/",
+   "media_product_type": "REELS",
+   "like_count": 203,
+   "comments_count": 14,
+   "caption": "Day 10/30 | Volume ek bus conductor ne samjhaya 🚌\nPrice upar ja raha hai, par dhakka dene ",
+   "ins": {
+    "views": 4681,
+    "reach": 3941,
+    "likes": 203,
+    "comments": 14,
+    "shares": 77,
+    "saved": 154,
+    "total_interactions": 461,
+    "ig_reels_avg_watch_time": 16112,
+    "ig_reels_video_view_total_time": 66269954
+   }
+  },
+  {
+   "id": "18118513325182842",
+   "timestamp": "2026-12-26T16:42:17+0000",
+   "permalink": "https://www.instagram.com/reel/DhazeigxmmT/",
+   "media_product_type": "REELS",
+   "like_count": 65,
+   "comments_count": 7,
+   "caption": "Order Flow | Spoofing: boli lagayi, aur bidder gayab 🛵\nOrder book mein bada buy order dikh",
+   "ins": {
+    "views": 2767,
+    "reach": 2389,
+    "likes": 65,
+    "comments": 7,
+    "shares": 21,
+    "saved": 25,
+    "total_interactions": 119,
+    "ig_reels_avg_watch_time": 25978,
+    "ig_reels_video_view_total_time": 62399936
+   }
+  },
+  {
+   "id": "17905681191611648",
+   "timestamp": "2026-12-26T13:13:06+0000",
+   "permalink": "https://www.instagram.com/reel/DhabV5Jx-sQ/",
+   "media_product_type": "REELS",
+   "like_count": 2306,
+   "comments_count": 4,
+   "caption": "10 kuen khode, phir bhi pyaasa reh gaya 💧\nMehnat kam nahi thi. Bas har baar 5 foot par jag",
+   "ins": {
+    "views": 69792,
+    "reach": 62457,
+    "likes": 2306,
+    "comments": 4,
+    "shares": 639,
+    "saved": 376,
+    "total_interactions": 3389,
+    "ig_reels_avg_watch_time": 25003,
+    "ig_reels_video_view_total_time": 1620362475
+   }
+  },
+  {
+   "id": "18152788333568177",
+   "timestamp": "2026-12-26T08:23:27+0000",
+   "permalink": "https://www.instagram.com/reel/DhZ6XkiRIuP/",
+   "media_product_type": "REELS",
+   "like_count": 106,
+   "comments_count": 5,
+   "caption": "Day 9/30 | Trendline ek truck driver ne samjhayi 🚚\n2 low jodo to line bani, teesri baar ti",
+   "ins": {
+    "views": 2822,
+    "reach": 2457,
+    "likes": 106,
+    "comments": 5,
+    "shares": 17,
+    "saved": 54,
+    "total_interactions": 185,
+    "ig_reels_avg_watch_time": 18312,
+    "ig_reels_video_view_total_time": 44811864
+   }
+  },
+  {
+   "id": "17920088073665437",
+   "timestamp": "2026-12-26T06:25:43+0000",
+   "permalink": "https://www.instagram.com/reel/DhZtApSR5Oj/",
+   "media_product_type": "REELS",
+   "like_count": 43,
+   "comments_count": 1,
+   "caption": "900 ka buy order dekha, maine bhi buy dabaya, aur order hi gayab! 😱\nOrder Flow mein ise bo",
+   "ins": {
+    "views": 1405,
+    "reach": 1225,
+    "likes": 43,
+    "comments": 1,
+    "shares": 1,
+    "saved": 12,
+    "total_interactions": 57,
+    "ig_reels_avg_watch_time": 21980,
+    "ig_reels_video_view_total_time": 28113036
+   }
+  },
+  {
+   "id": "18136210471701956",
+   "timestamp": "2026-12-25T16:33:51+0000",
+   "permalink": "https://www.instagram.com/reel/DhYH7t7RoQ-/",
+   "media_product_type": "REELS",
+   "like_count": 29,
+   "comments_count": 6,
+   "caption": "Trapped Traders: breakout pe bhaage aur phans gaye 🚂\nBreakout pe sabne buy kiya, par price",
+   "ins": {
+    "views": 819,
+    "reach": 589,
+    "likes": 29,
+    "comments": 6,
+    "shares": 3,
+    "saved": 16,
+    "total_interactions": 57,
+    "ig_reels_avg_watch_time": 22292,
+    "ig_reels_video_view_total_time": 13799279
+   }
+  },
+  {
+   "id": "18123987581007829",
+   "timestamp": "2026-12-25T08:03:22+0000",
+   "permalink": "https://www.instagram.com/reel/DhXTXuAxn6a/",
+   "media_product_type": "REELS",
+   "like_count": 57,
+   "comments_count": 2,
+   "caption": "Day 8/30 | Trend ek patangbaaz ne samjhaya 🪁\nHar top pehle se ooncha, har bottom pehle se ",
+   "ins": {
+    "views": 1577,
+    "reach": 1337,
+    "likes": 57,
+    "comments": 2,
+    "shares": 7,
+    "saved": 17,
+    "total_interactions": 84,
+    "ig_reels_avg_watch_time": 16331,
+    "ig_reels_video_view_total_time": 22471903
+   }
+  },
+  {
+   "id": "17871056583695845",
+   "timestamp": "2026-12-25T06:43:30+0000",
+   "permalink": "https://www.instagram.com/reel/DhXIgGZxdTr/",
+   "media_product_type": "REELS",
+   "like_count": 4,
+   "comments_count": 1,
+   "caption": "Breakout pe buy kiya, aur agli hi candle mein phans gaye? 😬\nIse bolte hain Trapped Traders",
+   "ins": {
+    "views": 122,
+    "reach": 108,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 13643,
+    "ig_reels_video_view_total_time": 1487099
+   }
+  },
+  {
+   "id": "18045515393846264",
+   "timestamp": "2026-12-24T14:57:15+0000",
+   "permalink": "https://www.instagram.com/reel/DhVdvFcxyvk/",
+   "media_product_type": "REELS",
+   "like_count": 152,
+   "comments_count": 18,
+   "caption": "Day 7/30 | Support aur resistance ek mistri ne samjhaya 🧱\nFarsh = support, chhat = resista",
+   "ins": {
+    "views": 3606,
+    "reach": 2984,
+    "likes": 152,
+    "comments": 18,
+    "shares": 52,
+    "saved": 76,
+    "total_interactions": 303,
+    "ig_reels_avg_watch_time": 17021,
+    "ig_reels_video_view_total_time": 51593528
+   }
+  },
+  {
+   "id": "18408790855205181",
+   "timestamp": "2026-12-24T07:52:02+0000",
+   "permalink": "https://www.instagram.com/reel/DhUtPcvxPkj/",
+   "media_product_type": "REELS",
+   "like_count": 314,
+   "comments_count": 22,
+   "caption": "Day 6/30 | Lot size ek halwai ne samjhaya 🟠\nMaine 1 laddoo maanga, 100 aa gaye. Market mei",
+   "ins": {
+    "views": 6430,
+    "reach": 5397,
+    "likes": 314,
+    "comments": 22,
+    "shares": 141,
+    "saved": 215,
+    "total_interactions": 701,
+    "ig_reels_avg_watch_time": 22111,
+    "ig_reels_video_view_total_time": 119335702
+   }
+  },
+  {
+   "id": "18109833149364129",
+   "timestamp": "2026-12-24T07:10:06+0000",
+   "permalink": "https://www.instagram.com/reel/DhUogTMxpYH/",
+   "media_product_type": "REELS",
+   "like_count": 51,
+   "comments_count": 3,
+   "caption": "Trading ka kadwa sach ek nai ne samjhaya 💈\n10% loss ko wapas laane mein 11% chahiye, 20% m",
+   "ins": {
+    "views": 2070,
+    "reach": 1739,
+    "likes": 51,
+    "comments": 3,
+    "shares": 12,
+    "saved": 20,
+    "total_interactions": 88,
+    "ig_reels_avg_watch_time": 21498,
+    "ig_reels_video_view_total_time": 37772917
+   }
+  },
+  {
+   "id": "18135536323693093",
+   "timestamp": "2026-12-23T08:05:15+0000",
+   "permalink": "https://www.instagram.com/reel/DhSKBttRjd9/",
+   "media_product_type": "REELS",
+   "like_count": 3735,
+   "comments_count": 557,
+   "caption": "Day 5/30 | Timeframes ek dakiye ne samjhaye 📮\nGhar no. 5 har gali mein hai. Pehle shahar, ",
+   "ins": {
+    "views": 87096,
+    "reach": 73313,
+    "likes": 3735,
+    "comments": 557,
+    "shares": 1844,
+    "saved": 2991,
+    "total_interactions": 9341,
+    "ig_reels_avg_watch_time": 20659,
+    "ig_reels_video_view_total_time": 1512506128
+   }
+  },
+  {
+   "id": "17985053610131263",
+   "timestamp": "2026-12-22T16:04:21+0000",
+   "permalink": "https://www.instagram.com/reel/DhQWnpYxbuM/",
+   "media_product_type": "REELS",
+   "like_count": 1433,
+   "comments_count": 113,
+   "caption": "Day 4/30 | Candle patterns ek traffic police wale ne samjhaye 🚦\nDoji = ruko, Hammer = wapa",
+   "ins": {
+    "views": 22771,
+    "reach": 18633,
+    "likes": 1433,
+    "comments": 113,
+    "shares": 460,
+    "saved": 732,
+    "total_interactions": 2803,
+    "ig_reels_avg_watch_time": 26293,
+    "ig_reels_video_view_total_time": 505366366
+   }
+  },
+  {
+   "id": "18120045611172970",
+   "timestamp": "2026-12-22T09:00:31+0000",
+   "permalink": "https://www.instagram.com/reel/DhPrjmnR4UP/",
+   "media_product_type": "REELS",
+   "like_count": 22,
+   "comments_count": 4,
+   "caption": "Kaka ki tapri pe samajh aaya: udhaar kamai nahi, jo galle mein aaya wahi kamai ☕\n\nDay 29: ",
+   "ins": {
+    "views": 1225,
+    "reach": 1105,
+    "likes": 22,
+    "comments": 4,
+    "shares": 6,
+    "saved": 8,
+    "total_interactions": 40,
+    "ig_reels_avg_watch_time": 19054,
+    "ig_reels_video_view_total_time": 21093395
+   }
+  },
+  {
+   "id": "18136278010701493",
+   "timestamp": "2026-12-22T08:01:52+0000",
+   "permalink": "https://www.instagram.com/reel/DhPk1GqhtiH/",
+   "media_product_type": "REELS",
+   "like_count": 23,
+   "comments_count": 9,
+   "caption": "Profit ka asli matlab ek chaiwale ne samjhaya ☕ Udhaar kamai nahi, jo galle mein aaya wahi",
+   "ins": {
+    "views": 1090,
+    "reach": 863,
+    "likes": 23,
+    "comments": 9,
+    "shares": 2,
+    "saved": 7,
+    "total_interactions": 44,
+    "ig_reels_avg_watch_time": 24058,
+    "ig_reels_video_view_total_time": 20666661
+   }
+  },
+  {
+   "id": "18124945318764135",
+   "timestamp": "2026-12-22T07:43:31+0000",
+   "permalink": "https://www.instagram.com/reel/DhPiq_kRLKK/",
+   "media_product_type": "REELS",
+   "like_count": 63,
+   "comments_count": 13,
+   "caption": "Day 3/30 | Candlestick ek liftman ne samjhayi 🛗\nJahan chadhe = OPEN, jahan utre = CLOSE. S",
+   "ins": {
+    "views": 2050,
+    "reach": 1785,
+    "likes": 63,
+    "comments": 13,
+    "shares": 14,
+    "saved": 36,
+    "total_interactions": 131,
+    "ig_reels_avg_watch_time": 22374,
+    "ig_reels_video_view_total_time": 38976432
+   }
+  },
+  {
+   "id": "18081721250755466",
+   "timestamp": "2026-12-21T08:46:11+0000",
+   "permalink": "https://www.instagram.com/reel/DhNEpPgxEYU/",
+   "media_product_type": "REELS",
+   "like_count": 63,
+   "comments_count": 10,
+   "caption": "Day 2/30 | Spread ek sabziwale ne samjhaya 🍅\nKaka ₹38 me leta hai, ₹40 me bechta hai. Beec",
+   "ins": {
+    "views": 2519,
+    "reach": 2041,
+    "likes": 63,
+    "comments": 10,
+    "shares": 19,
+    "saved": 45,
+    "total_interactions": 141,
+    "ig_reels_avg_watch_time": 30221,
+    "ig_reels_video_view_total_time": 62226441
+   }
+  },
+  {
+   "id": "18125414792062421",
+   "timestamp": "2026-12-20T11:14:12+0000",
+   "permalink": "https://www.instagram.com/reel/DhKvpIvxrUg/",
+   "media_product_type": "REELS",
+   "like_count": 44,
+   "comments_count": 29,
+   "caption": "Tamatar ka bhaav kaun tay karta hai? Na sarkaar, na dukaandaar. 🍅\n\nTrading Series DAY 1: m",
+   "ins": {
+    "views": 1764,
+    "reach": 1438,
+    "likes": 44,
+    "comments": 29,
+    "shares": 12,
+    "saved": 22,
+    "total_interactions": 108,
+    "ig_reels_avg_watch_time": 27421,
+    "ig_reels_video_view_total_time": 39350527
+   }
+  }
+ ]
+}
