@@ -1,0 +1,21 @@
+name: IG trial reel (manual only)
+on:
+  workflow_dispatch:
+    inputs:
+      name: {description: 'trial/<name>.json', required: true}
+permissions: {contents: write}
+concurrency: ig-trial
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post
+        env: {IG_TOKEN: '${{ secrets.IG_TOKEN }}', NAME: '${{ github.event.inputs.name }}'}
+        run: python3 trial/post_trial.py "$NAME"
+      - name: Save marker
+        run: |
+          git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
+          git add trial; git commit -qm "trial posted [skip ci]" || exit 0
+          for i in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done
