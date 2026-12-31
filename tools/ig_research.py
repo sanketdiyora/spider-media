@@ -19,8 +19,9 @@ for h in rq.get('hashtags', []):
         m = call(f'{hid}/{kind}', {'user_id': IG, 'fields': MF, 'limit': 50}); d[kind] = m.get('data', m)
     out['hashtags'][h] = d; time.sleep(1)
 for a in rq.get('accounts', []):
-    f = f'business_discovery.username({a}){{username,name,followers_count,media_count,media.limit(40){{caption,media_type,media_product_type,like_count,comments_count,permalink,timestamp,media_url}}}}'
-    r = call(IG, {'fields': f}); out['accounts'][a] = r.get('business_discovery', r); time.sleep(1)
+    f = f'business_discovery.username({a}){{username,name,followers_count,media_count,media.limit(40){{caption,media_type,media_product_type,like_count,comments_count,view_count,permalink,timestamp,media_url}}}}'
+    r = call(IG, {'fields': f})
+    if 'error' in r: r = call(IG, {'fields': f.replace('view_count,', '')}); out['accounts'][a] = r.get('business_discovery', r); time.sleep(1)
 os.makedirs('research', exist_ok=True)
 json.dump(out, open(f"research/ig_research_{time.strftime('%Y-%m-%d_%H%M', time.gmtime())}.json", 'w'), ensure_ascii=False, indent=1)
 print('hashtags', {k: (len(v.get('top_media', [])) if isinstance(v.get('top_media'), list) else v) for k, v in out['hashtags'].items()})
