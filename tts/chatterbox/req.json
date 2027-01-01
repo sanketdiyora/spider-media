@@ -1,0 +1,26 @@
+{
+ "lines": [
+  "Imbalance मुझे, मेले के दो झूलों ने समझाया, और sixty second में, तुम्हें भी समझा दूँगा!",
+  "लाल झूला, line में thirty लोग। हरा झूला, three hundred!",
+  "मैं समझदार बना। खाली line में लगा। झूला, बीच में ही अटक गया!",
+  "नीचे से बच्चा बोला, uncle, भीड़ पागल थोड़ी है!"
+ ],
+ "variants": [
+  {
+   "name": "A_default",
+   "ex": 0.5,
+   "cfg": 0.5
+  },
+  {
+   "name": "B_josh",
+   "ex": 0.8,
+   "cfg": 0.3
+  },
+  {
+   "name": "C_hindi",
+   "ex": 0.6,
+   "cfg": 0.4,
+   "ref": "https://storage.googleapis.com/chatterbox-demo-samples/mtl_prompts/hi_f1.flac"
+  }
+ ]
+}

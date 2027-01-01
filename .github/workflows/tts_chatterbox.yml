@@ -1,0 +1,26 @@
+name: Free TTS (Chatterbox multilingual)
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tts/chatterbox/req.json']
+permissions:
+  contents: write
+jobs:
+  cb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tts, sparse-checkout-cone-mode: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts soundfile "setuptools<81"
+      - run: python3 tts/chatterbox/run.py
+      - if: always()
+        run: |
+          for f in tts/chatterbox/out/*.wav; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -af loudnorm=I=-16:TP=-1.5 -b:a 128k "${f%.wav}.mp3" && rm "$f"; done
+          git config user.name spider-bot; git config user.email spider-bot@users.noreply.github.com
+          git add tts/chatterbox/out; git commit -m "chatterbox tts [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
