@@ -1,0 +1,611 @@
+{
+ "utc": 1798808648,
+ "account": {
+  "username": "spider.trades",
+  "followers_count": 2848,
+  "media_count": 40,
+  "error": null
+ },
+ "media": [
+  {
+   "id": "18142399771822895",
+   "timestamp": "2027-01-01T11:35:15+0000",
+   "permalink": "https://www.instagram.com/reel/DhptMNvvw5o/",
+   "media_product_type": "REELS",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption": "Day 16/30 | ₹10 ka samosa ₹40 mein bika! Supply demand, ek hi example mein 🔨🥟\nMaal kam, le",
+   "ins": {
+    "views": 132,
+    "reach": 122,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 13003,
+    "ig_reels_video_view_total_time": 1599382
+   }
+  },
+  {
+   "id": "18080546549787433",
+   "timestamp": "2027-01-01T09:45:23+0000",
+   "permalink": "https://www.instagram.com/reel/Dhpgnn1pODW/",
+   "media_product_type": "REELS",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption": "Order Flow | Trapped trader kya hota hai? Choohedaani se samjho 🪤🧀\nBreakout dikha, sab and",
+   "ins": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "ig_reels_video_view_total_time": 0
+   }
+  },
+  {
+   "id": "18000543465117952",
+   "timestamp": "2027-01-01T07:58:40+0000",
+   "permalink": "https://www.instagram.com/reel/DhpUWa6RWks/",
+   "media_product_type": "REELS",
+   "like_count": 40,
+   "comments_count": 4,
+   "caption": "Day 18/30 | Trade lene ka sahi time mujhe ek chaat wale ne samjhaya 🥙⏰\nSubah thela band, s",
+   "ins": {
+    "views": 1512,
+    "reach": 1308,
+    "likes": 40,
+    "comments": 4,
+    "shares": 6,
+    "saved": 35,
+    "total_interactions": 85,
+    "ig_reels_avg_watch_time": 16320,
+    "ig_reels_video_view_total_time": 21281531
+   }
+  },
+  {
+   "id": "18124074509000010",
+   "timestamp": "2027-01-01T05:55:30+0000",
+   "permalink": "https://www.instagram.com/reel/DhpGSGfKK6e/",
+   "media_product_type": "REELS",
+   "like_count": 42,
+   "comments_count": 1,
+   "caption": "Day 6/30 | Lot size mujhe ek halwai ne samjhaya 🟠\nChhota laddoo 0.01, bada laddoo 1.00. Ba",
+   "ins": {
+    "views": 1859,
+    "reach": 1619,
+    "likes": 42,
+    "comments": 1,
+    "shares": 17,
+    "saved": 25,
+    "total_interactions": 90,
+    "ig_reels_avg_watch_time": 17934,
+    "ig_reels_video_view_total_time": 29574811
+   }
+  },
+  {
+   "id": "17931491970205993",
+   "timestamp": "2027-01-01T05:34:51+0000",
+   "permalink": "https://www.instagram.com/reel/DhpDPWcx0dr/",
+   "media_product_type": "REELS",
+   "like_count": 26,
+   "comments_count": 0,
+   "caption": "Trading mein loss kahan rukta hai? Mere doston ki jeb ne bataya 👖💸\nSchool mein udhar ₹100 ",
+   "ins": {
+    "views": 1302,
+    "reach": 1112,
+    "likes": 26,
+    "comments": 0,
+    "shares": 6,
+    "saved": 4,
+    "total_interactions": 36,
+    "ig_reels_avg_watch_time": 14433,
+    "ig_reels_video_view_total_time": 16208765
+   }
+  },
+  {
+   "id": "18133334890665622",
+   "timestamp": "2026-12-31T21:18:40+0000",
+   "permalink": "https://www.instagram.com/reel/DhoLKhxxfUf/",
+   "media_product_type": "REELS",
+   "like_count": 25,
+   "comments_count": 2,
+   "caption": "₹500 ka loss, aur banda poora account phoonkne chala! 🔥😂\nIsi ko revenge trading kehte hain",
+   "ins": {
+    "views": 1154,
+    "reach": 1049,
+    "likes": 25,
+    "comments": 2,
+    "shares": 9,
+    "saved": 5,
+    "total_interactions": 41,
+    "ig_reels_avg_watch_time": 11556,
+    "ig_reels_video_view_total_time": 12180683
+   }
+  },
+  {
+   "id": "18158158660559347",
+   "timestamp": "2026-12-31T15:43:09+0000",
+   "permalink": "https://www.instagram.com/reel/DhnkvVnTAlx/",
+   "media_product_type": "REELS",
+   "like_count": 65,
+   "comments_count": 3,
+   "caption": "Order Flow | POC mujhe ek bhaagi hui bakri ne samjhaya 🐐\nPoora gaanv peeche dauda, kaka wa",
+   "ins": {
+    "views": 1829,
+    "reach": 1661,
+    "likes": 65,
+    "comments": 3,
+    "shares": 32,
+    "saved": 39,
+    "total_interactions": 140,
+    "ig_reels_avg_watch_time": 23308,
+    "ig_reels_video_view_total_time": 38528485
+   }
+  },
+  {
+   "id": "18118942043128474",
+   "timestamp": "2026-12-31T13:52:41+0000",
+   "permalink": "https://www.instagram.com/reel/DhnYIAkoukq/",
+   "media_product_type": "REELS",
+   "like_count": 94,
+   "comments_count": 2,
+   "caption": "Day 15/30 | Liquidity sweep mujhe ek NAKLI saanp ne sikhaya 🐍\nSaanp dekhkar poora dhaba bh",
+   "ins": {
+    "views": 3303,
+    "reach": 2954,
+    "likes": 94,
+    "comments": 2,
+    "shares": 34,
+    "saved": 84,
+    "total_interactions": 217,
+    "ig_reels_avg_watch_time": 19307,
+    "ig_reels_video_view_total_time": 56938061
+   }
+  },
+  {
+   "id": "18034625438866365",
+   "timestamp": "2026-12-31T11:07:00+0000",
+   "permalink": "https://www.instagram.com/reel/DhnFKSHBOZs/",
+   "media_product_type": "REELS",
+   "like_count": 68,
+   "comments_count": 6,
+   "caption": "Day 4/30 | Candle patterns mujhe ek traffic police wale ne samjhaye 🚦🕯️\nDoji: ruko. Hammer",
+   "ins": {
+    "views": 1855,
+    "reach": 1606,
+    "likes": 68,
+    "comments": 6,
+    "shares": 19,
+    "saved": 31,
+    "total_interactions": 126,
+    "ig_reels_avg_watch_time": 17441,
+    "ig_reels_video_view_total_time": 29023202
+   }
+  },
+  {
+   "id": "18344065243273706",
+   "timestamp": "2026-12-31T09:06:09+0000",
+   "permalink": "https://www.instagram.com/reel/Dhm3TnfKlsr/",
+   "media_product_type": "REELS",
+   "like_count": 55,
+   "comments_count": 1,
+   "caption": "10 kuen khode, phir bhi matka khaali 🏺😭\nKaka ne sirf 1 kuan khoda aur paani nikal aaya. Fa",
+   "ins": {
+    "views": 1452,
+    "reach": 1322,
+    "likes": 55,
+    "comments": 1,
+    "shares": 10,
+    "saved": 6,
+    "total_interactions": 74,
+    "ig_reels_avg_watch_time": 20298,
+    "ig_reels_video_view_total_time": 26834391
+   }
+  },
+  {
+   "id": "17992744298886600",
+   "timestamp": "2026-12-31T06:55:25+0000",
+   "permalink": "https://www.instagram.com/reel/DhmoYBBqWx7/",
+   "media_product_type": "REELS",
+   "like_count": 61,
+   "comments_count": 5,
+   "caption": "Day 5/30 | Timeframes mujhe ek dakiye ne samjhaye 📮🕰️\nChitthi par likha tha \"ghar no. 5\", ",
+   "ins": {
+    "views": 1886,
+    "reach": 1610,
+    "likes": 61,
+    "comments": 5,
+    "shares": 13,
+    "saved": 58,
+    "total_interactions": 139,
+    "ig_reels_avg_watch_time": 15805,
+    "ig_reels_video_view_total_time": 25730611
+   }
+  },
+  {
+   "id": "18136953352876200",
+   "timestamp": "2026-12-31T05:33:06+0000",
+   "permalink": "https://www.instagram.com/reel/Dhme-6ooalV/",
+   "media_product_type": "REELS",
+   "like_count": 108,
+   "comments_count": 2,
+   "caption": "Trading ka kadwa sach mujhe pressure cooker ne sikhaya 🍲💥\n\"1 saal mein 1 crore\" likha, aur",
+   "ins": {
+    "views": 3866,
+    "reach": 3206,
+    "likes": 108,
+    "comments": 2,
+    "shares": 30,
+    "saved": 37,
+    "total_interactions": 179,
+    "ig_reels_avg_watch_time": 15350,
+    "ig_reels_video_view_total_time": 51331947
+   }
+  },
+  {
+   "id": "18507687991110353",
+   "timestamp": "2026-12-31T05:24:38+0000",
+   "permalink": "https://www.instagram.com/reel/Dhmd-20P_uI/",
+   "media_product_type": "REELS",
+   "like_count": 37,
+   "comments_count": 0,
+   "caption": "Overtrading mujhe shaadi ke buffet ne samjhayi 🍛😅\nPaanch plate khayi, aur poori shaadi toi",
+   "ins": {
+    "views": 1636,
+    "reach": 1414,
+    "likes": 37,
+    "comments": 0,
+    "shares": 8,
+    "saved": 11,
+    "total_interactions": 57,
+    "ig_reels_avg_watch_time": 15493,
+    "ig_reels_video_view_total_time": 22109056
+   }
+  },
+  {
+   "id": "18117617990232522",
+   "timestamp": "2026-12-31T05:13:29+0000",
+   "permalink": "https://www.instagram.com/reel/DhmctEtuOcF/",
+   "media_product_type": "REELS",
+   "like_count": 24,
+   "comments_count": 0,
+   "caption": "Order Flow | CVD mujhe ek nai ne samjhaya 💈🏏\nLast ball pe chhakka laga, main naachne laga.",
+   "ins": {
+    "views": 1617,
+    "reach": 1372,
+    "likes": 24,
+    "comments": 0,
+    "shares": 6,
+    "saved": 19,
+    "total_interactions": 49,
+    "ig_reels_avg_watch_time": 14118,
+    "ig_reels_video_view_total_time": 19878650
+   }
+  },
+  {
+   "id": "18141818294496190",
+   "timestamp": "2026-12-31T05:01:05+0000",
+   "permalink": "https://www.instagram.com/reel/DhmbSdNyolB/",
+   "media_product_type": "REELS",
+   "like_count": 99,
+   "comments_count": 3,
+   "caption": "Day 17/30 | Retest mujhe pados wale chacha ne samjhaya 🔒\nGhar se bhaage, phir taala check ",
+   "ins": {
+    "views": 1979,
+    "reach": 1675,
+    "likes": 99,
+    "comments": 3,
+    "shares": 29,
+    "saved": 54,
+    "total_interactions": 187,
+    "ig_reels_avg_watch_time": 15714,
+    "ig_reels_video_view_total_time": 26730522
+   }
+  },
+  {
+   "id": "18124398404022241",
+   "timestamp": "2026-12-30T20:10:40+0000",
+   "permalink": "https://www.instagram.com/reel/DhlemA4ieNG/",
+   "media_product_type": "REELS",
+   "like_count": 32,
+   "comments_count": 0,
+   "caption": "Entry lena mujhe ek PILOT ne sikhaya ✈️\nUdne se pehle 6 button:\n1 Trend\n2 Level\n3 Signal\n4",
+   "ins": {
+    "views": 1703,
+    "reach": 1476,
+    "likes": 32,
+    "comments": 0,
+    "shares": 9,
+    "saved": 36,
+    "total_interactions": 78,
+    "ig_reels_avg_watch_time": 14536,
+    "ig_reels_video_view_total_time": 21427457
+   }
+  },
+  {
+   "id": "18103700162105876",
+   "timestamp": "2026-12-30T08:24:32+0000",
+   "permalink": "https://www.instagram.com/reel/DhkNyLEvflw/",
+   "media_product_type": "REELS",
+   "like_count": 40,
+   "comments_count": 1,
+   "caption": "Order Flow | ABSORPTION mujhe kabaddi ke defender ne samjhaya 🤼\n3 dhakke, 0 inch! Raider t",
+   "ins": {
+    "views": 1707,
+    "reach": 1452,
+    "likes": 40,
+    "comments": 1,
+    "shares": 7,
+    "saved": 20,
+    "total_interactions": 71,
+    "ig_reels_avg_watch_time": 14461,
+    "ig_reels_video_view_total_time": 21490076
+   }
+  },
+  {
+   "id": "18134664541885159",
+   "timestamp": "2026-12-30T07:47:37+0000",
+   "permalink": "https://www.instagram.com/reel/DhkJjK_SHWz/",
+   "media_product_type": "REELS",
+   "like_count": 571,
+   "comments_count": 0,
+   "caption": "Trading ka KADWA SACH mujhe ek auto wale ne sikhaya 🛺\nBaarish mein ₹500. Agle din, wahi ra",
+   "ins": {
+    "views": 15194,
+    "reach": 13218,
+    "likes": 571,
+    "comments": 0,
+    "shares": 196,
+    "saved": 174,
+    "total_interactions": 949,
+    "ig_reels_avg_watch_time": 20570,
+    "ig_reels_video_view_total_time": 273960552
+   }
+  },
+  {
+   "id": "18126548396059900",
+   "timestamp": "2026-12-30T06:51:52+0000",
+   "permalink": "https://www.instagram.com/reel/DhkDK5Qzfdy/",
+   "media_product_type": "REELS",
+   "like_count": 242,
+   "comments_count": 1,
+   "caption": "Chart padhna mujhe ek CHASHME WALE ne sikhaya 👓\nChart wahi tha, bas 6 lens kam the:\n1 Tren",
+   "ins": {
+    "views": 5708,
+    "reach": 4979,
+    "likes": 242,
+    "comments": 1,
+    "shares": 88,
+    "saved": 174,
+    "total_interactions": 519,
+    "ig_reels_avg_watch_time": 19227,
+    "ig_reels_video_view_total_time": 95173752
+   }
+  },
+  {
+   "id": "17943771867124920",
+   "timestamp": "2026-12-30T04:56:33+0000",
+   "permalink": "https://www.instagram.com/reel/Dhj1civRCLG/",
+   "media_product_type": "REELS",
+   "like_count": 49,
+   "comments_count": 3,
+   "caption": "Day 16/30 | 50 samose, 200 log, aur rate ₹10 se ₹40 😅\nAgle din wahi rate, aur sab phir too",
+   "ins": {
+    "views": 1818,
+    "reach": 1541,
+    "likes": 49,
+    "comments": 3,
+    "shares": 11,
+    "saved": 39,
+    "total_interactions": 103,
+    "ig_reels_avg_watch_time": 17411,
+    "ig_reels_video_view_total_time": 27387946
+   }
+  },
+  {
+   "id": "17964342897268965",
+   "timestamp": "2026-12-29T21:56:23+0000",
+   "permalink": "https://www.instagram.com/reel/DhjF60jBLbC/",
+   "media_product_type": "REELS",
+   "like_count": 16,
+   "comments_count": 2,
+   "caption": "₹10 ke machhar ne ₹45,000 ka bill bana diya 😭 Ise bolte hain revenge trading.\nPehle lamp, ",
+   "ins": {
+    "views": 1280,
+    "reach": 1185,
+    "likes": 16,
+    "comments": 2,
+    "shares": 3,
+    "saved": 1,
+    "total_interactions": 23,
+    "ig_reels_avg_watch_time": 14050,
+    "ig_reels_video_view_total_time": 16622059
+   }
+  },
+  {
+   "id": "18018527174767930",
+   "timestamp": "2026-12-29T21:51:51+0000",
+   "permalink": "https://www.instagram.com/reel/DhjFZmQTeGu/",
+   "media_product_type": "REELS",
+   "like_count": 40,
+   "comments_count": 0,
+   "caption": "Loss ke baad jo tum karte ho, wahi maine ek machhar ke saath kiya 🩴\nChhoti si khujli thi. ",
+   "ins": {
+    "views": 1279,
+    "reach": 1141,
+    "likes": 40,
+    "comments": 0,
+    "shares": 4,
+    "saved": 5,
+    "total_interactions": 49,
+    "ig_reels_avg_watch_time": 14225,
+    "ig_reels_video_view_total_time": 16472910
+   }
+  },
+  {
+   "id": "17943161295182383",
+   "timestamp": "2026-12-29T21:14:31+0000",
+   "permalink": "https://www.instagram.com/reel/DhjBJDChdV3/",
+   "media_product_type": "REELS",
+   "like_count": 56,
+   "comments_count": 0,
+   "caption": "Revenge trading mujhe ek machhar ne samjhayi 🦟\nUsne ek baar kaata. Badla lene mein lamp ga",
+   "ins": {
+    "views": 1731,
+    "reach": 1442,
+    "likes": 56,
+    "comments": 0,
+    "shares": 12,
+    "saved": 24,
+    "total_interactions": 92,
+    "ig_reels_avg_watch_time": 22591,
+    "ig_reels_video_view_total_time": 33480370
+   }
+  },
+  {
+   "id": "18140057116783635",
+   "timestamp": "2026-12-29T13:38:55+0000",
+   "permalink": "https://www.instagram.com/reel/DhiM7d_RiAz/",
+   "media_product_type": "REELS",
+   "like_count": 214,
+   "comments_count": 23,
+   "caption": "Order Flow | Delta mujhe tug of war ke referee ne samjhaya tha 💪\n1,000 logon ne kheenchi, ",
+   "ins": {
+    "views": 6190,
+    "reach": 5381,
+    "likes": 214,
+    "comments": 23,
+    "shares": 90,
+    "saved": 153,
+    "total_interactions": 491,
+    "ig_reels_avg_watch_time": 22519,
+    "ig_reels_video_view_total_time": 120818576
+   }
+  },
+  {
+   "id": "18188796748426937",
+   "timestamp": "2026-12-29T08:03:30+0000",
+   "permalink": "https://www.instagram.com/reel/DhhmiPHx_RF/",
+   "media_product_type": "REELS",
+   "like_count": 39,
+   "comments_count": 1,
+   "caption": "Day 15/30 | Ek nakli saanp, aur poora dhaba 2 second mein khaali 🐍\nPata chala, ek aadmi ko",
+   "ins": {
+    "views": 1609,
+    "reach": 1418,
+    "likes": 39,
+    "comments": 1,
+    "shares": 9,
+    "saved": 20,
+    "total_interactions": 70,
+    "ig_reels_avg_watch_time": 16169,
+    "ig_reels_video_view_total_time": 22637722
+   }
+  },
+  {
+   "id": "18108111440453351",
+   "timestamp": "2026-12-29T04:27:48+0000",
+   "permalink": "https://www.instagram.com/reel/DhhNinuRu_F/",
+   "media_product_type": "REELS",
+   "like_count": 68,
+   "comments_count": 0,
+   "caption": "Bagal wali train pehle chali, to maine apni chhod di 🚆\nPhir ticket dekha: jaana tha Mumbai",
+   "ins": {
+    "views": 2332,
+    "reach": 2055,
+    "likes": 68,
+    "comments": 0,
+    "shares": 22,
+    "saved": 15,
+    "total_interactions": 106,
+    "ig_reels_avg_watch_time": 19717,
+    "ig_reels_video_view_total_time": 41405919
+   }
+  },
+  {
+   "id": "18448724518197712",
+   "timestamp": "2026-12-28T14:14:03+0000",
+   "permalink": "https://www.instagram.com/reel/DhfsE0ExBPW/",
+   "media_product_type": "REELS",
+   "like_count": 46,
+   "comments_count": 3,
+   "caption": "Day 14/30 | Chor ne ek bhi taala nahi toda, phir bhi poora mohalla saaf 🥷\nSabne chaabi ek ",
+   "ins": {
+    "views": 1658,
+    "reach": 1468,
+    "likes": 46,
+    "comments": 3,
+    "shares": 15,
+    "saved": 12,
+    "total_interactions": 79,
+    "ig_reels_avg_watch_time": 18980,
+    "ig_reels_video_view_total_time": 27312288
+   }
+  },
+  {
+   "id": "18069287885795936",
+   "timestamp": "2026-12-28T14:06:57+0000",
+   "permalink": "https://www.instagram.com/reel/DhfrVYvRXHm/",
+   "media_product_type": "REELS",
+   "like_count": 67,
+   "comments_count": 10,
+   "caption": "Order Flow | POC: poora gaanv bakri ke peeche, kaka ne baithe baithe pakad li 🐐\nJis price ",
+   "ins": {
+    "views": 1815,
+    "reach": 1497,
+    "likes": 67,
+    "comments": 10,
+    "shares": 32,
+    "saved": 26,
+    "total_interactions": 136,
+    "ig_reels_avg_watch_time": 19771,
+    "ig_reels_video_view_total_time": 29894349
+   }
+  },
+  {
+   "id": "18021216551959655",
+   "timestamp": "2026-12-28T08:16:17+0000",
+   "permalink": "https://www.instagram.com/reel/DhfDOPiRO6_/",
+   "media_product_type": "REELS",
+   "like_count": 33,
+   "comments_count": 0,
+   "caption": "Price upar bhaaga, neeche bhaaga, phir usi line par waapas! 🐐\nOrder Flow mein us line ko P",
+   "ins": {
+    "views": 1332,
+    "reach": 1203,
+    "likes": 33,
+    "comments": 0,
+    "shares": 10,
+    "saved": 8,
+    "total_interactions": 51,
+    "ig_reels_avg_watch_time": 14427,
+    "ig_reels_video_view_total_time": 17240288
+   }
+  },
+  {
+   "id": "17962198344340095",
+   "timestamp": "2026-12-28T08:14:26+0000",
+   "permalink": "https://www.instagram.com/reel/DhfDAvXxozH/",
+   "media_product_type": "REELS",
+   "like_count": 36,
+   "comments_count": 3,
+   "caption": "Day 13/30 | Chhakka bhi laga, mithai bhi baant di... phir umpire bola OUT 😭\nResistance bhi",
+   "ins": {
+    "views": 1587,
+    "reach": 1402,
+    "likes": 36,
+    "comments": 3,
+    "shares": 13,
+    "saved": 13,
+    "total_interactions": 66,
+    "ig_reels_avg_watch_time": 13759,
+    "ig_reels_video_view_total_time": 19303975
+   }
+  }
+ ]
+}
