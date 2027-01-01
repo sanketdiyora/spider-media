@@ -15,7 +15,7 @@ jobs:
         env:
           ELEVEN_KEY: ${{ secrets.ELEVEN_KEY }}
           NAME: ${{ inputs.name }}
-      - if: inputs.name != 'check'
+      - if: inputs.name != 'check' && inputs.name != 'voices'
         run: |
           git config user.name spider-bot; git config user.email bot@users.noreply.github.com
           git add tts_el/out; git commit -qm "voice [skip ci]" || exit 0

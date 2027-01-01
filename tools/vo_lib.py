@@ -9,11 +9,11 @@ def _log(n):
     except Exception: d = {}
     k = dt.date.today().strftime('%Y-%m'); d[k] = d.get(k, 0) + n; os.makedirs(os.path.dirname(LOG), exist_ok=True); json.dump(d, open(LOG, 'w'))
     return d[k]
-def tts(phrases, out_mp3, speed=1.0, stability=0.5):
+def tts(phrases, out_mp3, speed=1.0, stability=0.5, voice=None):
     key = open(KEYF).read().strip(); text = ' '.join(phrases)
     body = json.dumps({"text": text, "model_id": "eleven_v4", "voice_settings": {"stability": stability, "similarity_boost": 0.9, "speed": speed}})
     r = subprocess.run(['curl', '-sS', '--max-time', '180', '-H', 'xi-api-key: ' + key, '-H', 'Content-Type: application/json', '-X', 'POST',
-                        f'https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps?output_format=mp3_44100_128', '-d', body], capture_output=True, text=True)
+                        f'https://api.elevenlabs.io/v1/text-to-speech/{voice or VOICE}/with-timestamps?output_format=mp3_44100_128', '-d', body], capture_output=True, text=True)
     d = json.loads(r.stdout)
     if 'audio_base64' not in d: raise RuntimeError('TTS failed: ' + r.stdout[:300])
     open(out_mp3, 'wb').write(base64.b64decode(d['audio_base64']))
