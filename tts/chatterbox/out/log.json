@@ -1,0 +1,14 @@
+{
+ "A_default": {
+  "audio_s": 19.0,
+  "took_s": 84
+ },
+ "B_josh": {
+  "audio_s": 21.5,
+  "took_s": 86
+ },
+ "C_hindi": {
+  "audio_s": 20.8,
+  "took_s": 83
+ }
+}
