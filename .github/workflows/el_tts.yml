@@ -15,6 +15,9 @@ jobs:
         env:
           ELEVEN_KEY: ${{ secrets.ELEVEN_KEY }}
           NAME: ${{ inputs.name }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: kit, path: /tmp/el_out, retention-days: 1, if-no-files-found: ignore}
       - if: inputs.name != 'check' && inputs.name != 'voices'
         run: |
           git config user.name spider-bot; git config user.email bot@users.noreply.github.com
