@@ -23,6 +23,9 @@ def post(path, body, binary=True):
         m = re.search(r'"(?:status|code)"\s*:\s*"([a-zA-Z_]+)"', e.read().decode('utf8', 'ignore')); print('EL failed', path.split('?')[0], e.code, m.group(1) if m else ''); return None, None
 def kit(j):   # {"dialogue":[{voice,text}], "sfx":[{n,t,d,pi,loop}], "music":[{n,t,ms}]} -> /tmp/el_out (workflow artifact, not the repo)
     import base64; O = '/tmp/el_out'; os.makedirs(O, exist_ok=True)
+    for n, D in enumerate(j.get('dialogues', [])):   # long videos: several takes of at most 2000 characters
+        b, c = post('/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_192', {'inputs': [{'text': q['text'], 'voice_id': q.get('voice') or vo_lib.VOICE} for q in D], 'model_id': 'eleven_v4', 'settings': {'stability': j.get('stability', .35), 'similarity': .9}})
+        if b: d = json.loads(b); open(f'{O}/d{n}.mp3', 'wb').write(base64.b64decode(d.pop('audio_base64'))); json.dump(d, open(f'{O}/d{n}.json', 'w'), ensure_ascii=False); print('DIALOGUE', n, 'ok cost', c)
     if j.get('dialogue'):
         b, c = post('/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_192', {'inputs': [{'text': q['text'], 'voice_id': q.get('voice') or vo_lib.VOICE} for q in j['dialogue']], 'model_id': 'eleven_v4', 'settings': {'stability': j.get('stability', .35), 'similarity': .9}})
         if b: d = json.loads(b); open(f'{O}/dialogue.mp3', 'wb').write(base64.b64decode(d.pop('audio_base64'))); json.dump(d, open(f'{O}/dialogue.json', 'w'), ensure_ascii=False); print('DIALOGUE ok cost', c)
