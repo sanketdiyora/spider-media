@@ -3,7 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       name: {description: "check, or the name of tts_el/in/NAME.json", required: true, default: check}
-permissions: {contents: write}
+      fetch: {description: 'run id of a finished kit: only fetch it, no new recording', required: false, default: ''}
+permissions: {contents: write, actions: read}
 concurrency: {group: el-tts}
 jobs:
   tts:
@@ -11,15 +12,20 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/el_job.py
+      - if: inputs.fetch == ''
+        run: python3 tools/el_job.py
         env:
           ELEVEN_KEY: ${{ secrets.ELEVEN_KEY }}
           NAME: ${{ inputs.name }}
+      - if: inputs.fetch != ''
+        uses: actions/download-artifact@v4
+        with: {name: kit, path: /tmp/el_out, run-id: '${{ inputs.fetch }}', github-token: '${{ github.token }}'}
       - if: always()
         uses: actions/upload-artifact@v4
         with: {name: kit, path: /tmp/el_out, retention-days: 1, if-no-files-found: ignore}
       - if: inputs.name != 'check' && inputs.name != 'voices'
         run: |
           git config user.name spider-bot; git config user.email bot@users.noreply.github.com
+          if [ -d /tmp/el_out ]; then tar czf - -C /tmp/el_out . | openssl cms -encrypt -binary -stream -aes256 -outform DER -out "tts_el/out/${{ inputs.name }}.enc" tools/kit_cert.pem; fi
           git add tts_el/out; git commit -qm "voice [skip ci]" || exit 0
           for i in 1 2 3 4 5; do git push -q && exit 0; git pull -q --rebase; done; exit 1
